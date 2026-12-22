@@ -1,0 +1,4 @@
+sitio/
+__pycache__/
+*.log
+*.lock

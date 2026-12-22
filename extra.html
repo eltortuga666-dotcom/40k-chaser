@@ -1,0 +1,48 @@
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Estadísticas de torneos y calculador de tiradas de Warhammer 40k. Web no oficial.">
+<meta name="theme-color" content="#0b0b0b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="40k Chaser">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" type="image/png" href="icono-192.png">
+<style>
+html{-webkit-text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+select{font-size:16px}#tend svg{touch-action:pan-y}
+#instalar{max-width:1180px;margin:12px auto 0;padding:0 20px}#instalar div{display:flex;align-items:center;gap:12px;background:var(--sel);border-radius:8px;padding:10px 12px;font-size:14px}#instalar span{flex:1}#instalar[hidden]{display:none}
+footer,#pcalc{padding-bottom:env(safe-area-inset-bottom)}
+@media(max-width:860px){main{padding:18px 12px 40px}#pcalc{padding-bottom:0}#resumen{padding-bottom:calc(10px + env(safe-area-inset-bottom))}#pestanas,#instalar{padding-left:12px;padding-right:12px}.panel{padding:14px 12px}td,th{padding-left:6px;padding-right:6px}}
+</style>
+<!--PIE-->
+<div id="instalar" hidden><div><span>Para tenerla como app: pulsa <b>Compartir</b> y luego <b>Añadir a pantalla de inicio</b>.</span><button type="button" class="boton">Cerrar</button></div></div>
+<script>
+(() => {
+  // Aviso de instalación: solo en iPhone o iPad, y solo si aún se ve en el navegador.
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const caja = $('instalar'); let cerrado = false;
+  try { cerrado = localStorage.getItem('sin-aviso') === '1'; } catch {}
+  document.body.prepend(caja); caja.hidden = !ios || !!navigator.standalone || cerrado;
+  caja.querySelector('button').onclick = () => { caja.hidden = true; try { localStorage.setItem('sin-aviso', '1'); } catch {} };
+
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+  // El iPhone deja la app abierta en segundo plano durante días: al volver, mira si hay
+  // datos nuevos. No recarga mientras se usa el calculador.
+  let nuevos = false;
+  const recargar = () => { if (nuevos && $('pcalc').hidden) location.reload(); };
+  async function mirar() {
+    if (document.hidden || !navigator.onLine) return;
+    try {
+      const r = await fetch('version.json', {cache:'no-store'}), v = r.ok && await r.json();
+      const visto = sessionStorage.getItem('recargado'); // evita recargar en bucle si la página tarda en publicarse
+      if (v && v.actualizado !== D.actualizado && visto !== v.actualizado) { sessionStorage.setItem('recargado', v.actualizado); nuevos = true; recargar(); }
+    } catch {}
+  }
+  document.addEventListener('visibilitychange', mirar); $('irdatos').addEventListener('click', recargar); mirar();
+})();
+</script>

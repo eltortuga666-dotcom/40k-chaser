@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>40k Chaser</title>
+<style>
+:root{color-scheme:dark;--plano:#0b0b0b;--sup:#191919;--tinta:#efefef;--tinta2:#a6a6a6;--linea:#303030;--eje:#4a4a4a;
+--serie:#338ced;--banda:#262626;--sel:#1b2a3b;--bien:#53c556;--mal:#f08081;--aviso:#fbb315;
+--n5:#2fc447;--n4:#a5d65a;--n3:#b4b4b4;--n2:#f5a04c;--n1:#f2605f}
+.n5{--c:var(--n5)}.n4{--c:var(--n4)}.n3{--c:var(--n3)}.n2{--c:var(--n2)}.n1{--c:var(--n1)}
+.pas{display:inline-block;min-width:62px;padding:1px 7px;border-radius:5px;text-align:right;color:var(--c);background:color-mix(in srgb,var(--c) 16%,transparent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pas.corta{min-width:0}
+.clave{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--tinta2);margin:0 0 14px}
+.clave span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:6px}
+#app{position:sticky;top:0;z-index:5;background:var(--sup);border-bottom:1px solid var(--linea)}
+#app>div{max-width:1180px;margin:0 auto;padding:9px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}#app[hidden]{display:none}
+#app .principal{background:#2370cd;border-color:#2370cd;color:#fff;font-size:14px;padding:6px 14px}#app .principal:disabled{opacity:.6;cursor:default}
+#app progress{width:150px;height:8px;accent-color:var(--serie)}#app label{display:flex;align-items:center;gap:7px;margin-left:auto;cursor:pointer}#app input{accent-color:var(--serie);width:16px;height:16px;margin:0}
+.simbolo{width:16px;height:16px;flex:none;vertical-align:-3px;margin-right:7px}
+.matriz td,.matriz th{text-align:center;padding:6px 4px}.matriz td:first-child,.matriz th:first-child{text-align:left}.matriz .simbolo{margin-right:0}.matriz td:first-child .simbolo{margin-right:7px}
+.reparto{display:flex;gap:2px;height:10px;min-width:130px}.reparto i{display:block;border-radius:3px;min-width:3px}
+.clave.formas{margin:10px 0 0}.clave.formas span::before{display:none}
+.uso{display:flex;align-items:center;gap:8px;min-width:120px}.uso i{display:block;height:12px;min-width:2px;border-radius:0 4px 4px 0;background:var(--c)}
+#ejercitos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.ej{border:1px solid var(--linea);border-radius:6px;min-width:0}.ej[open]{grid-column:1/-1;border-color:var(--eje)}
+.ej>summary{display:flex;align-items:center;gap:10px;padding:8px 12px;cursor:pointer;font-weight:600}
+.ej>summary::-webkit-details-marker{display:none}.ej>summary::before{content:"▸";color:var(--tinta2);width:10px}.ej[open]>summary::before{content:"▾"}.ej>summary:hover{background:var(--sel)}.ej>summary .sub{font-weight:400;margin-left:auto}
+.ej ol{list-style:none;margin:0;padding:0 12px 6px}.ej li{border-top:1px solid var(--linea);padding:10px 0}
+.lista{display:grid;grid-template-columns:20px 74px minmax(0,1.2fr) minmax(0,1fr) auto;gap:4px 12px;align-items:start}
+.lista .sub{overflow-wrap:anywhere}
+.boton{font:inherit;font-size:13px;color:var(--tinta);background:var(--banda);border:1px solid var(--eje);border-radius:6px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+.boton:hover{border-color:var(--serie)}.boton:focus-visible,summary:focus-visible{outline:2px solid var(--serie);outline-offset:2px}
+.texto{margin:10px 0 4px;padding:12px;background:var(--plano);border:1px solid var(--linea);border-radius:6px}
+.texto pre{margin:10px 0 0;font:13px/1.45 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;columns:300px;column-gap:28px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plano);color:var(--tinta);font:15px/1.45 system-ui,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 56px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:17px;margin:0 0 2px}
+p{margin:0}.sub{color:var(--tinta2);font-size:13px}a{color:inherit}
+.aviso{margin-top:12px;padding:10px 12px;border-left:4px solid var(--aviso);background:var(--sup);font-size:14px}
+.filtros{display:flex;flex-wrap:wrap;gap:12px 20px;margin:22px 0 16px}
+label{font-size:13px;color:var(--tinta2)}
+select{font:inherit;color:var(--tinta);background:var(--sup);border:1px solid var(--eje);border-radius:6px;padding:6px 8px;margin-left:6px}
+.cifras{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+.panel{background:var(--sup);border:1px solid var(--linea);border-radius:8px;padding:16px 18px;min-width:0}
+.cifras b{display:block;font-size:24px;font-weight:600;line-height:1.25;margin:2px 0}
+.dos{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:12px;align-items:start;margin-bottom:12px}
+.col{display:grid;gap:12px;min-width:0}
+.tabla{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-weight:500;font-size:12px;color:var(--tinta2);text-align:left;padding:4px 8px;border-bottom:1px solid var(--eje);white-space:nowrap}
+td{padding:4px 8px;border-bottom:1px solid var(--linea)}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.clic{cursor:pointer}tr.clic:hover,tr.sel{background:var(--sel)}
+td button{all:unset;cursor:pointer;white-space:nowrap}td button:focus-visible{outline:2px solid var(--serie);outline-offset:2px}
+tr.pocas td{color:var(--tinta2)}
+.graf{width:34%;min-width:150px;padding:0 8px}.graf svg{display:block;width:100%;height:28px}
+.sube{color:var(--bien)}.baja{color:var(--mal)}
+#tend svg{display:block;width:100%;margin-top:10px}
+#globo{position:fixed;pointer-events:none;background:var(--sup);border:1px solid var(--eje);border-radius:6px;padding:7px 10px;font-size:13px;box-shadow:0 3px 12px #0003;display:none;z-index:9;max-width:260px}
+#globo b{display:block;font-size:15px}
+.vacio{color:var(--tinta2);padding:12px 0}
+footer{color:var(--tinta2);font-size:13px;margin-top:20px;max-width:80ch}
+@media(max-width:860px){.dos{grid-template-columns:minmax(0,1fr)}.cifras{grid-template-columns:1fr 1fr}#ejercitos{grid-template-columns:minmax(0,1fr)}.lista{grid-template-columns:20px 74px minmax(0,1fr)}.lista>:nth-child(n+4){grid-column:3}.lista .boton{justify-self:start}}
+#pestanas{max-width:1180px;margin:0 auto;padding:14px 20px 0;display:flex;gap:4px}
+#pestanas button{font:inherit;font-weight:600;color:var(--tinta2);background:none;border:0;border-bottom:3px solid transparent;padding:8px 12px;cursor:pointer}
+#pestanas button[aria-current]{color:var(--tinta);border-color:var(--serie)}#pestanas button:focus-visible{outline:2px solid var(--serie);outline-offset:-2px}
+#pestanas+main{padding-top:20px}main[hidden]{display:none}
+.calc{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px;align-items:start;margin-top:16px}
+.calc .fija{position:sticky;top:64px}.calc #armas{display:grid;gap:12px}
+.titulo{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.campos{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:12px 10px;margin-top:12px;align-items:end}.campos.anchos{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.campos label{display:block}.campos input:not([type=checkbox]),.campos select{display:block;width:100%;height:38px;margin:3px 0 0;font:inherit;font-size:16px;color:var(--tinta);background:var(--plano);border:1px solid var(--eje);border-radius:6px;padding:6px 8px}
+.campos [aria-invalid=true]{border-color:var(--mal)!important}.campos :focus-visible{outline:2px solid var(--serie)}
+.campos .marca{display:flex;align-items:center;gap:8px;min-height:38px;color:var(--tinta);cursor:pointer}.marca input{width:18px;height:18px;margin:0;accent-color:var(--serie);flex:none}
+.mas{margin-top:14px;border-top:1px solid var(--linea);padding-top:10px}.mas summary{cursor:pointer;font-weight:600;font-size:14px}.mas summary .sub{font-weight:400}
+.grandes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 4px}.grandes b{display:block;font-size:26px;line-height:1.25}
+.barras{list-style:none;margin:10px 0 0;padding:0}.barras li{display:grid;grid-template-columns:92px 1fr 62px;align-items:center;gap:10px;font-size:14px;padding:3px 0}
+.barras i{display:block;height:12px;min-width:2px;border-radius:0 4px 4px 0;background:var(--serie)}.barras .n{font-variant-numeric:tabular-nums}
+#resumen{display:none}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.calc .fija{position:static}#resumen{display:block;position:sticky;bottom:0;margin:12px -12px 0;padding:10px 12px;background:var(--sup);border-top:1px solid var(--eje);font-weight:600;font-size:14px;text-align:center}}
+</style>
+</head>
+<body>
+<div id="app" hidden><div>
+<button type="button" class="boton principal" id="bactualizar">Actualizar ahora</button>
+<progress id="avance" max="1" value="0" hidden></progress><span class="sub" id="mensaje" role="status"></span>
+<label><input type="checkbox" id="auto"> Actualizar sola cada dos días</label>
+</div></div>
+<nav id="pestanas" aria-label="Secciones"><button type="button" id="irdatos" aria-current="page">Estadísticas</button><button type="button" id="ircalc">Calculador</button></nav>
+<main id="pdatos">
+<h1>40k Chaser</h1>
+<p class="sub" id="estado"></p>
+<div id="avisos"></div>
+
+<div class="filtros">
+<label>Periodo<select id="periodo">
+<option value="1">Última semana</option><option value="4" selected>Últimas 4 semanas</option>
+<option value="8">Últimas 8 semanas</option><option value="12">Últimas 12 semanas</option>
+<option value="26">Últimas 26 semanas</option></select></label>
+<label>Facción<select id="faccion"></select></label>
+</div>
+
+<div class="cifras" id="cifras"></div>
+<div class="clave" aria-label="Código de colores del porcentaje de victorias">
+<span class="n5">Dominante, 55 % o más</span><span class="n4">Fuerte, 52–55 %</span><span class="n3">Equilibrada, 48–52 %, o pocas partidas</span><span class="n2">Floja, 45–48 %</span><span class="n1">Débil, menos de 45 %</span></div>
+
+<div class="dos">
+<section class="panel">
+<h2>Porcentaje de victorias por facción</h2>
+<p class="sub">El punto es el resultado y la línea, el margen de error del 95 %. La franja gris marca la zona equilibrada, 45–55 %.</p>
+<div class="tabla"><table><thead><tr><th>Facción</th><th class="graf"><svg id="escala" style="height:16px"></svg></th><th class="n">Victorias</th><th class="n">Cambio</th><th class="n">Partidas</th></tr></thead><tbody id="ranking"></tbody></table></div>
+<p class="sub" style="margin-top:8px">«Cambio»: puntos frente al periodo anterior de la misma duración. En gris y al final, facciones con menos de 30 partidas.</p>
+</section>
+<div class="col">
+<section class="panel" id="tend"></section>
+<section class="panel"><h2 id="tcruces"></h2><p class="sub" id="ncruces"></p><div class="tabla" id="cruces"></div></section>
+<section class="panel"><h2 id="tdest"></h2><p class="sub" id="ndest"></p><div class="tabla" id="dest"></div></section>
+</div>
+</div>
+
+<div class="dos" id="colores">
+<div class="col">
+<section class="panel"><h2>Colores más jugados</h2>
+<p class="sub" id="ncolores"></p><div class="tabla" id="usocolores"></div></section>
+<section class="panel"><h2>Victorias entre colores</h2>
+<p class="sub">Cada fila, contra el color de la columna. Debajo, victorias y derrotas. En gris, equilibrado o menos de 10 partidas.</p><div class="tabla" id="crucecolores"></div></section>
+</div>
+<section class="panel"><h2>Colores de cada ejército</h2>
+<p class="sub">Reparto de los jugadores de cada facción entre los cinco colores, y el que más llevan.</p>
+<div class="clave formas" id="clavecolores"></div><div class="tabla" id="colorejercito"></div></section>
+</div>
+<div class="dos">
+<section class="panel"><h2>Destacamentos más usados</h2>
+<p class="sub" id="nusados"></p><div class="tabla" id="usados"></div></section>
+<section class="panel"><h2>El favorito de cada ejército</h2>
+<p class="sub">El destacamento con más jugadores en cada facción y qué parte de sus jugadores lo lleva.</p><div class="tabla" id="favoritos"></div></section>
+</div>
+
+<section class="panel" id="mejores"><h2>Las 5 mejores listas de cada ejército</h2>
+<p class="sub">En el periodo elegido arriba. Primero las de menos derrotas; a igualdad, más victorias y torneo más grande. Una por jugador.</p>
+<div id="ejercitos"></div></section>
+
+<div class="filtros"><label>Fin de semana<select id="finde"></select></label></div>
+<div class="dos">
+<section class="panel"><h2>Resultados del fin de semana</h2>
+<p class="sub">X-0 y X-1: jugadores invictos o con una sola derrota. Presencia en top 4: por encima de 1 (verde), la facción llega más de lo que le toca por número de jugadores; por debajo (rojo), menos.</p>
+<div class="tabla" id="tfinde"></div></section>
+<div class="col">
+<section class="panel"><h2>Torneos</h2><div class="tabla" id="torneos"></div></section>
+<section class="panel"><h2>Mejores resultados</h2><div class="tabla" id="listas"></div></section>
+</div>
+</div>
+
+<footer>Datos de <a href="https://listhammer.info/stats">Listhammer</a>: torneos individuales a 2000 puntos, de 5 rondas o más y 16 jugadores o más. No cuentan los empates ni las partidas entre dos ejércitos de la misma facción. Web no oficial, sin relación con Games Workshop.</footer>
+</main>
+<main id="pcalc" hidden>
+<div class="titulo"><h1>Calculador de tiradas</h1><button type="button" class="boton" id="borrarcalc">Empezar de cero</button></div>
+<p class="sub">Escribe el ataque y el objetivo; el resultado cambia al momento. Reglas de la 11.ª edición.</p>
+<div class="calc">
+<div class="col">
+<div id="armas"></div>
+<div><button type="button" class="boton" id="otraarma">Añadir otra arma</button></div>
+<section class="panel" id="objetivo"></section>
+</div>
+<div class="fija"><section class="panel" id="resultado" aria-live="polite"></section></div>
+</div>
+<p class="sub" style="margin-top:16px;max-width:80ch">Cálculo exacto, no una simulación. Supone que todas las miniaturas del objetivo son iguales y que empiezan sin heridas perdidas. Las armas se resuelven en orden, y la reducción de daño se aplica también a las heridas devastadoras. Ataques y daño admiten dados: 3, D6, 2D3+1.</p>
+<div id="resumen"></div>
+</main>
+<div id="globo"></div>
+
+<script>
+// Motor del calculador: probabilidades exactas de un ataque (11.ª edición).
+const Tiradas = (() => {
+  // Una distribución es una lista: d[k] es la probabilidad de obtener k.
+  function convolucion(a, b) {
+    const r = new Array(a.length + b.length - 1).fill(0);
+    for (let i = 0; i < a.length; i++) if (a[i]) for (let j = 0; j < b.length; j++) r[i + j] += a[i] * b[j];
+    return r;
+  }
+  const media = d => d.reduce((s, p, k) => s + p * k, 0);
+  function leer(texto) {
+    const m = /^(?:(\d{0,2})D([36])(?:\+(\d{1,3}))?|(\d{1,3}))$/i.exec(String(texto).replace(/\s/g, ''));
+    if (!m) return null;
+    const fijo = n => [...new Array(n).fill(0), 1];
+    if (m[4] != null) return fijo(+m[4]);
+    let d = fijo(+(m[3] ?? 0));
+    const caras = +m[2], n = m[1] === '' ? 1 : +m[1];
+    if (n < 1 || n > 12) return null;
+    for (let i = 0; i < n; i++) d = convolucion(d, [0, ...new Array(caras).fill(1 / caras)]);
+    return d;
+  }
+  // Un D6 clasificado en 0 fallo, 1 éxito o 2 crítico. Solo se repite una vez.
+  function dado(clase, repetir) {
+    const p = [0, 0, 0];
+    for (let c = 1; c <= 6; c++) {
+      const k = clase(c), otra = repetir === 'unos' ? c === 1 : repetir === 'fallos' ? k === 0 : repetir === 'criticos' ? k < 2 : false;
+      if (!otra) p[k] += 1 / 6; else for (let q = 1; q <= 6; q++) p[clase(q)] += 1 / 36;
+    }
+    return p;
+  }
+  const entre = (x, a, b) => Math.max(a, Math.min(b, x));
+  const paraHerir = (f, r) => f >= 2 * r ? 2 : f > r ? 3 : f === r ? 4 : 2 * f <= r ? 6 : 5;
+
+  function arma(a, o, estado, letales) {
+    const tiro = a.tipo === 'disparo', indirecto = tiro && !a.torrente && a.indirecto !== 'no';
+    // La cobertura empeora la HP; no es un modificador a la tirada, así que no cuenta para el tope de ±1.
+    const cubierto = tiro && (o.cobertura === 'sigilo' || (o.cobertura === 'si' && !a.ignoraCobertura) || (indirecto && !(a.ignoraCobertura)));
+    const hab = entre(a.hab + (cubierto ? 1 : 0) - (tiro && a.picado ? 1 : 0), 2, 6);
+    const modI = entre(a.modImpactar + (tiro && a.pesada ? 1 : 0) - (o.menosImpactar ? 1 : 0), -1, 1);
+    const modH = entre(a.modHerir + (!tiro && a.lanza ? 1 : 0) - (o.menosHerir === 'si' || (o.menosHerir === 'fuerza' && a.f > o.r) ? 1 : 0), -1, 1);
+    const minimo = !indirecto ? 2 : a.indirecto === 'ayuda' ? 4 : 6;
+    const imp = a.torrente ? [0, 1, 0] : dado(c => c < minimo ? 0 : c >= a.critImpactar ? 2 : c + modI >= hab ? 1 : 0, indirecto ? 'no' : a.repImpactar);
+    const nec = paraHerir(a.f, o.r), critH = Math.min(6, a.anti || 6);
+    const her = dado(c => c === 1 ? 0 : c >= critH ? 2 : c + modH >= nec ? 1 : 0, a.repHerir);
+    let fallo = 0;
+    for (let c = 1; c <= 6; c++) if (c === 1 || !(c >= o.invul || c - a.fp >= o.salv)) fallo += 1 / 6;
+
+    // Probabilidad de que un impacto acabe haciendo daño, normal o con crítico letal.
+    const e = her[1] * fallo + her[2] * (a.devastadoras ? 1 : fallo), ec = letales ? fallo : e;
+    const sost = leer(a.sostenidos || '0'), mas = media(sost);
+    let ramas = [0], pot = [1];
+    for (const p of sost) {
+      convolucion(pot, [1 - ec, ec]).forEach((q, k) => ramas[k] = (ramas[k] ?? 0) + imp[2] * p * q);
+      pot = convolucion(pot, [1 - e, e]);
+    }
+    ramas[0] += imp[0] + imp[1] * (1 - e); ramas[1] = (ramas[1] ?? 0) + imp[1] * e;
+
+    // Ataques: los dados de cada arma se tiran por separado.
+    const extra = (tiro && a.mitad ? a.rapido : 0) + a.porCinco * Math.floor(o.miniaturas / 5);
+    let at = [1]; const una = [...new Array(extra).fill(0), ...a.ataques];
+    for (let i = 0; i < a.cantidad; i++) at = convolucion(at, una);
+    let danos = [0];
+    for (let i = at.length - 1; i >= 0; i--) {
+      danos = i === at.length - 1 ? [at[i]] : convolucion(danos, ramas);
+      if (i < at.length - 1) danos[0] += at[i];
+      while (danos.length > 1 && danos.at(-1) < 1e-15) danos.pop();
+    }
+
+    // Heridas que quita cada ataque que hace daño, tras reducirlo y tirar No hay dolor.
+    const quita = [];
+    a.dano.forEach((p, d) => {
+      if (!p) return;
+      let x = d + (tiro && a.mitad ? a.fusion : 0);
+      if (o.reduccion === 'mitad' || o.reduccion === 'ambas') x /= 2;
+      if (o.reduccion === 'uno' || o.reduccion === 'ambas') x -= 1;
+      x = Math.max(1, Math.ceil(x));
+      const pasa = o.dolor ? (o.dolor - 1) / 6 : 1; let b = [1];
+      for (let i = 0; i < x; i++) b = convolucion(b, [1 - pasa, pasa]);
+      b.forEach((q, k) => quita[k] = (quita[k] ?? 0) + p * q);
+    });
+    // Estado: heridas perdidas en total. Lo que sobra al matar una miniatura se pierde.
+    const paso = s => {
+      const r = new Array(s.length).fill(0), fin = s.length - 1; r[fin] = s[fin];
+      for (let h = 0; h < fin; h++) if (s[h] > 1e-16) {
+        const queda = o.heridas - h % o.heridas;
+        for (let k = 0; k < quita.length; k++) r[h + Math.min(k, queda)] += s[h] * quita[k];
+      }
+      return r;
+    };
+    const sal = new Array(estado.length).fill(0); let s = estado, resto = 1;
+    for (let k = 0; k < danos.length; k++) {
+      if (k) s = paso(s);
+      s.forEach((p, h) => sal[h] += danos[k] * p); resto -= danos[k];
+      if (resto < 1e-13) break;
+    }
+    const nA = media(at), nI = nA * (imp[1] + imp[2] * (1 + mas)), nC = nA * imp[2];
+    const pH = her[1] + her[2], nH = letales ? nC + (nI - nC) * pH : nI * pH;
+    return {estado: sal, pasos: [nA, nI, nH, media(danos)], letales};
+  }
+
+  function calcular(armas, o) {
+    let estado = new Array(o.miniaturas * o.heridas + 1).fill(0); estado[0] = 1;
+    const pasos = [0, 0, 0, 0]; let renuncia = false;
+    for (const a of armas) {
+      let r = arma(a, o, estado, a.letales);
+      // Con letales y devastadoras el jugador elige: se toma lo que más heridas quita de media.
+      if (a.letales && a.devastadoras) { const b = arma(a, o, estado, false); if (media(b.estado) > media(r.estado)) { r = b; renuncia = true; } }
+      estado = r.estado; r.pasos.forEach((x, i) => pasos[i] += x);
+    }
+    const bajas = new Array(o.miniaturas + 1).fill(0);
+    estado.forEach((p, h) => bajas[Math.floor(h / o.heridas)] += p);
+    return {heridas: estado, bajas, pasos, mediaHeridas: media(estado), mediaBajas: media(bajas), renuncia};
+  }
+  return {leer, calcular};
+})();
+</script>
+<script>
+const D = /*DATOS*/null;
+const MIN = 30;
+const $ = id => document.getElementById(id);
+const semanas = Object.keys(D.semanas).sort();
+const findes = Object.keys(D.findes).sort().reverse();
+const nf = new Intl.NumberFormat('es-ES', {useGrouping:'always'});
+const dec = (x, d=1) => x.toLocaleString('es-ES', {minimumFractionDigits:d, maximumFractionDigits:d});
+const pct = x => dec(x) + ' %';
+const dia = (s, o={day:'numeric', month:'short'}) => new Date(s + 'T12:00').toLocaleDateString('es-ES', o);
+
+// Los nombres vienen de fuera: siempre se insertan como texto, nunca como HTML.
+function el(tag, props={}, ...hijos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) k.startsWith('on') ? e.addEventListener(k.slice(2), v) : v != null && e.setAttribute(k, v);
+  e.append(...hijos.filter(h => h != null)); return e;
+}
+function svg(tag, props={}, texto) {
+  const e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [k, v] of Object.entries(props)) e.setAttribute(k, v);
+  if (texto != null) e.textContent = texto; return e;
+}
+function globo(ev, titulo, ...lineas) {
+  const g = $('globo'); g.replaceChildren(el('b', {}, titulo), ...lineas.map(l => el('div', {}, l)));
+  g.style.display = 'block';
+  g.style.left = Math.max(4, Math.min(ev.clientX + 14, innerWidth - g.offsetWidth - 8)) + 'px';
+  g.style.top = Math.max(4, Math.min(ev.clientY + 14, innerHeight - g.offsetHeight - 8)) + 'px';
+}
+const sinGlobo = () => $('globo').style.display = 'none';
+
+// Cinco niveles, del 1 (débil) al 5 (dominante). El número siempre acompaña al color.
+const nivel = p => p >= 55 ? 5 : p >= 52 ? 4 : p >= 48 ? 3 : p >= 45 ? 2 : 1;
+const pastilla = (texto, n, corta) => el('span', {class:`pas n${n}${corta ? ' corta' : ''}`}, texto);
+// Con muy pocas partidas el porcentaje no significa nada: se deja en gris.
+const pasPct = (v, d, min) => v + d ? pastilla(pct(100*v/(v+d)), v + d < min ? 3 : nivel(100*v/(v+d))) : '–';
+const pasRes = l => pastilla(`${l.v}-${l.d}` + (l.e ? `-${l.e}` : ''), l.d ? 4 : 5, true);
+
+function sumar(lista) {
+  const t = {};
+  for (const s of lista) for (const [f, [v, d]] of Object.entries(D.semanas[s])) {
+    (t[f] ??= [0, 0])[0] += v; t[f][1] += d;
+  }
+  return t;
+}
+function wilson(v, n) {
+  const z = 1.96, p = v / n, k = 1 + z*z/n, c = (p + z*z/(2*n)) / k;
+  const m = z * Math.sqrt(p*(1-p)/n + z*z/(4*n*n)) / k;
+  return [100*(c-m), 100*(c+m)];
+}
+function tabla(cabeceras, filas) {
+  if (!filas.length) return el('p', {class:'vacio'}, 'Sin datos todavía.');
+  return el('table', {}, el('thead', {}, el('tr', {}, ...cabeceras.map(([t, n]) => el('th', n ? {class:'n'} : {}, t)))),
+    el('tbody', {}, ...filas.map(f => el('tr', {}, ...f.map((c, i) => el('td', cabeceras[i][1] ? {class:'n'} : {}, c))))));
+}
+
+let X0 = 30, X1 = 70; const px = v => (Math.max(X0, Math.min(X1, v)) - X0) / (X1 - X0) * 100 + '%';
+
+function pintarRanking(datos, antes) {
+  const cuerpo = $('ranking'); cuerpo.replaceChildren();
+  // La escala se abre lo justo para que quepan los márgenes de las facciones fiables.
+  const lejos = Math.max(15, ...datos.filter(r => !r.pocas).map(r => Math.max(50 - r.lo, r.hi - 50)));
+  const medio = Math.min(50, Math.ceil(lejos / 5) * 5); X0 = 50 - medio; X1 = 50 + medio;
+  for (const r of datos) {
+    const color = `var(--n${r.pocas ? 3 : nivel(r.p)})`;
+    const s = svg('svg', {role:'img', 'aria-label':`${pct(r.p)}, margen de ${pct(r.lo)} a ${pct(r.hi)}`});
+    s.append(svg('rect', {x:px(45), width:1000/(X1-X0) + '%', y:0, height:28, fill:'var(--banda)'}),
+      svg('line', {x1:px(50), x2:px(50), y1:0, y2:28, stroke:'var(--eje)'}),
+      svg('line', {x1:px(r.lo), x2:px(r.hi), y1:14, y2:14, stroke:color, 'stroke-width':2, opacity:r.pocas ? .45 : 1}),
+      svg('circle', {cx:px(r.p), cy:14, r:5, fill:color, stroke:'var(--sup)', 'stroke-width':2, opacity:r.pocas ? .55 : 1}));
+    const a = antes[r.f], na = a ? a[0] + a[1] : 0;
+    const c = na >= MIN && !r.pocas ? r.p - 100*a[0]/na : null;
+    const elegir = () => { $('faccion').value = r.f; pintar(); };
+    cuerpo.append(el('tr', {class:`clic${r.pocas ? ' pocas' : ''}${r.f === $('faccion').value ? ' sel' : ''}`, onclick:elegir, onmouseleave:sinGlobo,
+      onmousemove:ev => globo(ev, `${r.f}: ${pct(r.p)}`, `${nf.format(r.v)} victorias, ${nf.format(r.d)} derrotas`, `Margen: ${dec(r.lo)}–${pct(r.hi)}`)},
+      el('td', {}, el('button', {type:'button'}, r.f)), el('td', {class:'graf'}, s), el('td', {class:'n'}, pasPct(r.v, r.d, MIN)),
+      el('td', {class:'n ' + (c == null || Math.abs(c) < .05 ? '' : c > 0 ? 'sube' : 'baja')}, c == null ? '–' : (c >= .05 ? '▲ ' : c <= -.05 ? '▼ ' : '') + dec(Math.abs(c))),
+      el('td', {class:'n'}, nf.format(r.n))));
+  }
+  const e = $('escala'); e.replaceChildren();
+  for (const v of medio > 22 ? [30, 50, 70] : [40, 50, 60]) e.append(svg('text', {x:px(v), y:12, 'text-anchor':'middle', 'font-size':11, fill:'var(--tinta2)'}, v + ' %'));
+}
+
+function pintarTendencia(f, usadas) {
+  const caja = $('tend');
+  // Con pocas semanas elegidas la línea no diría nada: se muestran al menos 8.
+  const eje = semanas.slice(-Math.max(8, usadas.length));
+  const pts = eje.map((s, i) => { const x = D.semanas[s][f]; const n = x ? x[0] + x[1] : 0; return n ? {i, s, n, p:100*x[0]/n} : null; }).filter(Boolean);
+  caja.replaceChildren(el('h2', {}, `${f}: victorias por semana`), el('p', {class:'sub'}, `Últimas ${eje.length} semanas. Las semanas con pocas partidas oscilan mucho.`));
+  if (!pts.length) return caja.append(el('p', {class:'vacio'}, 'Sin partidas en estas semanas.'));
+  const W = Math.max(280, caja.clientWidth - 38), H = 210, L = 40, R = 46, T = 10, B = 26;
+  const lo = Math.min(40, Math.floor(Math.min(...pts.map(p => p.p))/10)*10), hi = Math.max(60, Math.ceil(Math.max(...pts.map(p => p.p))/10)*10);
+  const x = i => L + (eje.length < 2 ? 0 : i/(eje.length-1)) * (W-L-R), y = v => T + (hi-v)/(hi-lo)*(H-T-B);
+  const s = svg('svg', {viewBox:`0 0 ${W} ${H}`, height:H, tabindex:0, role:'img', 'aria-label':`Tendencia de ${f}: ` + pts.map(p => `${dia(p.s)} ${pct(p.p)}`).join(', ')});
+  s.append(svg('rect', {x:L, width:W-L-R, y:y(55), height:y(45)-y(55), fill:'var(--banda)'}));
+  const paso = hi - lo > 50 ? 20 : 10;
+  for (let v = lo; v <= hi; v += paso) s.append(svg('line', {x1:L, x2:W-R, y1:y(v), y2:y(v), stroke:'var(--linea)'}), svg('text', {x:L-6, y:y(v)+4, 'text-anchor':'end', 'font-size':11, fill:'var(--tinta2)'}, v + ' %'));
+  const cada = Math.ceil(eje.length / Math.max(2, Math.floor((W-L-R)/62)));
+  eje.forEach((d, i) => { if ((eje.length-1-i) % cada === 0) s.append(svg('text', {x:x(i), y:H-7, 'text-anchor':'middle', 'font-size':11, fill:'var(--tinta2)'}, dia(d))); });
+  s.append(svg('polyline', {points:pts.map(p => `${x(p.i)},${y(p.p)}`).join(' '), fill:'none', stroke:'var(--serie)', 'stroke-width':2, 'stroke-linejoin':'round', 'stroke-linecap':'round'}));
+  if (pts.length < 27) for (const p of pts.slice(0, -1)) s.append(svg('circle', {cx:x(p.i), cy:y(p.p), r:4, fill:`var(--n${p.n < MIN ? 3 : nivel(p.p)})`, stroke:'var(--sup)', 'stroke-width':1.5}));
+  const u = pts.at(-1);
+  const guia = svg('line', {y1:T, y2:H-B, stroke:'var(--eje)', visibility:'hidden'}), marca = svg('circle', {r:5, cx:x(u.i), cy:y(u.p), fill:'var(--serie)', stroke:'var(--sup)', 'stroke-width':2});
+  s.append(guia, marca, svg('text', {x:x(u.i)+9, y:y(u.p)+4, 'font-size':12, fill:'var(--tinta)'}, Math.round(u.p) + ' %'));
+  let k = pts.length - 1;
+  const ver = ev => { const p = pts[k]; for (const a of ['x1','x2']) guia.setAttribute(a, x(p.i)); guia.setAttribute('visibility', 'visible'); marca.setAttribute('cx', x(p.i)); marca.setAttribute('cy', y(p.p)); globo(ev, pct(p.p), `Semana del ${dia(p.s)}`, `${nf.format(p.n)} partidas`); };
+  const quitar = () => { sinGlobo(); k = pts.length-1; guia.setAttribute('visibility', 'hidden'); marca.setAttribute('cx', x(u.i)); marca.setAttribute('cy', y(u.p)); };
+  s.addEventListener('pointermove', ev => { const r = s.getBoundingClientRect(), m = (ev.clientX-r.left)*W/r.width; k = pts.reduce((b, p, j) => Math.abs(x(p.i)-m) < Math.abs(x(pts[b].i)-m) ? j : b, 0); ver(ev); });
+  s.addEventListener('pointerleave', quitar); s.addEventListener('blur', quitar);
+  s.addEventListener('keydown', ev => { const d = {ArrowLeft:-1, ArrowRight:1}[ev.key]; if (!d) return; ev.preventDefault(); k = Math.max(0, Math.min(pts.length-1, k+d)); const r = s.getBoundingClientRect(); ver({clientX:r.left + x(pts[k].i)*r.width/W, clientY:r.top + y(pts[k].p)}); });
+  caja.append(s);
+}
+
+function pintarFaccion(f, usadas) {
+  // Cruces y destacamentos solo existen desde que el programa empezó a guardarlos.
+  const fs = findes.filter(d => usadas.includes(d)), cr = {}, de = {};
+  for (const d of fs) {
+    const x = D.findes[d].detalle?.[f]; if (!x) continue;
+    for (const [o, [v, p]] of Object.entries(x.cruces)) { (cr[o] ??= [0,0])[0] += v; cr[o][1] += p; }
+    for (const [o, [v, p, j]] of Object.entries(x.destacamentos)) { (de[o] ??= [0,0,0])[0] += v; de[o][1] += p; de[o][2] += j; }
+  }
+  const nota = fs.length === 1 ? 'Con 1 fin de semana guardado en este periodo; irá ganando fiabilidad con cada actualización.' : `Con ${fs.length} fines de semana guardados en este periodo.`;
+  $('tcruces').textContent = `${f}: enfrentamientos`; $('tdest').textContent = `${f}: destacamentos`;
+  $('ncruces').textContent = nota; $('ndest').textContent = 'Solo listas publicadas. Una lista con varios destacamentos cuenta en cada uno.';
+  const n = x => x[0] + x[1], orden = o => Object.entries(o).filter(([, x]) => n(x)).sort((a, b) => n(b[1]) - n(a[1])).slice(0, 10);
+  $('cruces').replaceChildren(tabla([['Rival'], ['Victorias', 1], ['V-D', 1]], orden(cr).map(([o, x]) => [o, pasPct(x[0], x[1], 10), `${x[0]}-${x[1]}`])));
+  $('dest').replaceChildren(tabla([['Destacamento'], ['Victorias', 1], ['V-D', 1], ['Jugadores', 1]], orden(de).map(([o, x]) => [o, pasPct(x[0], x[1], 10), `${x[0]}-${x[1]}`, nf.format(x[2])])));
+}
+
+// Color y forma de cada disposición en las cartas del juego, aclarados para fondo oscuro.
+const COLORES = {
+  'Take and Hold': ['Verde', '#2e9e4f', 'M2 1h12v9l-6 5-6-5z'],
+  'Purge the Foe': ['Rojo', '#d6404f', 'M1 2h14L8 15z'],
+  'Priority Assets': ['Amarillo', '#d9ae1e', 'M8 0l8 8-8 8-8-8z'],
+  'Reconnaissance': ['Turquesa', '#23b5b0', 'M8 1a7 7 0 1 0 0 14A7 7 0 1 0 8 1z'],
+  'Disruption': ['Azul', '#3f86d8', 'M4 1h8l4 7-4 7H4L0 8z'],
+};
+function simbolo(d) {
+  const [c, hex, forma] = COLORES[d], s = svg('svg', {class:'simbolo', viewBox:'0 0 16 16', role:'img', 'aria-label':c});
+  s.append(svg('title', {}, `${c}: ${d}`), svg('path', {d:forma, fill:hex})); return s;
+}
+function pintarColores(usadas) {
+  const fs = findes.filter(d => usadas.includes(d) && D.findes[d].disposiciones), uso = {}, cr = {}, ej = {};
+  for (const d of fs) {
+    const x = D.findes[d].disposiciones;
+    for (const [n, [v, p, j]] of Object.entries(x.uso)) { const u = uso[n] ??= [0, 0, 0]; u[0] += v; u[1] += p; u[2] += j; }
+    for (const [a, o] of Object.entries(x.cruces)) for (const [b, [v, p]] of Object.entries(o)) { const c = (cr[a] ??= {})[b] ??= [0, 0]; c[0] += v; c[1] += p; }
+    for (const [f, y] of Object.entries(D.findes[d].detalle ?? {})) for (const [n, j] of Object.entries(y.disposiciones ?? {})) { const e = ej[f] ??= {}; e[n] = (e[n] ?? 0) + j; }
+  }
+  const orden = Object.keys(COLORES).filter(n => uso[n]).sort((a, b) => uso[b][2] - uso[a][2]);
+  const total = orden.reduce((s, n) => s + uso[n][2], 0), max = orden.length ? uso[orden[0]][2] : 1;
+  $('ncolores').textContent = `El color de una lista es su disposición. ${fs.length === 1 ? 'Con 1 fin de semana guardado' : `Con ${fs.length} fines de semana guardados`} en este periodo; ${nf.format(total)} jugadores con el color identificado.`;
+  $('usocolores').replaceChildren(tabla([['Color'], ['Jugadores'], ['Uso', 1], ['Victorias', 1], ['V-D', 1]], orden.map(n => {
+    const [v, d, j] = uso[n];
+    return [el('div', {}, simbolo(n), COLORES[n][0], el('div', {class:'sub'}, n)), el('div', {class:'uso', style:`--c:${COLORES[n][1]}`}, el('i', {style:`width:${65*j/max}%`}), nf.format(j)), pct(100*j/total), pasPct(v, d, 10), `${v}-${d}`];
+  })));
+  if (!orden.length) { $('crucecolores').replaceChildren(tabla([], [])); $('colorejercito').replaceChildren(tabla([], [])); $('clavecolores').replaceChildren(); return; }
+  const m = el('table', {class:'matriz'}, el('thead', {}, el('tr', {}, el('th', {}, 'Contra'), ...orden.map(n => el('th', {}, simbolo(n), el('div', {}, COLORES[n][0]))))),
+    el('tbody', {}, ...orden.map(a => el('tr', {}, el('td', {}, simbolo(a), COLORES[a][0]), ...orden.map(b => {
+      const c = cr[a]?.[b]; return a === b || !c ? el('td', {class:'sub'}, '–') : el('td', {}, pasPct(c[0], c[1], 10), el('div', {class:'sub'}, `${c[0]}-${c[1]}`));
+    })))));
+  $('crucecolores').replaceChildren(m);
+  $('clavecolores').replaceChildren(...orden.map(n => el('span', {}, simbolo(n), `${COLORES[n][0]}, ${n}`)));
+  $('colorejercito').replaceChildren(tabla([['Ejército'], ['Reparto'], ['Más jugado']], Object.keys(ej).sort((a, b) => a.localeCompare(b, 'es')).map(f => {
+    const e = ej[f], s = orden.reduce((x, n) => x + (e[n] ?? 0), 0); if (!s) return null;
+    const alto = Math.max(...orden.map(n => e[n] ?? 0)), lideres = orden.filter(n => e[n] === alto);
+    const texto = orden.filter(n => e[n]).map(n => `${COLORES[n][0]} ${e[n]}`).join(', ');
+    return [f, el('div', {class:'reparto', role:'img', title:texto, 'aria-label':texto}, ...orden.filter(n => e[n]).map(n => el('i', {style:`flex:${e[n]};background:${COLORES[n][1]}`}))),
+      el('span', {}, ...lideres.map(simbolo), lideres.length > 1 ? `Empate, ${Math.round(100*alto/s)} %` : `${COLORES[lideres[0]][0]}, ${Math.round(100*alto/s)} %`)];
+  }).filter(Boolean)));
+}
+
+function pintarDestacamentos(usadas) {
+  const fs = findes.filter(d => usadas.includes(d)), total = {}, porFac = {}, jug = {};
+  for (const d of fs) {
+    for (const [f, x] of Object.entries(D.findes[d].facciones)) jug[f] = (jug[f] ?? 0) + x.jugadores;
+    for (const [f, x] of Object.entries(D.findes[d].detalle ?? {})) for (const [n, [v, p, j]] of Object.entries(x.destacamentos)) {
+      // Los capítulos de marines comparten destacamentos: se suman y se listan las facciones.
+      const t = total[n] ??= {n, v:0, d:0, j:0, fac:{}}, q = (porFac[f] ??= {})[n] ??= {n, v:0, d:0, j:0};
+      for (const o of [t, q]) { o.v += v; o.d += p; o.j += j; }
+      t.fac[f] = (t.fac[f] ?? 0) + j;
+    }
+  }
+  const orden = o => Object.values(o).filter(x => x.j).sort((a, b) => b.j - a.j || (b.v + b.d) - (a.v + a.d));
+  const top = orden(total).slice(0, 20), max = top[0]?.j ?? 1;
+  const color = x => x.v + x.d < 10 ? 3 : nivel(100*x.v/(x.v + x.d));
+  $('nusados').textContent = `${fs.length === 1 ? 'Con 1 fin de semana guardado' : `Con ${fs.length} fines de semana guardados`} en este periodo. La barra mide los jugadores; su color, el porcentaje de victorias. Solo listas publicadas, y una lista con varios destacamentos cuenta en cada uno.`;
+  $('usados').replaceChildren(tabla([['Destacamento'], ['Jugadores'], ['Victorias', 1], ['V-D', 1]], top.map(x => {
+    const fac = Object.entries(x.fac).sort((a, b) => b[1] - a[1]).map(([f]) => f);
+    return [el('div', {}, x.n, el('div', {class:'sub'}, fac.slice(0, 2).join(', ') + (fac.length > 2 ? ` y ${fac.length - 2} más` : ''))),
+      el('div', {class:`uso n${color(x)}`}, el('i', {style:`width:${70*x.j/max}%`}), nf.format(x.j)), pasPct(x.v, x.d, 10), `${x.v}-${x.d}`];
+  })));
+  $('favoritos').replaceChildren(tabla([['Ejército'], ['Destacamento'], ['Uso', 1], ['Victorias', 1]],
+    Object.keys(porFac).sort((a, b) => a.localeCompare(b, 'es')).map(f => [f, orden(porFac[f])[0]]).filter(([, x]) => x)
+      .map(([f, x]) => [f, x.n, el('span', {title:`${x.j} de ${jug[f]} jugadores`}, jug[f] ? Math.round(100*x.j/jug[f]) + ' %' : '–'), pasPct(x.v, x.d, 10)])));
+}
+
+async function copiar(texto, boton) {
+  let ok = true;
+  try { await navigator.clipboard.writeText(texto); }
+  catch { const a = el('textarea'); a.value = texto; document.body.append(a); a.select(); ok = document.execCommand('copy'); a.remove(); }
+  boton.textContent = ok ? 'Copiada' : 'No se pudo copiar'; setTimeout(() => boton.textContent = 'Copiar lista', 1800);
+}
+function filaLista(l, i) {
+  const hueco = el('div');
+  const ver = el('button', {type:'button', class:'boton', 'aria-expanded':'false', onclick:() => {
+    const abrir = !hueco.firstChild; hueco.replaceChildren(); ver.setAttribute('aria-expanded', abrir); ver.textContent = abrir ? 'Ocultar' : 'Ver lista';
+    if (abrir) { const c = el('button', {type:'button', class:'boton', onclick:() => copiar(l.texto, c)}, 'Copiar lista'); hueco.append(el('div', {class:'texto'}, c, el('pre', {}, l.texto))); }
+  }}, 'Ver lista');
+  return el('li', {}, el('div', {class:'lista'}, el('span', {class:'sub'}, String(i + 1)), el('span', {}, pasRes(l)),
+    el('div', {}, l.jugador, el('div', {class:'sub'}, enlace(l.torneo, l.uid), ` · ${nf.format(l.asistentes)} jugadores · ${dia(l.fecha)}`)),
+    el('div', {}, l.destacamento || 'Destacamento sin indicar', el('div', {class:'sub'}, COLORES[l.disposicion] ? simbolo(l.disposicion) : null, l.disposicion)), ver), hueco);
+}
+function pintarMejores(k, sumas) {
+  const caja = $('ejercitos'), abiertos = new Set([...caja.querySelectorAll('details[open]')].map(d => d.dataset.f));
+  const por = D.mejores?.periodos[k] ?? {};
+  caja.replaceChildren(...Object.keys(por).sort((a, b) => a.localeCompare(b, 'es')).map(f => {
+    const ls = por[f].map(i => D.mejores.listas[i]), [v, d] = sumas[f] ?? [0, 0];
+    // La web solo da las 25 listas más recientes: puede no cubrirse todo el periodo.
+    const desde = D.mejores.desde[f], corto = desde && desde > semanas.slice(-k)[0] ? ` · guardadas desde el ${dia(desde)}` : '';
+    return el('details', {class:'ej', 'data-f':f, open:abiertos.has(f) ? '' : null},
+      el('summary', {}, f, pasPct(v, d, MIN), el('span', {class:'sub'}, ls.length ? `${ls.length} ${ls.length === 1 ? 'lista' : 'listas'}${corto}` : 'sin listas')),
+      ls.length ? el('ol', {}, ...ls.map(filaLista)) : el('p', {class:'vacio', style:'padding:0 12px 10px'}, 'Nadie ha quedado invicto o con una sola derrota con lista publicada en este periodo.'));
+  }));
+}
+
+let periodoListas;
+function pintar() {  sinGlobo();
+  const k = +$('periodo').value, usadas = semanas.slice(-k), previas = semanas.slice(-2*k, -k);
+  const antes = previas.length === k ? sumar(previas) : {};
+  const datos = Object.entries(sumar(usadas)).filter(([, [v, d]]) => v + d).map(([f, [v, d]]) => {
+    const n = v + d, [lo, hi] = wilson(v, n); return {f, v, d, n, p:100*v/n, lo, hi, pocas:n < MIN};
+  }).sort((a, b) => a.pocas - b.pocas || b.p - a.p);
+  const fiables = datos.filter(r => !r.pocas), masJugada = [...datos].sort((a, b) => b.n - a.n)[0];
+  const cifra = (t, v, s) => el('div', {class:'panel'}, el('span', {class:'sub'}, t), el('b', {}, v), el('span', {class:'sub'}, ...[s].flat()));
+  $('cifras').replaceChildren(
+    cifra('Partidas analizadas', nf.format(Math.round(datos.reduce((a, r) => a + r.n, 0)/2)), usadas.length > 1 ? `semanas del ${dia(usadas[0])} al ${dia(usadas.at(-1))}` : `semana del ${dia(usadas[0])}`),
+    cifra('Mejor porcentaje de victorias', fiables[0]?.f ?? '–', fiables[0] ? [pasPct(fiables[0].v, fiables[0].d, MIN), ` en ${nf.format(fiables[0].n)} partidas`] : 'faltan partidas'),
+    cifra('Más jugada', masJugada.f, `${nf.format(masJugada.n)} partidas`),
+    cifra('En la zona equilibrada', `${fiables.filter(r => r.p >= 45 && r.p <= 55).length} de ${fiables.length}`, 'facciones entre 45 % y 55 %'));
+  pintarRanking(datos, antes);
+  if (periodoListas !== k) { periodoListas = k; pintarMejores(k, sumar(usadas)); pintarColores(usadas); pintarDestacamentos(usadas); }
+  pintarTendencia($('faccion').value, usadas); pintarFaccion($('faccion').value, usadas);
+}
+
+const enlace = (t, uid) => /^[\w-]+$/.test(uid) ? el('a', {href:'https://listhammer.info/events/' + uid, target:'_blank', rel:'noreferrer'}, t) : t;
+function pintarFinde() {
+  const w = D.findes[$('finde').value]; if (!w) return;
+  const fs = Object.entries(w.facciones).sort((a, b) => b[1].jugadores - a[1].jugadores);
+  $('tfinde').replaceChildren(tabla([['Facción'], ['Jugadores', 1], ['Victorias', 1], ['X-0', 1], ['X-1', 1], ['Top 4', 1], ['Torneos ganados', 1], ['Presencia en top 4', 1]],
+    fs.map(([f, x]) => [f, nf.format(x.jugadores), pasPct(x.v, x.d, MIN), x.x0 ? pastilla(x.x0, 5, true) : '0', x.x1 ? pastilla(x.x1, 4, true) : '0', String(x.top4), x.torneos ? pastilla(x.torneos, 5, true) : '0', pastilla(dec(x.sobrerrep, 2), x.sobrerrep >= 1.5 ? 5 : x.sobrerrep >= 1.1 ? 4 : x.sobrerrep >= .9 ? 3 : x.sobrerrep >= .5 ? 2 : 1, true)])));
+  $('torneos').replaceChildren(tabla([['Torneo'], ['País'], ['Jugadores', 1]], w.torneos.map(t => [enlace(t.nombre, t.uid), t.pais, nf.format(t.jugadores)])));
+  const ls = D.listas.filter(l => l.fecha >= w.inicio && l.fecha <= w.fin).sort((a, b) => a.d - b.d || b.v - a.v || b.asistentes - a.asistentes).slice(0, 15);
+  $('listas').replaceChildren(tabla([['Jugador'], ['Facción y destacamento'], ['Resultado', 1]], ls.map(l => [
+    el('div', {}, l.jugador, el('div', {class:'sub'}, enlace(l.torneo, l.uid))), el('div', {}, l.faccion, el('div', {class:'sub'}, l.destacamento)), pasRes(l)])));
+}
+
+if (!D || !semanas.length) {
+  document.querySelector('main').replaceChildren(el('h1', {}, '40k Chaser'), el('p', {}, 'Aún no hay datos. Pulsa «Actualizar ahora» para descargarlos.'));
+} else {
+  const act = new Date(D.actualizado);
+  $('estado').textContent = 'Estadísticas de torneos de Warhammer 40k. Actualizado el ' + act.toLocaleString('es-ES', {dateStyle:'long', timeStyle:'short'});
+  const avisos = [...D.avisos]; const dias = Math.floor((Date.now() - act) / 864e5);
+  if (dias >= 4) avisos.unshift(`Hace ${dias} días que no se actualiza.`);
+  if (avisos.length) $('avisos').append(el('div', {class:'aviso'}, avisos.join('. ')));
+  const todas = [...new Set(semanas.flatMap(s => Object.keys(D.semanas[s])))].sort((a, b) => a.localeCompare(b, 'es'));
+  $('faccion').append(...todas.map(f => el('option', {}, f)));
+  const t = Object.entries(sumar(semanas.slice(-4))).sort((a, b) => b[1][0]+b[1][1]-a[1][0]-a[1][1]); $('faccion').value = t[0][0];
+  $('finde').append(...findes.map(d => el('option', {value:d}, `${dia(D.findes[d].inicio)} – ${dia(D.findes[d].fin, {day:'numeric', month:'short', year:'numeric'})}`)));
+  $('periodo').onchange = $('faccion').onchange = pintar; $('finde').onchange = pintarFinde;
+  let ancho = innerWidth; addEventListener('resize', () => { if (innerWidth !== ancho) { ancho = innerWidth; pintar(); } });
+  pintar(); pintarFinde();
+}
+
+// Calculador de tiradas. Cada campo: [clave, etiqueta, clase, opciones o límites, solo para].
+const REPETIR = [['no', 'No'], ['unos', 'Los 1'], ['fallos', 'Los fallos'], ['criticos', 'Todo menos críticos']];
+const MOD = [[-1, '−1'], [0, 'Sin cambio'], [1, '+1']];
+const mas = (a, b) => { const r = []; for (let i = a; i <= b; i++) r.push([i, i + '+']); return r; };
+const ARMA = [
+  ['cantidad', 'Armas', 'n', [1, 100]], ['ataques', 'Ataques (A)', 'dado'], ['hab', 'HP / HA', 'op', mas(2, 6)],
+  ['f', 'Fuerza (F)', 'n', [1, 40]], ['fp', 'FP', 'op', [0, 1, 2, 3, 4, 5, 6].map(x => [x, x ? '−' + x : '0'])], ['dano', 'Daño (D)', 'dado']];
+const REGLAS = [
+  ['repImpactar', 'Repetir para impactar', 'op', REPETIR], ['repHerir', 'Repetir para herir (Twin-linked: fallos)', 'op', REPETIR],
+  ['modImpactar', 'Modificador para impactar', 'op', MOD], ['modHerir', 'Modificador para herir', 'op', MOD],
+  ['sostenidos', 'Impactos sostenidos (Sustained Hits)', 'op', [['', 'No'], ['1', '1'], ['2', '2'], ['3', '3'], ['D3', 'D3']]],
+  ['critImpactar', 'Impacto crítico con', 'op', [[6, '6'], [5, '5+'], [4, '4+'], [3, '3+'], [2, '2+']]],
+  ['anti', 'Anti: herida crítica con', 'op', [[0, 'No tiene'], [5, '5+'], [4, '4+'], [3, '3+'], [2, '2+']]],
+  ['porCinco', 'Ataques extra por cada 5 (Blast, Cleave)', 'n', [0, 10]],
+  ['indirecto', 'Fuego indirecto (Indirect Fire)', 'op', [['no', 'No'], ['ayuda', 'Quieto y con visión amiga'], ['ciego', 'Resto de casos']], 'disparo'],
+  ['letales', 'Impactos letales (Lethal Hits)', 'si'], ['devastadoras', 'Heridas devastadoras (Devastating Wounds)', 'si'],
+  ['torrente', 'Torrente (Torrent)', 'si', null, 'disparo'], ['ignoraCobertura', 'Ignora cobertura (Ignores Cover)', 'si', null, 'disparo'],
+  ['pesada', 'Pesada, sin haberse movido (Heavy)', 'si', null, 'disparo'], ['picado', 'Dispara desde altura (Plunging Fire)', 'si', null, 'disparo'],
+  ['lanza', 'Lanza, tras cargar (Lance)', 'si', null, 'cuerpo'], ['mitad', 'A media distancia o menos', 'si', null, 'disparo'],
+  ['rapido', 'Fuego rápido (Rapid Fire), a media distancia', 'n', [0, 20], 'disparo'], ['fusion', 'Fusión (Melta), a media distancia', 'n', [0, 10], 'disparo']];
+const OBJETIVO = [
+  ['miniaturas', 'Miniaturas', 'n', [1, 50]], ['r', 'Resistencia (R)', 'n', [1, 30]], ['salv', 'Salvación', 'op', [...mas(2, 6), [7, 'No tiene']]],
+  ['invul', 'Invulnerable', 'op', [[7, 'No tiene'], ...mas(2, 6)]], ['heridas', 'Heridas (H)', 'n', [1, 50]], ['dolor', 'No hay dolor', 'op', [[0, 'No tiene'], ...mas(2, 6)]]];
+const DEFENSAS = [
+  ['cobertura', 'Cobertura', 'op', [['no', 'No'], ['si', 'Sí'], ['sigilo', 'Sigilo (Stealth)']]],
+  ['reduccion', 'Reducción de daño', 'op', [['no', 'No'], ['uno', '−1 al daño'], ['mitad', 'Mitad de daño'], ['ambas', 'Mitad y −1']]],
+  ['menosHerir', '−1 para herirle', 'op', [['no', 'No'], ['si', 'Siempre'], ['fuerza', 'Si F es mayor que R']]],
+  ['menosImpactar', '−1 para impactarle', 'si']];
+const nuevaArma = () => ({tipo:'disparo', cantidad:10, ataques:'2', hab:3, f:4, fp:1, dano:'1', repImpactar:'no', repHerir:'no', modImpactar:0, modHerir:0,
+  sostenidos:'', critImpactar:6, anti:0, porCinco:0, indirecto:'no', letales:false, devastadoras:false, torrente:false, ignoraCobertura:false,
+  pesada:false, picado:false, lanza:false, mitad:false, rapido:0, fusion:0});
+const nuevoCalculo = () => ({armas:[nuevaArma()], objetivo:{miniaturas:10, r:4, salv:3, invul:7, heridas:2, dolor:0, cobertura:'no', reduccion:'no', menosHerir:'no', menosImpactar:false}});
+let calculo = nuevoCalculo();
+try { // Recupera lo último que se escribió, si sigue teniendo la forma esperada.
+  const g = JSON.parse(localStorage.getItem('calculador')), casar = (base, x) => Object.fromEntries(Object.entries(base).map(([k, v]) => [k, typeof x?.[k] === typeof v ? x[k] : v]));
+  if (g?.armas?.length) calculo = {armas:g.armas.slice(0, 6).map(a => casar(nuevaArma(), a)), objetivo:casar(calculo.objetivo, g.objetivo)};
+} catch {}
+
+const valido = ([, , clase, lim], v) => clase === 'dado' ? !!Tiradas.leer(v) && Tiradas.leer(v)[0] !== 1 : clase === 'n' ? Number.isInteger(v) && v >= lim[0] && v <= lim[1] : true;
+function campo(def, o) {
+  const [k, texto, clase, op] = def;
+  const poner = (e, v) => { o[k] = v; e.setAttribute('aria-invalid', !valido(def, v)); calcularTiradas(); };
+  if (clase === 'si') return el('label', {class:'marca'}, el('input', {type:'checkbox', checked:o[k] ? '' : null, onchange:ev => poner(ev.target, ev.target.checked)}), texto);
+  if (clase === 'op') {
+    const s = el('select', {onchange:ev => poner(ev.target, op[ev.target.selectedIndex][0])}, ...op.map(([, t]) => el('option', {}, t)));
+    s.selectedIndex = Math.max(0, op.findIndex(([v]) => v === o[k])); return el('label', {}, texto, s);
+  }
+  const props = clase === 'n' ? {type:'number', inputmode:'numeric', min:op[0], max:op[1]} : {type:'text', autocomplete:'off', autocapitalize:'characters', spellcheck:'false', maxlength:8};
+  return el('label', {}, texto, el('input', {...props, value:o[k], 'aria-invalid':!valido(def, o[k]), onfocus:ev => ev.target.select(),
+    oninput:ev => poner(ev.target, clase === 'n' ? (ev.target.value === '' ? NaN : +ev.target.value) : ev.target.value)}));
+}
+const sirve = a => ([, , , , solo]) => !solo || solo === a.tipo;
+function pintarCalculador() {
+  $('armas').replaceChildren(...calculo.armas.map((a, i) => {
+    const tipo = el('select', {'aria-label':'Tipo de ataque', onchange:ev => { a.tipo = ev.target.value; pintarCalculador(); }}, el('option', {value:'disparo'}, 'Disparo'), el('option', {value:'cuerpo'}, 'Cuerpo a cuerpo'));
+    tipo.value = a.tipo;
+    const reglas = REGLAS.filter(sirve(a)), marcas = reglas.filter(d => d[2] === 'si'), resto = reglas.filter(d => d[2] !== 'si');
+    return el('section', {class:'panel'}, el('div', {class:'titulo'}, el('h2', {}, calculo.armas.length > 1 ? `Arma ${i + 1}` : 'Atacante'), el('div', {}, tipo, ' ',
+        calculo.armas.length > 1 ? el('button', {type:'button', class:'boton', onclick:() => { calculo.armas.splice(i, 1); pintarCalculador(); }}, 'Quitar') : null)),
+      el('div', {class:'campos'}, ...ARMA.map(d => campo(d[0] === 'hab' ? [d[0], a.tipo === 'disparo' ? 'HP' : 'HA', ...d.slice(2)] : d, a))),
+      el('details', {class:'mas', open:a.abierta ? '' : null, ontoggle:ev => Object.defineProperty(a, 'abierta', {value:ev.target.open, configurable:true, enumerable:false})},
+        el('summary', {}, 'Habilidades y repeticiones ', el('span', {class:'sub activas'})),
+        el('div', {class:'campos anchos'}, ...resto.map(d => campo(d, a))), el('div', {class:'campos anchos'}, ...marcas.map(d => campo(d, a)))));
+  }));
+  $('otraarma').hidden = calculo.armas.length >= 6;
+  $('objetivo').replaceChildren(el('h2', {}, 'Objetivo'), el('div', {class:'campos'}, ...OBJETIVO.map(d => campo(d, calculo.objetivo))), el('div', {class:'campos anchos'}, ...DEFENSAS.map(d => campo(d, calculo.objetivo))));
+  calcularTiradas();
+}
+function calcularTiradas() {
+  try { localStorage.setItem('calculador', JSON.stringify(calculo)); } catch {}
+  const o = calculo.objetivo, base = nuevaArma();
+  document.querySelectorAll('#armas .activas').forEach((e, i) => { const a = calculo.armas[i], n = REGLAS.filter(sirve(a)).filter(([k]) => a[k] !== base[k]).length; e.textContent = n ? `(${n} ${n === 1 ? 'activa' : 'activas'})` : ''; });
+  const caja = $('resultado'), aviso = t => { caja.replaceChildren(el('h2', {}, 'Resultado'), el('p', {class:'vacio'}, t)); $('resumen').textContent = t; };
+  const mal = [...calculo.armas.flatMap(a => [...ARMA, ...REGLAS.filter(sirve(a))].filter(d => !valido(d, a[d[0]]))), ...OBJETIVO.filter(d => !valido(d, o[d[0]]))];
+  if (mal.length) return aviso(`Revisa: ${[...new Set(mal.map(d => d[1]))].join(', ')}.`);
+  const armas = calculo.armas.map(a => ({...a, ataques:Tiradas.leer(a.ataques), dano:Tiradas.leer(a.dano)}));
+  if (armas.reduce((s, a) => s + a.cantidad * (a.ataques.length - 1 + a.porCinco * 10 + a.rapido), 0) > 1500) return aviso('Son demasiados ataques para un solo cálculo. Reduce las armas o los ataques.');
+  const r = Tiradas.calcular(armas, o), una = o.miniaturas === 1, prob = p => p > .9995 && p < .999999 ? '>99,9 %' : p > 0 && p < .001 ? '<0,1 %' : pct(100*p);
+  const acaba = r.bajas.at(-1), cifra = (t, v) => el('div', {}, el('span', {class:'sub'}, t), el('b', {}, v));
+  const dist = una ? r.heridas : r.bajas, filas = []; let cola = 1;
+  for (let k = 1; k < dist.length; k++) { cola -= dist[k - 1]; if (cola < .005) break; filas.push([k, Math.min(1, cola)]); }
+  // Con muchas heridas se agrupa para que la lista quepa en pantalla.
+  const cada = Math.ceil(filas.length / 16), ver = filas.filter(([k], i) => k % cada === 0 || i === filas.length - 1);
+  caja.replaceChildren(el('h2', {}, 'Resultado'),
+    el('div', {class:'grandes'}, cifra('Bajas de media', dec(r.mediaBajas)), cifra('Heridas quitadas', dec(r.mediaHeridas)), cifra(una ? 'Destruirla' : 'Destruir la unidad', prob(acaba))),
+    el('div', {class:'tabla'}, tabla([['Ataques', 1], ['Impactos', 1], ['Heridas', 1], ['Sin salvar', 1]], [r.pasos.map(x => dec(x))])),
+    el('h2', {style:'margin-top:18px'}, una ? 'Probabilidad de quitar heridas' : 'Probabilidad de bajas'),
+    filas.length ? el('ul', {class:'barras'}, ...ver.map(([k, p]) => el('li', {}, el('span', {}, k === dist.length - 1 ? (k === 1 ? '1' : `Las ${k}`) : `${k} o más`), el('span', {}, el('i', {style:`width:${100*p}%`})), el('span', {class:'n'}, prob(p))))) : el('p', {class:'vacio'}, 'Es casi imposible causar bajas.'),
+    r.renuncia ? el('p', {class:'sub', style:'margin-top:10px'}, 'Aquí conviene no usar los impactos letales y tirar para herir, para buscar heridas devastadoras. El cálculo ya lo hace.') : '');
+  $('resumen').textContent = `${una ? `Heridas ${dec(r.mediaHeridas)}` : `Bajas ${dec(r.mediaBajas)}`} · Destruir ${prob(acaba)}`;
+}
+function irA(calc) {
+  sinGlobo(); $('pdatos').hidden = calc; $('pcalc').hidden = !calc;
+  for (const [id, si] of [['irdatos', !calc], ['ircalc', calc]]) si ? $(id).setAttribute('aria-current', 'page') : $(id).removeAttribute('aria-current');
+  scrollTo(0, 0); if (!calc && D && semanas.length) pintar();
+}
+$('irdatos').onclick = () => irA(false); $('ircalc').onclick = () => irA(true);
+$('otraarma').onclick = () => { calculo.armas.push(nuevaArma()); pintarCalculador(); $('armas').lastChild.scrollIntoView({block:'nearest'}); };
+$('borrarcalc').onclick = () => { calculo = nuevoCalculo(); pintarCalculador(); };
+pintarCalculador();
+
+// Barra de la aplicación: solo aparece dentro de la ventana de 40k Chaser.
+addEventListener('pywebviewready', async () => {
+  const api = pywebview.api, b = $('bactualizar'), p = $('avance'), m = $('mensaje'), auto = $('auto');
+  $('app').hidden = false;
+  let seguia = false;
+  async function mirar() {
+    const e = await api.estado();
+    b.disabled = e.activo; p.hidden = !e.activo;
+    if (e.activo) {
+      seguia = true; p.max = e.total; p.value = e.hecho;
+      m.textContent = `Descargando resultados, ${e.hecho} de ${e.total}`; setTimeout(mirar, 500);
+    } else if (seguia) { if (e.error) { m.textContent = e.error; seguia = false; } else location.reload(); }
+  }
+  b.onclick = async () => { m.textContent = ''; seguia = true; await api.actualizar(); mirar(); };
+  auto.onchange = async () => {
+    auto.disabled = true; const quiero = auto.checked; auto.checked = await api.automatica(quiero); auto.disabled = false;
+    m.textContent = auto.checked !== quiero ? 'Windows no ha permitido el cambio.' : quiero ? 'Se actualizará cada dos días a las 10:00.' : 'Actualización automática desactivada.';
+  };
+  mirar(); auto.checked = await api.es_automatica();
+});
+</script>
+</body>
+</html>
