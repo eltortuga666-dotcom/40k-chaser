@@ -1,0 +1,6994 @@
+{
+ "actualizado": "2026-12-22T00:16:57+00:00",
+ "avisos": [],
+ "semanas": {
+  "2026-06-28": {
+   "Adepta Sororitas": [
+    24,
+    23
+   ],
+   "Adeptus Custodes": [
+    56,
+    57
+   ],
+   "Adeptus Mechanicus": [
+    29,
+    27
+   ],
+   "Aeldari": [
+    36,
+    39
+   ],
+   "Astra Militarum": [
+    32,
+    53
+   ],
+   "Black Templars": [
+    20,
+    21
+   ],
+   "Blood Angels": [
+    46,
+    43
+   ],
+   "Chaos Daemons": [
+    50,
+    37
+   ],
+   "Chaos Knights": [
+    13,
+    18
+   ],
+   "Chaos Space Marines": [
+    48,
+    51
+   ],
+   "Dark Angels": [
+    25,
+    39
+   ],
+   "Death Guard": [
+    40,
+    55
+   ],
+   "Deathwatch": [
+    6,
+    4
+   ],
+   "Drukhari": [
+    17,
+    16
+   ],
+   "Emperor's Children": [
+    72,
+    51
+   ],
+   "Genestealer Cult": [
+    16,
+    16
+   ],
+   "Grey Knights": [
+    34,
+    32
+   ],
+   "Imperial Agents": [
+    3,
+    7
+   ],
+   "Imperial Knights": [
+    57,
+    69
+   ],
+   "Leagues of Votann": [
+    32,
+    29
+   ],
+   "Necrons": [
+    108,
+    91
+   ],
+   "Orks": [
+    55,
+    39
+   ],
+   "Space Marines": [
+    89,
+    106
+   ],
+   "Space Wolves": [
+    30,
+    39
+   ],
+   "T'au Empire": [
+    79,
+    83
+   ],
+   "Thousand Sons": [
+    72,
+    47
+   ],
+   "Tyranids": [
+    98,
+    79
+   ],
+   "World Eaters": [
+    34,
+    50
+   ]
+  },
+  "2026-07-05": {
+   "Adepta Sororitas": [
+    26,
+    47
+   ],
+   "Adeptus Custodes": [
+    80,
+    88
+   ],
+   "Adeptus Mechanicus": [
+    43,
+    41
+   ],
+   "Aeldari": [
+    34,
+    42
+   ],
+   "Astra Militarum": [
+    23,
+    52
+   ],
+   "Black Templars": [
+    14,
+    29
+   ],
+   "Blood Angels": [
+    23,
+    29
+   ],
+   "Chaos Daemons": [
+    70,
+    51
+   ],
+   "Chaos Knights": [
+    18,
+    43
+   ],
+   "Chaos Space Marines": [
+    62,
+    75
+   ],
+   "Dark Angels": [
+    56,
+    42
+   ],
+   "Death Guard": [
+    62,
+    57
+   ],
+   "Deathwatch": [
+    11,
+    15
+   ],
+   "Drukhari": [
+    45,
+    59
+   ],
+   "Emperor's Children": [
+    67,
+    53
+   ],
+   "Genestealer Cult": [
+    13,
+    26
+   ],
+   "Grey Knights": [
+    42,
+    35
+   ],
+   "Imperial Agents": [
+    4,
+    1
+   ],
+   "Imperial Knights": [
+    99,
+    80
+   ],
+   "Leagues of Votann": [
+    75,
+    73
+   ],
+   "Necrons": [
+    139,
+    109
+   ],
+   "Orks": [
+    71,
+    59
+   ],
+   "Space Marines": [
+    109,
+    87
+   ],
+   "Space Wolves": [
+    55,
+    68
+   ],
+   "T'au Empire": [
+    100,
+    78
+   ],
+   "Thousand Sons": [
+    92,
+    63
+   ],
+   "Tyranids": [
+    94,
+    117
+   ],
+   "World Eaters": [
+    52,
+    60
+   ]
+  },
+  "2026-07-12": {
+   "Adepta Sororitas": [
+    52,
+    58
+   ],
+   "Adeptus Custodes": [
+    125,
+    126
+   ],
+   "Adeptus Mechanicus": [
+    33,
+    31
+   ],
+   "Aeldari": [
+    53,
+    58
+   ],
+   "Astra Militarum": [
+    62,
+    90
+   ],
+   "Black Templars": [
+    32,
+    31
+   ],
+   "Blood Angels": [
+    85,
+    110
+   ],
+   "Chaos Daemons": [
+    108,
+    106
+   ],
+   "Chaos Knights": [
+    23,
+    40
+   ],
+   "Chaos Space Marines": [
+    90,
+    98
+   ],
+   "Dark Angels": [
+    81,
+    79
+   ],
+   "Death Guard": [
+    58,
+    80
+   ],
+   "Deathwatch": [
+    11,
+    12
+   ],
+   "Drukhari": [
+    66,
+    65
+   ],
+   "Emperor's Children": [
+    112,
+    105
+   ],
+   "Genestealer Cult": [
+    36,
+    42
+   ],
+   "Grey Knights": [
+    49,
+    50
+   ],
+   "Imperial Agents": [
+    4,
+    6
+   ],
+   "Imperial Knights": [
+    126,
+    109
+   ],
+   "Leagues of Votann": [
+    90,
+    102
+   ],
+   "Necrons": [
+    146,
+    130
+   ],
+   "Orks": [
+    166,
+    100
+   ],
+   "Space Marines": [
+    178,
+    155
+   ],
+   "Space Wolves": [
+    51,
+    60
+   ],
+   "T'au Empire": [
+    188,
+    158
+   ],
+   "Thousand Sons": [
+    110,
+    100
+   ],
+   "Tyranids": [
+    117,
+    131
+   ],
+   "World Eaters": [
+    39,
+    59
+   ]
+  },
+  "2026-07-19": {
+   "Adepta Sororitas": [
+    75,
+    101
+   ],
+   "Adeptus Custodes": [
+    209,
+    203
+   ],
+   "Adeptus Mechanicus": [
+    63,
+    105
+   ],
+   "Aeldari": [
+    88,
+    138
+   ],
+   "Astra Militarum": [
+    92,
+    174
+   ],
+   "Black Templars": [
+    75,
+    75
+   ],
+   "Blood Angels": [
+    133,
+    157
+   ],
+   "Chaos Daemons": [
+    130,
+    121
+   ],
+   "Chaos Knights": [
+    80,
+    102
+   ],
+   "Chaos Space Marines": [
+    275,
+    271
+   ],
+   "Dark Angels": [
+    160,
+    149
+   ],
+   "Death Guard": [
+    129,
+    173
+   ],
+   "Deathwatch": [
+    19,
+    30
+   ],
+   "Drukhari": [
+    88,
+    116
+   ],
+   "Emperor's Children": [
+    210,
+    197
+   ],
+   "Genestealer Cult": [
+    55,
+    52
+   ],
+   "Grey Knights": [
+    104,
+    104
+   ],
+   "Imperial Agents": [
+    15,
+    18
+   ],
+   "Imperial Knights": [
+    212,
+    176
+   ],
+   "Leagues of Votann": [
+    145,
+    106
+   ],
+   "Necrons": [
+    301,
+    266
+   ],
+   "Orks": [
+    309,
+    206
+   ],
+   "Space Marines": [
+    391,
+    367
+   ],
+   "Space Wolves": [
+    112,
+    105
+   ],
+   "T'au Empire": [
+    271,
+    251
+   ],
+   "Thousand Sons": [
+    196,
+    132
+   ],
+   "Tyranids": [
+    270,
+    269
+   ],
+   "World Eaters": [
+    125,
+    168
+   ]
+  },
+  "2026-07-26": {
+   "Adepta Sororitas": [
+    52,
+    43
+   ],
+   "Adeptus Custodes": [
+    168,
+    154
+   ],
+   "Adeptus Mechanicus": [
+    91,
+    85
+   ],
+   "Aeldari": [
+    67,
+    60
+   ],
+   "Astra Militarum": [
+    77,
+    103
+   ],
+   "Black Templars": [
+    35,
+    39
+   ],
+   "Blood Angels": [
+    83,
+    82
+   ],
+   "Chaos Daemons": [
+    89,
+    87
+   ],
+   "Chaos Knights": [
+    52,
+    60
+   ],
+   "Chaos Space Marines": [
+    95,
+    102
+   ],
+   "Dark Angels": [
+    96,
+    81
+   ],
+   "Death Guard": [
+    72,
+    101
+   ],
+   "Deathwatch": [
+    25,
+    19
+   ],
+   "Drukhari": [
+    55,
+    50
+   ],
+   "Emperor's Children": [
+    118,
+    102
+   ],
+   "Genestealer Cult": [
+    34,
+    46
+   ],
+   "Grey Knights": [
+    60,
+    72
+   ],
+   "Imperial Agents": [
+    6,
+    5
+   ],
+   "Imperial Knights": [
+    94,
+    114
+   ],
+   "Leagues of Votann": [
+    93,
+    98
+   ],
+   "Necrons": [
+    168,
+    144
+   ],
+   "Orks": [
+    195,
+    119
+   ],
+   "Space Marines": [
+    196,
+    210
+   ],
+   "Space Wolves": [
+    70,
+    67
+   ],
+   "T'au Empire": [
+    102,
+    116
+   ],
+   "Thousand Sons": [
+    86,
+    85
+   ],
+   "Tyranids": [
+    124,
+    138
+   ],
+   "World Eaters": [
+    69,
+    90
+   ]
+  },
+  "2026-08-02": {
+   "Adepta Sororitas": [
+    44,
+    51
+   ],
+   "Adeptus Custodes": [
+    188,
+    152
+   ],
+   "Adeptus Mechanicus": [
+    63,
+    64
+   ],
+   "Aeldari": [
+    59,
+    76
+   ],
+   "Astra Militarum": [
+    75,
+    95
+   ],
+   "Black Templars": [
+    28,
+    33
+   ],
+   "Blood Angels": [
+    70,
+    71
+   ],
+   "Chaos Daemons": [
+    128,
+    98
+   ],
+   "Chaos Knights": [
+    66,
+    90
+   ],
+   "Chaos Space Marines": [
+    105,
+    112
+   ],
+   "Dark Angels": [
+    172,
+    149
+   ],
+   "Death Guard": [
+    103,
+    155
+   ],
+   "Deathwatch": [
+    23,
+    20
+   ],
+   "Drukhari": [
+    87,
+    103
+   ],
+   "Emperor's Children": [
+    162,
+    131
+   ],
+   "Genestealer Cult": [
+    42,
+    44
+   ],
+   "Grey Knights": [
+    80,
+    85
+   ],
+   "Imperial Agents": [
+    10,
+    17
+   ],
+   "Imperial Knights": [
+    150,
+    164
+   ],
+   "Leagues of Votann": [
+    135,
+    99
+   ],
+   "Necrons": [
+    192,
+    207
+   ],
+   "Orks": [
+    205,
+    171
+   ],
+   "Space Marines": [
+    171,
+    193
+   ],
+   "Space Wolves": [
+    84,
+    79
+   ],
+   "T'au Empire": [
+    145,
+    140
+   ],
+   "Thousand Sons": [
+    104,
+    89
+   ],
+   "Tyranids": [
+    151,
+    139
+   ],
+   "World Eaters": [
+    108,
+    123
+   ]
+  },
+  "2026-08-09": {
+   "Adepta Sororitas": [
+    35,
+    32
+   ],
+   "Adeptus Custodes": [
+    83,
+    72
+   ],
+   "Adeptus Mechanicus": [
+    42,
+    41
+   ],
+   "Aeldari": [
+    39,
+    61
+   ],
+   "Astra Militarum": [
+    36,
+    52
+   ],
+   "Black Templars": [
+    17,
+    34
+   ],
+   "Blood Angels": [
+    38,
+    54
+   ],
+   "Chaos Daemons": [
+    63,
+    66
+   ],
+   "Chaos Knights": [
+    22,
+    20
+   ],
+   "Chaos Space Marines": [
+    58,
+    71
+   ],
+   "Dark Angels": [
+    93,
+    81
+   ],
+   "Death Guard": [
+    40,
+    38
+   ],
+   "Deathwatch": [
+    16,
+    25
+   ],
+   "Drukhari": [
+    21,
+    38
+   ],
+   "Emperor's Children": [
+    92,
+    74
+   ],
+   "Genestealer Cult": [
+    30,
+    33
+   ],
+   "Grey Knights": [
+    18,
+    33
+   ],
+   "Imperial Agents": [
+    7,
+    8
+   ],
+   "Imperial Knights": [
+    57,
+    65
+   ],
+   "Leagues of Votann": [
+    62,
+    45
+   ],
+   "Necrons": [
+    110,
+    104
+   ],
+   "Orks": [
+    93,
+    58
+   ],
+   "Space Marines": [
+    100,
+    104
+   ],
+   "Space Wolves": [
+    51,
+    45
+   ],
+   "T'au Empire": [
+    83,
+    73
+   ],
+   "Thousand Sons": [
+    55,
+    41
+   ],
+   "Tyranids": [
+    76,
+    73
+   ],
+   "World Eaters": [
+    55,
+    51
+   ]
+  },
+  "2026-08-16": {
+   "Adepta Sororitas": [
+    80,
+    84
+   ],
+   "Adeptus Custodes": [
+    245,
+    225
+   ],
+   "Adeptus Mechanicus": [
+    94,
+    113
+   ],
+   "Aeldari": [
+    109,
+    127
+   ],
+   "Astra Militarum": [
+    78,
+    153
+   ],
+   "Black Templars": [
+    56,
+    69
+   ],
+   "Blood Angels": [
+    107,
+    119
+   ],
+   "Chaos Daemons": [
+    275,
+    196
+   ],
+   "Chaos Knights": [
+    56,
+    89
+   ],
+   "Chaos Space Marines": [
+    165,
+    198
+   ],
+   "Dark Angels": [
+    250,
+    165
+   ],
+   "Death Guard": [
+    139,
+    191
+   ],
+   "Deathwatch": [
+    40,
+    28
+   ],
+   "Drukhari": [
+    79,
+    90
+   ],
+   "Emperor's Children": [
+    245,
+    231
+   ],
+   "Genestealer Cult": [
+    79,
+    75
+   ],
+   "Grey Knights": [
+    101,
+    121
+   ],
+   "Imperial Agents": [
+    8,
+    15
+   ],
+   "Imperial Knights": [
+    158,
+    169
+   ],
+   "Leagues of Votann": [
+    181,
+    161
+   ],
+   "Necrons": [
+    276,
+    275
+   ],
+   "Orks": [
+    309,
+    211
+   ],
+   "Space Marines": [
+    272,
+    285
+   ],
+   "Space Wolves": [
+    107,
+    97
+   ],
+   "T'au Empire": [
+    240,
+    223
+   ],
+   "Thousand Sons": [
+    148,
+    144
+   ],
+   "Tyranids": [
+    213,
+    255
+   ],
+   "World Eaters": [
+    101,
+    102
+   ]
+  },
+  "2026-08-23": {
+   "Adepta Sororitas": [
+    36,
+    60
+   ],
+   "Adeptus Custodes": [
+    150,
+    113
+   ],
+   "Adeptus Mechanicus": [
+    58,
+    70
+   ],
+   "Aeldari": [
+    78,
+    52
+   ],
+   "Astra Militarum": [
+    75,
+    84
+   ],
+   "Black Templars": [
+    49,
+    65
+   ],
+   "Blood Angels": [
+    76,
+    95
+   ],
+   "Chaos Daemons": [
+    116,
+    70
+   ],
+   "Chaos Knights": [
+    36,
+    45
+   ],
+   "Chaos Space Marines": [
+    114,
+    116
+   ],
+   "Dark Angels": [
+    115,
+    109
+   ],
+   "Death Guard": [
+    69,
+    82
+   ],
+   "Deathwatch": [
+    22,
+    18
+   ],
+   "Drukhari": [
+    56,
+    67
+   ],
+   "Emperor's Children": [
+    128,
+    123
+   ],
+   "Genestealer Cult": [
+    13,
+    30
+   ],
+   "Grey Knights": [
+    38,
+    51
+   ],
+   "Imperial Agents": [
+    12,
+    13
+   ],
+   "Imperial Knights": [
+    64,
+    78
+   ],
+   "Leagues of Votann": [
+    64,
+    70
+   ],
+   "Necrons": [
+    143,
+    135
+   ],
+   "Orks": [
+    141,
+    122
+   ],
+   "Space Marines": [
+    128,
+    132
+   ],
+   "Space Wolves": [
+    54,
+    58
+   ],
+   "T'au Empire": [
+    122,
+    109
+   ],
+   "Thousand Sons": [
+    98,
+    96
+   ],
+   "Tyranids": [
+    132,
+    117
+   ],
+   "World Eaters": [
+    102,
+    109
+   ]
+  },
+  "2026-08-30": {
+   "Adepta Sororitas": [
+    70,
+    68
+   ],
+   "Adeptus Custodes": [
+    207,
+    182
+   ],
+   "Adeptus Mechanicus": [
+    60,
+    61
+   ],
+   "Aeldari": [
+    60,
+    62
+   ],
+   "Astra Militarum": [
+    77,
+    119
+   ],
+   "Black Templars": [
+    42,
+    33
+   ],
+   "Blood Angels": [
+    76,
+    100
+   ],
+   "Chaos Daemons": [
+    129,
+    107
+   ],
+   "Chaos Knights": [
+    60,
+    92
+   ],
+   "Chaos Space Marines": [
+    104,
+    123
+   ],
+   "Dark Angels": [
+    142,
+    114
+   ],
+   "Death Guard": [
+    77,
+    75
+   ],
+   "Deathwatch": [
+    30,
+    34
+   ],
+   "Drukhari": [
+    76,
+    93
+   ],
+   "Emperor's Children": [
+    132,
+    98
+   ],
+   "Genestealer Cult": [
+    68,
+    86
+   ],
+   "Grey Knights": [
+    86,
+    77
+   ],
+   "Imperial Agents": [
+    7,
+    16
+   ],
+   "Imperial Knights": [
+    110,
+    140
+   ],
+   "Leagues of Votann": [
+    125,
+    109
+   ],
+   "Necrons": [
+    183,
+    166
+   ],
+   "Orks": [
+    192,
+    161
+   ],
+   "Space Marines": [
+    196,
+    189
+   ],
+   "Space Wolves": [
+    87,
+    93
+   ],
+   "T'au Empire": [
+    135,
+    135
+   ],
+   "Thousand Sons": [
+    123,
+    104
+   ],
+   "Tyranids": [
+    148,
+    164
+   ],
+   "World Eaters": [
+    94,
+    95
+   ]
+  },
+  "2026-09-06": {
+   "Adepta Sororitas": [
+    66,
+    68
+   ],
+   "Adeptus Custodes": [
+    195,
+    177
+   ],
+   "Adeptus Mechanicus": [
+    78,
+    76
+   ],
+   "Aeldari": [
+    71,
+    95
+   ],
+   "Astra Militarum": [
+    96,
+    102
+   ],
+   "Black Templars": [
+    35,
+    36
+   ],
+   "Blood Angels": [
+    79,
+    117
+   ],
+   "Chaos Daemons": [
+    127,
+    121
+   ],
+   "Chaos Knights": [
+    84,
+    86
+   ],
+   "Chaos Space Marines": [
+    90,
+    93
+   ],
+   "Dark Angels": [
+    211,
+    159
+   ],
+   "Death Guard": [
+    99,
+    129
+   ],
+   "Deathwatch": [
+    36,
+    27
+   ],
+   "Drukhari": [
+    53,
+    50
+   ],
+   "Emperor's Children": [
+    119,
+    123
+   ],
+   "Genestealer Cult": [
+    56,
+    54
+   ],
+   "Grey Knights": [
+    58,
+    58
+   ],
+   "Imperial Agents": [
+    14,
+    10
+   ],
+   "Imperial Knights": [
+    61,
+    112
+   ],
+   "Leagues of Votann": [
+    118,
+    116
+   ],
+   "Necrons": [
+    143,
+    132
+   ],
+   "Orks": [
+    149,
+    112
+   ],
+   "Space Marines": [
+    189,
+    247
+   ],
+   "Space Wolves": [
+    73,
+    89
+   ],
+   "T'au Empire": [
+    174,
+    151
+   ],
+   "Thousand Sons": [
+    105,
+    96
+   ],
+   "Tyranids": [
+    155,
+    117
+   ],
+   "World Eaters": [
+    112,
+    93
+   ]
+  },
+  "2026-09-13": {
+   "Adepta Sororitas": [
+    98,
+    64
+   ],
+   "Adeptus Custodes": [
+    214,
+    162
+   ],
+   "Adeptus Mechanicus": [
+    71,
+    71
+   ],
+   "Aeldari": [
+    113,
+    119
+   ],
+   "Astra Militarum": [
+    74,
+    110
+   ],
+   "Black Templars": [
+    48,
+    48
+   ],
+   "Blood Angels": [
+    107,
+    146
+   ],
+   "Chaos Daemons": [
+    119,
+    129
+   ],
+   "Chaos Knights": [
+    73,
+    91
+   ],
+   "Chaos Space Marines": [
+    114,
+    147
+   ],
+   "Dark Angels": [
+    130,
+    146
+   ],
+   "Death Guard": [
+    118,
+    120
+   ],
+   "Deathwatch": [
+    39,
+    29
+   ],
+   "Drukhari": [
+    68,
+    73
+   ],
+   "Emperor's Children": [
+    153,
+    134
+   ],
+   "Genestealer Cult": [
+    53,
+    47
+   ],
+   "Grey Knights": [
+    94,
+    77
+   ],
+   "Imperial Agents": [
+    19,
+    21
+   ],
+   "Imperial Knights": [
+    135,
+    129
+   ],
+   "Leagues of Votann": [
+    127,
+    96
+   ],
+   "Necrons": [
+    251,
+    190
+   ],
+   "Orks": [
+    229,
+    218
+   ],
+   "Space Marines": [
+    233,
+    285
+   ],
+   "Space Wolves": [
+    129,
+    124
+   ],
+   "T'au Empire": [
+    125,
+    138
+   ],
+   "Thousand Sons": [
+    90,
+    85
+   ],
+   "Tyranids": [
+    186,
+    203
+   ],
+   "World Eaters": [
+    157,
+    165
+   ]
+  },
+  "2026-09-20": {
+   "Adepta Sororitas": [
+    40,
+    47
+   ],
+   "Adeptus Custodes": [
+    120,
+    91
+   ],
+   "Adeptus Mechanicus": [
+    31,
+    33
+   ],
+   "Aeldari": [
+    54,
+    70
+   ],
+   "Astra Militarum": [
+    42,
+    44
+   ],
+   "Black Templars": [
+    34,
+    45
+   ],
+   "Blood Angels": [
+    33,
+    42
+   ],
+   "Chaos Daemons": [
+    74,
+    62
+   ],
+   "Chaos Knights": [
+    45,
+    53
+   ],
+   "Chaos Space Marines": [
+    88,
+    111
+   ],
+   "Dark Angels": [
+    74,
+    61
+   ],
+   "Death Guard": [
+    52,
+    54
+   ],
+   "Deathwatch": [
+    16,
+    9
+   ],
+   "Drukhari": [
+    16,
+    18
+   ],
+   "Emperor's Children": [
+    58,
+    55
+   ],
+   "Genestealer Cult": [
+    26,
+    33
+   ],
+   "Grey Knights": [
+    28,
+    31
+   ],
+   "Imperial Agents": [
+    8,
+    6
+   ],
+   "Imperial Knights": [
+    42,
+    49
+   ],
+   "Leagues of Votann": [
+    77,
+    63
+   ],
+   "Necrons": [
+    114,
+    94
+   ],
+   "Orks": [
+    145,
+    96
+   ],
+   "Space Marines": [
+    94,
+    110
+   ],
+   "Space Wolves": [
+    45,
+    37
+   ],
+   "T'au Empire": [
+    81,
+    69
+   ],
+   "Thousand Sons": [
+    36,
+    49
+   ],
+   "Tyranids": [
+    74,
+    103
+   ],
+   "World Eaters": [
+    66,
+    78
+   ]
+  },
+  "2026-09-27": {
+   "Adepta Sororitas": [
+    104,
+    93
+   ],
+   "Adeptus Custodes": [
+    348,
+    291
+   ],
+   "Adeptus Mechanicus": [
+    121,
+    89
+   ],
+   "Aeldari": [
+    106,
+    141
+   ],
+   "Astra Militarum": [
+    112,
+    141
+   ],
+   "Black Templars": [
+    38,
+    58
+   ],
+   "Blood Angels": [
+    100,
+    138
+   ],
+   "Chaos Daemons": [
+    134,
+    121
+   ],
+   "Chaos Knights": [
+    90,
+    101
+   ],
+   "Chaos Space Marines": [
+    169,
+    187
+   ],
+   "Dark Angels": [
+    253,
+    187
+   ],
+   "Death Guard": [
+    169,
+    162
+   ],
+   "Deathwatch": [
+    24,
+    23
+   ],
+   "Drukhari": [
+    86,
+    124
+   ],
+   "Emperor's Children": [
+    205,
+    200
+   ],
+   "Genestealer Cult": [
+    48,
+    48
+   ],
+   "Grey Knights": [
+    94,
+    131
+   ],
+   "Imperial Agents": [
+    22,
+    26
+   ],
+   "Imperial Knights": [
+    108,
+    137
+   ],
+   "Leagues of Votann": [
+    155,
+    154
+   ],
+   "Necrons": [
+    260,
+    211
+   ],
+   "Orks": [
+    353,
+    268
+   ],
+   "Space Marines": [
+    225,
+    265
+   ],
+   "Space Wolves": [
+    110,
+    118
+   ],
+   "T'au Empire": [
+    162,
+    166
+   ],
+   "Thousand Sons": [
+    109,
+    132
+   ],
+   "Tyranids": [
+    230,
+    198
+   ],
+   "World Eaters": [
+    125,
+    150
+   ]
+  },
+  "2026-10-04": {
+   "Adepta Sororitas": [
+    92,
+    80
+   ],
+   "Adeptus Custodes": [
+    220,
+    209
+   ],
+   "Adeptus Mechanicus": [
+    98,
+    93
+   ],
+   "Aeldari": [
+    67,
+    76
+   ],
+   "Astra Militarum": [
+    72,
+    115
+   ],
+   "Black Templars": [
+    58,
+    53
+   ],
+   "Blood Angels": [
+    78,
+    121
+   ],
+   "Chaos Daemons": [
+    110,
+    109
+   ],
+   "Chaos Knights": [
+    56,
+    64
+   ],
+   "Chaos Space Marines": [
+    138,
+    121
+   ],
+   "Dark Angels": [
+    167,
+    136
+   ],
+   "Death Guard": [
+    109,
+    110
+   ],
+   "Deathwatch": [
+    44,
+    36
+   ],
+   "Drukhari": [
+    47,
+    59
+   ],
+   "Emperor's Children": [
+    118,
+    126
+   ],
+   "Genestealer Cult": [
+    55,
+    56
+   ],
+   "Grey Knights": [
+    76,
+    71
+   ],
+   "Imperial Agents": [
+    11,
+    14
+   ],
+   "Imperial Knights": [
+    109,
+    158
+   ],
+   "Leagues of Votann": [
+    105,
+    104
+   ],
+   "Necrons": [
+    187,
+    189
+   ],
+   "Orks": [
+    309,
+    224
+   ],
+   "Space Marines": [
+    164,
+    180
+   ],
+   "Space Wolves": [
+    73,
+    86
+   ],
+   "T'au Empire": [
+    145,
+    123
+   ],
+   "Thousand Sons": [
+    76,
+    79
+   ],
+   "Tyranids": [
+    178,
+    157
+   ],
+   "World Eaters": [
+    124,
+    137
+   ]
+  },
+  "2026-10-11": {
+   "Adepta Sororitas": [
+    71,
+    55
+   ],
+   "Adeptus Custodes": [
+    123,
+    115
+   ],
+   "Adeptus Mechanicus": [
+    66,
+    73
+   ],
+   "Aeldari": [
+    50,
+    64
+   ],
+   "Astra Militarum": [
+    67,
+    98
+   ],
+   "Black Templars": [
+    34,
+    44
+   ],
+   "Blood Angels": [
+    63,
+    53
+   ],
+   "Chaos Daemons": [
+    95,
+    90
+   ],
+   "Chaos Knights": [
+    78,
+    76
+   ],
+   "Chaos Space Marines": [
+    108,
+    136
+   ],
+   "Dark Angels": [
+    121,
+    143
+   ],
+   "Death Guard": [
+    119,
+    131
+   ],
+   "Deathwatch": [
+    3,
+    9
+   ],
+   "Drukhari": [
+    37,
+    39
+   ],
+   "Emperor's Children": [
+    84,
+    81
+   ],
+   "Genestealer Cult": [
+    25,
+    40
+   ],
+   "Grey Knights": [
+    61,
+    64
+   ],
+   "Imperial Agents": [
+    8,
+    7
+   ],
+   "Imperial Knights": [
+    64,
+    82
+   ],
+   "Leagues of Votann": [
+    109,
+    90
+   ],
+   "Necrons": [
+    129,
+    139
+   ],
+   "Orks": [
+    195,
+    149
+   ],
+   "Space Marines": [
+    272,
+    237
+   ],
+   "Space Wolves": [
+    72,
+    78
+   ],
+   "T'au Empire": [
+    98,
+    90
+   ],
+   "Thousand Sons": [
+    50,
+    62
+   ],
+   "Tyranids": [
+    137,
+    118
+   ],
+   "World Eaters": [
+    163,
+    139
+   ]
+  },
+  "2026-10-18": {
+   "Adepta Sororitas": [
+    123,
+    93
+   ],
+   "Adeptus Custodes": [
+    137,
+    152
+   ],
+   "Adeptus Mechanicus": [
+    143,
+    115
+   ],
+   "Aeldari": [
+    116,
+    112
+   ],
+   "Astra Militarum": [
+    93,
+    144
+   ],
+   "Black Templars": [
+    76,
+    97
+   ],
+   "Blood Angels": [
+    115,
+    133
+   ],
+   "Chaos Daemons": [
+    94,
+    123
+   ],
+   "Chaos Knights": [
+    79,
+    85
+   ],
+   "Chaos Space Marines": [
+    104,
+    154
+   ],
+   "Dark Angels": [
+    200,
+    193
+   ],
+   "Death Guard": [
+    181,
+    179
+   ],
+   "Deathwatch": [
+    19,
+    15
+   ],
+   "Drukhari": [
+    65,
+    82
+   ],
+   "Emperor's Children": [
+    145,
+    137
+   ],
+   "Genestealer Cult": [
+    54,
+    52
+   ],
+   "Grey Knights": [
+    83,
+    86
+   ],
+   "Imperial Agents": [
+    10,
+    14
+   ],
+   "Imperial Knights": [
+    112,
+    115
+   ],
+   "Leagues of Votann": [
+    129,
+    110
+   ],
+   "Necrons": [
+    218,
+    199
+   ],
+   "Orks": [
+    315,
+    274
+   ],
+   "Space Marines": [
+    380,
+    369
+   ],
+   "Space Wolves": [
+    133,
+    115
+   ],
+   "T'au Empire": [
+    167,
+    190
+   ],
+   "Thousand Sons": [
+    47,
+    72
+   ],
+   "Tyranids": [
+    201,
+    183
+   ],
+   "World Eaters": [
+    309,
+    255
+   ]
+  },
+  "2026-10-25": {
+   "Adepta Sororitas": [
+    106,
+    87
+   ],
+   "Adeptus Custodes": [
+    208,
+    208
+   ],
+   "Adeptus Mechanicus": [
+    106,
+    79
+   ],
+   "Aeldari": [
+    64,
+    62
+   ],
+   "Astra Militarum": [
+    47,
+    57
+   ],
+   "Black Templars": [
+    40,
+    52
+   ],
+   "Blood Angels": [
+    96,
+    88
+   ],
+   "Chaos Daemons": [
+    82,
+    79
+   ],
+   "Chaos Knights": [
+    43,
+    60
+   ],
+   "Chaos Space Marines": [
+    73,
+    93
+   ],
+   "Dark Angels": [
+    166,
+    169
+   ],
+   "Death Guard": [
+    142,
+    120
+   ],
+   "Deathwatch": [
+    21,
+    16
+   ],
+   "Drukhari": [
+    59,
+    64
+   ],
+   "Emperor's Children": [
+    68,
+    66
+   ],
+   "Genestealer Cult": [
+    17,
+    20
+   ],
+   "Grey Knights": [
+    48,
+    51
+   ],
+   "Imperial Agents": [
+    6,
+    10
+   ],
+   "Imperial Knights": [
+    75,
+    97
+   ],
+   "Leagues of Votann": [
+    77,
+    86
+   ],
+   "Necrons": [
+    165,
+    173
+   ],
+   "Orks": [
+    207,
+    190
+   ],
+   "Space Marines": [
+    289,
+    256
+   ],
+   "Space Wolves": [
+    103,
+    88
+   ],
+   "T'au Empire": [
+    96,
+    107
+   ],
+   "Thousand Sons": [
+    25,
+    42
+   ],
+   "Tyranids": [
+    114,
+    129
+   ],
+   "World Eaters": [
+    185,
+    179
+   ]
+  },
+  "2026-11-01": {
+   "Adepta Sororitas": [
+    8,
+    8
+   ],
+   "Adeptus Custodes": [
+    27,
+    17
+   ],
+   "Adeptus Mechanicus": [
+    11,
+    9
+   ],
+   "Aeldari": [
+    9,
+    11
+   ],
+   "Chaos Daemons": [
+    4,
+    12
+   ],
+   "Chaos Knights": [
+    14,
+    11
+   ],
+   "Chaos Space Marines": [
+    14,
+    11
+   ],
+   "Dark Angels": [
+    8,
+    2
+   ],
+   "Death Guard": [
+    3,
+    3
+   ],
+   "Drukhari": [
+    1,
+    2
+   ],
+   "Emperor's Children": [
+    7,
+    7
+   ],
+   "Imperial Agents": [
+    2,
+    6
+   ],
+   "Imperial Knights": [
+    5,
+    5
+   ],
+   "Leagues of Votann": [
+    3,
+    5
+   ],
+   "Necrons": [
+    5,
+    14
+   ],
+   "Orks": [
+    15,
+    14
+   ],
+   "Space Marines": [
+    12,
+    11
+   ],
+   "Space Wolves": [
+    10,
+    10
+   ],
+   "T'au Empire": [
+    2,
+    3
+   ],
+   "Thousand Sons": [
+    2,
+    8
+   ],
+   "Tyranids": [
+    4,
+    6
+   ],
+   "World Eaters": [
+    27,
+    18
+   ]
+  },
+  "2026-11-08": {
+   "Adepta Sororitas": [
+    99,
+    76
+   ],
+   "Adeptus Custodes": [
+    251,
+    221
+   ],
+   "Adeptus Mechanicus": [
+    84,
+    77
+   ],
+   "Aeldari": [
+    76,
+    103
+   ],
+   "Astra Militarum": [
+    52,
+    83
+   ],
+   "Black Templars": [
+    47,
+    39
+   ],
+   "Blood Angels": [
+    73,
+    86
+   ],
+   "Chaos Daemons": [
+    48,
+    57
+   ],
+   "Chaos Knights": [
+    53,
+    74
+   ],
+   "Chaos Space Marines": [
+    105,
+    154
+   ],
+   "Dark Angels": [
+    178,
+    130
+   ],
+   "Death Guard": [
+    179,
+    165
+   ],
+   "Deathwatch": [
+    5,
+    10
+   ],
+   "Drukhari": [
+    51,
+    59
+   ],
+   "Emperor's Children": [
+    78,
+    99
+   ],
+   "Genestealer Cult": [
+    13,
+    12
+   ],
+   "Grey Knights": [
+    42,
+    51
+   ],
+   "Imperial Knights": [
+    52,
+    68
+   ],
+   "Leagues of Votann": [
+    118,
+    105
+   ],
+   "Necrons": [
+    150,
+    140
+   ],
+   "Orks": [
+    224,
+    230
+   ],
+   "Space Marines": [
+    307,
+    261
+   ],
+   "Space Wolves": [
+    106,
+    105
+   ],
+   "T'au Empire": [
+    96,
+    101
+   ],
+   "Thousand Sons": [
+    43,
+    52
+   ],
+   "Tyranids": [
+    140,
+    137
+   ],
+   "World Eaters": [
+    189,
+    164
+   ]
+  },
+  "2026-11-15": {
+   "Adepta Sororitas": [
+    41,
+    32
+   ],
+   "Adeptus Custodes": [
+    230,
+    181
+   ],
+   "Adeptus Mechanicus": [
+    58,
+    47
+   ],
+   "Aeldari": [
+    53,
+    48
+   ],
+   "Astra Militarum": [
+    55,
+    63
+   ],
+   "Black Templars": [
+    42,
+    47
+   ],
+   "Blood Angels": [
+    73,
+    87
+   ],
+   "Chaos Daemons": [
+    47,
+    50
+   ],
+   "Chaos Knights": [
+    27,
+    45
+   ],
+   "Chaos Space Marines": [
+    71,
+    93
+   ],
+   "Dark Angels": [
+    121,
+    97
+   ],
+   "Death Guard": [
+    93,
+    79
+   ],
+   "Deathwatch": [
+    11,
+    14
+   ],
+   "Drukhari": [
+    30,
+    31
+   ],
+   "Emperor's Children": [
+    45,
+    75
+   ],
+   "Genestealer Cult": [
+    16,
+    21
+   ],
+   "Grey Knights": [
+    39,
+    42
+   ],
+   "Imperial Agents": [
+    0,
+    4
+   ],
+   "Imperial Knights": [
+    51,
+    46
+   ],
+   "Leagues of Votann": [
+    43,
+    58
+   ],
+   "Necrons": [
+    102,
+    139
+   ],
+   "Orks": [
+    123,
+    114
+   ],
+   "Space Marines": [
+    264,
+    237
+   ],
+   "Space Wolves": [
+    101,
+    82
+   ],
+   "T'au Empire": [
+    64,
+    58
+   ],
+   "Thousand Sons": [
+    21,
+    22
+   ],
+   "Tyranids": [
+    113,
+    120
+   ],
+   "World Eaters": [
+    133,
+    135
+   ]
+  },
+  "2026-11-22": {
+   "Adepta Sororitas": [
+    86,
+    85
+   ],
+   "Adeptus Custodes": [
+    362,
+    299
+   ],
+   "Adeptus Mechanicus": [
+    90,
+    78
+   ],
+   "Aeldari": [
+    84,
+    71
+   ],
+   "Astra Militarum": [
+    67,
+    78
+   ],
+   "Black Templars": [
+    50,
+    47
+   ],
+   "Blood Angels": [
+    107,
+    108
+   ],
+   "Chaos Daemons": [
+    59,
+    88
+   ],
+   "Chaos Knights": [
+    66,
+    71
+   ],
+   "Chaos Space Marines": [
+    84,
+    122
+   ],
+   "Dark Angels": [
+    211,
+    147
+   ],
+   "Death Guard": [
+    181,
+    172
+   ],
+   "Deathwatch": [
+    17,
+    16
+   ],
+   "Drukhari": [
+    40,
+    56
+   ],
+   "Emperor's Children": [
+    84,
+    112
+   ],
+   "Genestealer Cult": [
+    33,
+    28
+   ],
+   "Grey Knights": [
+    61,
+    68
+   ],
+   "Imperial Agents": [
+    9,
+    18
+   ],
+   "Imperial Knights": [
+    63,
+    81
+   ],
+   "Leagues of Votann": [
+    93,
+    85
+   ],
+   "Necrons": [
+    172,
+    195
+   ],
+   "Orks": [
+    193,
+    216
+   ],
+   "Space Marines": [
+    393,
+    333
+   ],
+   "Space Wolves": [
+    107,
+    105
+   ],
+   "T'au Empire": [
+    121,
+    118
+   ],
+   "Thousand Sons": [
+    38,
+    51
+   ],
+   "Tyranids": [
+    149,
+    173
+   ],
+   "World Eaters": [
+    160,
+    159
+   ]
+  },
+  "2026-11-29": {
+   "Adepta Sororitas": [
+    29,
+    27
+   ],
+   "Adeptus Custodes": [
+    158,
+    141
+   ],
+   "Adeptus Mechanicus": [
+    39,
+    21
+   ],
+   "Aeldari": [
+    20,
+    20
+   ],
+   "Astra Militarum": [
+    35,
+    54
+   ],
+   "Black Templars": [
+    16,
+    17
+   ],
+   "Blood Angels": [
+    52,
+    46
+   ],
+   "Chaos Daemons": [
+    18,
+    23
+   ],
+   "Chaos Knights": [
+    29,
+    36
+   ],
+   "Chaos Space Marines": [
+    31,
+    53
+   ],
+   "Dark Angels": [
+    73,
+    70
+   ],
+   "Death Guard": [
+    70,
+    79
+   ],
+   "Deathwatch": [
+    0,
+    4
+   ],
+   "Drukhari": [
+    17,
+    37
+   ],
+   "Emperor's Children": [
+    46,
+    45
+   ],
+   "Genestealer Cult": [
+    3,
+    2
+   ],
+   "Grey Knights": [
+    29,
+    22
+   ],
+   "Imperial Agents": [
+    0,
+    5
+   ],
+   "Imperial Knights": [
+    39,
+    49
+   ],
+   "Leagues of Votann": [
+    31,
+    29
+   ],
+   "Necrons": [
+    66,
+    85
+   ],
+   "Orks": [
+    120,
+    116
+   ],
+   "Space Marines": [
+    146,
+    110
+   ],
+   "Space Wolves": [
+    60,
+    46
+   ],
+   "T'au Empire": [
+    34,
+    37
+   ],
+   "Thousand Sons": [
+    15,
+    14
+   ],
+   "Tyranids": [
+    46,
+    53
+   ],
+   "World Eaters": [
+    89,
+    70
+   ]
+  },
+  "2026-12-06": {
+   "Adepta Sororitas": [
+    195,
+    187
+   ],
+   "Adeptus Custodes": [
+    428,
+    477
+   ],
+   "Adeptus Mechanicus": [
+    176,
+    184
+   ],
+   "Aeldari": [
+    136,
+    133
+   ],
+   "Astra Militarum": [
+    56,
+    72
+   ],
+   "Black Templars": [
+    80,
+    92
+   ],
+   "Blood Angels": [
+    164,
+    132
+   ],
+   "Chaos Daemons": [
+    108,
+    119
+   ],
+   "Chaos Knights": [
+    45,
+    71
+   ],
+   "Chaos Space Marines": [
+    144,
+    222
+   ],
+   "Dark Angels": [
+    375,
+    272
+   ],
+   "Death Guard": [
+    279,
+    289
+   ],
+   "Deathwatch": [
+    24,
+    24
+   ],
+   "Drukhari": [
+    50,
+    67
+   ],
+   "Emperor's Children": [
+    82,
+    143
+   ],
+   "Genestealer Cult": [
+    44,
+    56
+   ],
+   "Grey Knights": [
+    97,
+    101
+   ],
+   "Imperial Agents": [
+    3,
+    9
+   ],
+   "Imperial Knights": [
+    84,
+    91
+   ],
+   "Leagues of Votann": [
+    150,
+    157
+   ],
+   "Necrons": [
+    278,
+    285
+   ],
+   "Orks": [
+    406,
+    340
+   ],
+   "Space Marines": [
+    683,
+    446
+   ],
+   "Space Wolves": [
+    266,
+    243
+   ],
+   "T'au Empire": [
+    209,
+    234
+   ],
+   "Thousand Sons": [
+    55,
+    100
+   ],
+   "Tyranids": [
+    211,
+    278
+   ],
+   "World Eaters": [
+    307,
+    311
+   ]
+  },
+  "2026-12-13": {
+   "Adepta Sororitas": [
+    51,
+    56
+   ],
+   "Adeptus Custodes": [
+    201,
+    195
+   ],
+   "Adeptus Mechanicus": [
+    52,
+    58
+   ],
+   "Aeldari": [
+    69,
+    74
+   ],
+   "Astra Militarum": [
+    64,
+    74
+   ],
+   "Black Templars": [
+    44,
+    54
+   ],
+   "Blood Angels": [
+    66,
+    71
+   ],
+   "Chaos Daemons": [
+    46,
+    56
+   ],
+   "Chaos Knights": [
+    68,
+    65
+   ],
+   "Chaos Space Marines": [
+    118,
+    111
+   ],
+   "Dark Angels": [
+    104,
+    110
+   ],
+   "Death Guard": [
+    76,
+    86
+   ],
+   "Deathwatch": [
+    17,
+    11
+   ],
+   "Drukhari": [
+    52,
+    38
+   ],
+   "Emperor's Children": [
+    70,
+    57
+   ],
+   "Genestealer Cult": [
+    52,
+    38
+   ],
+   "Grey Knights": [
+    45,
+    53
+   ],
+   "Imperial Agents": [
+    9,
+    11
+   ],
+   "Imperial Knights": [
+    42,
+    60
+   ],
+   "Leagues of Votann": [
+    54,
+    47
+   ],
+   "Necrons": [
+    105,
+    121
+   ],
+   "Orks": [
+    158,
+    126
+   ],
+   "Space Marines": [
+    200,
+    204
+   ],
+   "Space Wolves": [
+    58,
+    78
+   ],
+   "T'au Empire": [
+    105,
+    88
+   ],
+   "Thousand Sons": [
+    48,
+    53
+   ],
+   "Tyranids": [
+    116,
+    99
+   ],
+   "World Eaters": [
+    131,
+    127
+   ]
+  },
+  "2026-12-20": {
+   "Adepta Sororitas": [
+    8,
+    11
+   ],
+   "Adeptus Custodes": [
+    67,
+    72
+   ],
+   "Adeptus Mechanicus": [
+    22,
+    19
+   ],
+   "Aeldari": [
+    24,
+    20
+   ],
+   "Astra Militarum": [
+    10,
+    16
+   ],
+   "Black Templars": [
+    22,
+    15
+   ],
+   "Blood Angels": [
+    23,
+    15
+   ],
+   "Chaos Daemons": [
+    14,
+    9
+   ],
+   "Chaos Knights": [
+    28,
+    25
+   ],
+   "Chaos Space Marines": [
+    32,
+    40
+   ],
+   "Dark Angels": [
+    29,
+    43
+   ],
+   "Death Guard": [
+    19,
+    13
+   ],
+   "Deathwatch": [
+    9,
+    6
+   ],
+   "Drukhari": [
+    27,
+    12
+   ],
+   "Emperor's Children": [
+    23,
+    22
+   ],
+   "Genestealer Cult": [
+    29,
+    14
+   ],
+   "Grey Knights": [
+    3,
+    6
+   ],
+   "Imperial Agents": [
+    0,
+    1
+   ],
+   "Imperial Knights": [
+    20,
+    19
+   ],
+   "Leagues of Votann": [
+    13,
+    25
+   ],
+   "Necrons": [
+    29,
+    22
+   ],
+   "Orks": [
+    42,
+    37
+   ],
+   "Space Marines": [
+    76,
+    90
+   ],
+   "Space Wolves": [
+    16,
+    17
+   ],
+   "T'au Empire": [
+    22,
+    28
+   ],
+   "Thousand Sons": [
+    12,
+    16
+   ],
+   "Tyranids": [
+    39,
+    49
+   ],
+   "World Eaters": [
+    29,
+    25
+   ]
+  }
+ },
+ "findes": {
+  "2026-12-20": {
+   "inicio": "2026-12-17",
+   "fin": "2026-12-22",
+   "facciones": {
+    "Adepta Sororitas": {
+     "v": 8,
+     "d": 11,
+     "jugadores": 5,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Adeptus Custodes": {
+     "v": 67,
+     "d": 72,
+     "jugadores": 37,
+     "x0": 2,
+     "x1": 4,
+     "top4": 4,
+     "torneos": 2,
+     "sobrerrep": 0.91
+    },
+    "Adeptus Mechanicus": {
+     "v": 22,
+     "d": 19,
+     "jugadores": 11,
+     "x0": 0,
+     "x1": 2,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 0.77
+    },
+    "Aeldari": {
+     "v": 24,
+     "d": 20,
+     "jugadores": 12,
+     "x0": 1,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 1,
+     "sobrerrep": 0.7
+    },
+    "Astra Militarum": {
+     "v": 10,
+     "d": 16,
+     "jugadores": 6,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Black Templars": {
+     "v": 22,
+     "d": 15,
+     "jugadores": 11,
+     "x0": 0,
+     "x1": 1,
+     "top4": 2,
+     "torneos": 0,
+     "sobrerrep": 1.53
+    },
+    "Blood Angels": {
+     "v": 23,
+     "d": 15,
+     "jugadores": 10,
+     "x0": 1,
+     "x1": 3,
+     "top4": 3,
+     "torneos": 1,
+     "sobrerrep": 2.53
+    },
+    "Chaos Daemons": {
+     "v": 14,
+     "d": 9,
+     "jugadores": 7,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Chaos Knights": {
+     "v": 28,
+     "d": 25,
+     "jugadores": 15,
+     "x0": 0,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 0.56
+    },
+    "Chaos Space Marines": {
+     "v": 32,
+     "d": 40,
+     "jugadores": 17,
+     "x0": 0,
+     "x1": 2,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 0.5
+    },
+    "Dark Angels": {
+     "v": 29,
+     "d": 43,
+     "jugadores": 18,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Death Guard": {
+     "v": 19,
+     "d": 13,
+     "jugadores": 7,
+     "x0": 0,
+     "x1": 2,
+     "top4": 1,
+     "torneos": 1,
+     "sobrerrep": 1.2
+    },
+    "Deathwatch": {
+     "v": 9,
+     "d": 6,
+     "jugadores": 3,
+     "x0": 1,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 1,
+     "sobrerrep": 2.81
+    },
+    "Drukhari": {
+     "v": 27,
+     "d": 12,
+     "jugadores": 10,
+     "x0": 1,
+     "x1": 3,
+     "top4": 2,
+     "torneos": 0,
+     "sobrerrep": 1.69
+    },
+    "Emperor's Children": {
+     "v": 23,
+     "d": 22,
+     "jugadores": 11,
+     "x0": 0,
+     "x1": 2,
+     "top4": 3,
+     "torneos": 0,
+     "sobrerrep": 2.3
+    },
+    "Genestealer Cult": {
+     "v": 29,
+     "d": 14,
+     "jugadores": 10,
+     "x0": 1,
+     "x1": 2,
+     "top4": 3,
+     "torneos": 1,
+     "sobrerrep": 2.53
+    },
+    "Grey Knights": {
+     "v": 3,
+     "d": 6,
+     "jugadores": 3,
+     "x0": 0,
+     "x1": 1,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Imperial Knights": {
+     "v": 20,
+     "d": 19,
+     "jugadores": 11,
+     "x0": 0,
+     "x1": 1,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 0.77
+    },
+    "Leagues of Votann": {
+     "v": 13,
+     "d": 25,
+     "jugadores": 13,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Necrons": {
+     "v": 29,
+     "d": 22,
+     "jugadores": 15,
+     "x0": 1,
+     "x1": 2,
+     "top4": 3,
+     "torneos": 1,
+     "sobrerrep": 1.69
+    },
+    "Orks": {
+     "v": 42,
+     "d": 37,
+     "jugadores": 23,
+     "x0": 2,
+     "x1": 3,
+     "top4": 4,
+     "torneos": 2,
+     "sobrerrep": 1.47
+    },
+    "Space Marines": {
+     "v": 76,
+     "d": 90,
+     "jugadores": 45,
+     "x0": 0,
+     "x1": 6,
+     "top4": 4,
+     "torneos": 0,
+     "sobrerrep": 0.75
+    },
+    "Space Wolves": {
+     "v": 16,
+     "d": 17,
+     "jugadores": 8,
+     "x0": 0,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 1.05
+    },
+    "T'au Empire": {
+     "v": 22,
+     "d": 28,
+     "jugadores": 12,
+     "x0": 0,
+     "x1": 1,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 0.7
+    },
+    "Thousand Sons": {
+     "v": 12,
+     "d": 16,
+     "jugadores": 10,
+     "x0": 0,
+     "x1": 2,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 0.84
+    },
+    "Tyranids": {
+     "v": 39,
+     "d": 49,
+     "jugadores": 24,
+     "x0": 1,
+     "x1": 2,
+     "top4": 4,
+     "torneos": 1,
+     "sobrerrep": 1.41
+    },
+    "World Eaters": {
+     "v": 29,
+     "d": 25,
+     "jugadores": 15,
+     "x0": 0,
+     "x1": 1,
+     "top4": 2,
+     "torneos": 0,
+     "sobrerrep": 1.12
+    },
+    "Imperial Agents": {
+     "v": 0,
+     "d": 1,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    }
+   },
+   "torneos": [
+    {
+     "nombre": "AZ 40K League Fall '26 Champs",
+     "pais": "United States",
+     "jugadores": 72,
+     "uid": "a7ed08176ce69032fb"
+    },
+    {
+     "nombre": "The Fight Before Christmas 2026",
+     "pais": "United States",
+     "jugadores": 50,
+     "uid": "d1b607d3d7f026c08f"
+    },
+    {
+     "nombre": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+     "pais": "United States",
+     "jugadores": 50,
+     "uid": "f0294c7edfdb2ae887"
+    },
+    {
+     "nombre": "Warhammer 40k Gálaverseny 2026",
+     "pais": "Hungary",
+     "jugadores": 43,
+     "uid": "990fc18490222444e1"
+    },
+    {
+     "nombre": "2026 Grim Series GT",
+     "pais": "Australia",
+     "jugadores": 38,
+     "uid": "a853537679de2a7c3c"
+    },
+    {
+     "nombre": "GT Les Dés Salés de Noël",
+     "pais": "",
+     "jugadores": 34,
+     "uid": "94809cb08cf93e1d03"
+    },
+    {
+     "nombre": "Larisa City War",
+     "pais": "Greece",
+     "jugadores": 22,
+     "uid": "e399feff3c5c6cd485"
+    },
+    {
+     "nombre": "VT December GT (SAT & SUN)",
+     "pais": "United Kingdom",
+     "jugadores": 21,
+     "uid": "23013242ebcdd02fba"
+    },
+    {
+     "nombre": "GRAND TOURNAMENT LIMA",
+     "pais": "Peru",
+     "jugadores": 21,
+     "uid": "21fc2836a385ea0ed6"
+    },
+    {
+     "nombre": "WahaGray`s Dec26",
+     "pais": "Украина",
+     "jugadores": 18,
+     "uid": "56b538b9289abba340"
+    },
+    {
+     "nombre": "WH40k event - Boltgun Tactics GT December 2026, hosted by Battleground UK",
+     "pais": "United Kingdom",
+     "jugadores": 18,
+     "uid": "dbc14472e313707f0a"
+    }
+   ],
+   "disposiciones": {
+    "uso": {
+     "Disruption": [
+      24,
+      28,
+      15
+     ],
+     "Priority Assets": [
+      141,
+      127,
+      82
+     ],
+     "Purge the Foe": [
+      146,
+      131,
+      101
+     ],
+     "Reconnaissance": [
+      62,
+      63,
+      39
+     ],
+     "Take and Hold": [
+      148,
+      172,
+      133
+     ]
+    },
+    "cruces": {
+     "Disruption": {
+      "Priority Assets": [
+       5,
+       10
+      ],
+      "Purge the Foe": [
+       8,
+       10
+      ],
+      "Reconnaissance": [
+       1,
+       1
+      ],
+      "Take and Hold": [
+       10,
+       7
+      ]
+     },
+     "Priority Assets": {
+      "Disruption": [
+       10,
+       5
+      ],
+      "Purge the Foe": [
+       45,
+       48
+      ],
+      "Reconnaissance": [
+       17,
+       16
+      ],
+      "Take and Hold": [
+       69,
+       58
+      ]
+     },
+     "Purge the Foe": {
+      "Disruption": [
+       10,
+       8
+      ],
+      "Priority Assets": [
+       48,
+       45
+      ],
+      "Reconnaissance": [
+       19,
+       21
+      ],
+      "Take and Hold": [
+       69,
+       57
+      ]
+     },
+     "Reconnaissance": {
+      "Disruption": [
+       1,
+       1
+      ],
+      "Priority Assets": [
+       16,
+       17
+      ],
+      "Purge the Foe": [
+       21,
+       19
+      ],
+      "Take and Hold": [
+       24,
+       26
+      ]
+     },
+     "Take and Hold": {
+      "Disruption": [
+       7,
+       10
+      ],
+      "Priority Assets": [
+       58,
+       69
+      ],
+      "Purge the Foe": [
+       57,
+       69
+      ],
+      "Reconnaissance": [
+       26,
+       24
+      ]
+     }
+    }
+   },
+   "detalle": {
+    "Adepta Sororitas": {
+     "cruces": {
+      "Adeptus Custodes": [
+       3,
+       1
+      ],
+      "Aeldari": [
+       1,
+       0
+      ],
+      "Chaos Daemons": [
+       1,
+       0
+      ],
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Leagues of Votann": [
+       1,
+       0
+      ],
+      "Space Marines": [
+       1,
+       1
+      ],
+      "Black Templars": [
+       0,
+       2
+      ],
+      "Blood Angels": [
+       0,
+       1
+      ],
+      "Chaos Space Marines": [
+       0,
+       2
+      ],
+      "Dark Angels": [
+       0,
+       2
+      ],
+      "Death Guard": [
+       0,
+       1
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Sacred Champions": [
+       6,
+       7,
+       3
+      ],
+      "Bringers of Flame": [
+       3,
+       5,
+       2
+      ],
+      "Penitent Host": [
+       5,
+       5,
+       2
+      ],
+      "Army of Faith": [
+       0,
+       1,
+       1
+      ],
+      "Chorus of Condemnation": [
+       2,
+       3,
+       1
+      ],
+      "Sanctified Orators": [
+       0,
+       1,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 1,
+      "Priority Assets": 2,
+      "Take and Hold": 2
+     }
+    },
+    "Adeptus Custodes": {
+     "cruces": {
+      "Adepta Sororitas": [
+       1,
+       3
+      ],
+      "Adeptus Mechanicus": [
+       5,
+       4
+      ],
+      "Aeldari": [
+       1,
+       4
+      ],
+      "Astra Militarum": [
+       1,
+       1
+      ],
+      "Black Templars": [
+       4,
+       1
+      ],
+      "Blood Angels": [
+       2,
+       4
+      ],
+      "Chaos Daemons": [
+       1,
+       1
+      ],
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Chaos Space Marines": [
+       3,
+       3
+      ],
+      "Dark Angels": [
+       4,
+       4
+      ],
+      "Death Guard": [
+       4,
+       1
+      ],
+      "Deathwatch": [
+       1,
+       2
+      ],
+      "Drukhari": [
+       1,
+       2
+      ],
+      "Grey Knights": [
+       2,
+       0
+      ],
+      "Imperial Knights": [
+       4,
+       3
+      ],
+      "Leagues of Votann": [
+       1,
+       2
+      ],
+      "Necrons": [
+       2,
+       3
+      ],
+      "Orks": [
+       1,
+       3
+      ],
+      "Space Marines": [
+       14,
+       9
+      ],
+      "T'au Empire": [
+       2,
+       3
+      ],
+      "Thousand Sons": [
+       1,
+       1
+      ],
+      "Tyranids": [
+       6,
+       6
+      ],
+      "World Eaters": [
+       5,
+       5
+      ],
+      "Emperor's Children": [
+       0,
+       3
+      ],
+      "Genestealer Cult": [
+       0,
+       3
+      ],
+      "Space Wolves": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Lions of the Emperor": [
+       44,
+       60,
+       27
+      ],
+      "Might of the Moritoi": [
+       45,
+       49,
+       26
+      ],
+      "Emperor's Chosen": [
+       27,
+       18,
+       12
+      ],
+      "Auric Champions": [
+       15,
+       17,
+       9
+      ],
+      "Dread Host": [
+       9,
+       26,
+       9
+      ],
+      "Solar Watch": [
+       15,
+       19,
+       9
+      ],
+      "Honoured Companions": [
+       11,
+       11,
+       6
+      ],
+      "Shadowkeepers": [
+       7,
+       0,
+       3
+      ],
+      "Emissaries Imperatus": [
+       3,
+       6,
+       2
+      ],
+      "Grav‑Assault Force": [
+       7,
+       1,
+       2
+      ],
+      "Guardians of the Throne": [
+       5,
+       0,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 3,
+      "Purge the Foe": 7,
+      "Take and Hold": 26
+     }
+    },
+    "Adeptus Mechanicus": {
+     "cruces": {
+      "Adeptus Custodes": [
+       4,
+       5
+      ],
+      "Black Templars": [
+       1,
+       0
+      ],
+      "Chaos Daemons": [
+       2,
+       0
+      ],
+      "Chaos Knights": [
+       1,
+       2
+      ],
+      "Chaos Space Marines": [
+       3,
+       0
+      ],
+      "Deathwatch": [
+       1,
+       0
+      ],
+      "Leagues of Votann": [
+       1,
+       1
+      ],
+      "Necrons": [
+       1,
+       0
+      ],
+      "Orks": [
+       2,
+       1
+      ],
+      "Space Marines": [
+       1,
+       2
+      ],
+      "Space Wolves": [
+       3,
+       0
+      ],
+      "T'au Empire": [
+       1,
+       0
+      ],
+      "Tyranids": [
+       1,
+       3
+      ],
+      "Dark Angels": [
+       0,
+       2
+      ],
+      "Death Guard": [
+       0,
+       2
+      ],
+      "Grey Knights": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Cohort Cybernetica": [
+       21,
+       17,
+       10
+      ],
+      "Eradication Cohort": [
+       11,
+       6,
+       4
+      ],
+      "Lords of the Forge": [
+       6,
+       5,
+       3
+      ],
+      "Cohort Acquisitus": [
+       0,
+       1,
+       1
+      ],
+      "Haloscreed Battle Clade": [
+       1,
+       2,
+       1
+      ],
+      "Luminen Auto-Choir": [
+       0,
+       1,
+       1
+      ],
+      "Rad-Zone Corps": [
+       2,
+       2,
+       1
+      ],
+      "Skitarii Hunter Cohort": [
+       2,
+       3,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 4,
+      "Purge the Foe": 1,
+      "Take and Hold": 6
+     }
+    },
+    "Aeldari": {
+     "cruces": {
+      "Adeptus Custodes": [
+       4,
+       1
+      ],
+      "Blood Angels": [
+       1,
+       2
+      ],
+      "Chaos Knights": [
+       2,
+       3
+      ],
+      "Chaos Space Marines": [
+       1,
+       0
+      ],
+      "Dark Angels": [
+       1,
+       1
+      ],
+      "Drukhari": [
+       1,
+       0
+      ],
+      "Emperor's Children": [
+       2,
+       0
+      ],
+      "Genestealer Cult": [
+       1,
+       2
+      ],
+      "Imperial Knights": [
+       1,
+       0
+      ],
+      "Leagues of Votann": [
+       1,
+       1
+      ],
+      "Necrons": [
+       1,
+       0
+      ],
+      "Orks": [
+       2,
+       3
+      ],
+      "Space Marines": [
+       3,
+       2
+      ],
+      "Tyranids": [
+       2,
+       1
+      ],
+      "World Eaters": [
+       1,
+       1
+      ],
+      "Adepta Sororitas": [
+       0,
+       1
+      ],
+      "Space Wolves": [
+       0,
+       1
+      ],
+      "Thousand Sons": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Aspect Host": [
+       7,
+       4,
+       4
+      ],
+      "Fateful Performance": [
+       9,
+       10,
+       4
+      ],
+      "Armoured Warhost": [
+       8,
+       4,
+       3
+      ],
+      "Serpent's Brood": [
+       6,
+       4,
+       2
+      ],
+      "Devoted of Ynnead": [
+       2,
+       2,
+       1
+      ],
+      "Eldritch Raiders": [
+       2,
+       3,
+       1
+      ],
+      "Path of the Outcast": [
+       0,
+       2,
+       1
+      ],
+      "Seer Council": [
+       3,
+       1,
+       1
+      ],
+      "Spirit Conclave": [
+       3,
+       0,
+       1
+      ],
+      "Warhost": [
+       1,
+       4,
+       1
+      ],
+      "Windrider Host": [
+       0,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 3,
+      "Priority Assets": 4,
+      "Purge the Foe": 1,
+      "Reconnaissance": 3,
+      "Take and Hold": 1
+     }
+    },
+    "Astra Militarum": {
+     "cruces": {
+      "Adeptus Custodes": [
+       1,
+       1
+      ],
+      "Chaos Space Marines": [
+       1,
+       1
+      ],
+      "Dark Angels": [
+       1,
+       1
+      ],
+      "Imperial Knights": [
+       1,
+       1
+      ],
+      "Leagues of Votann": [
+       1,
+       1
+      ],
+      "Space Marines": [
+       1,
+       3
+      ],
+      "T'au Empire": [
+       1,
+       3
+      ],
+      "Tyranids": [
+       2,
+       0
+      ],
+      "World Eaters": [
+       1,
+       0
+      ],
+      "Chaos Daemons": [
+       0,
+       2
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ],
+      "Orks": [
+       0,
+       1
+      ],
+      "Space Wolves": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Bridgehead Strike": [
+       4,
+       7,
+       3
+      ],
+      "Combined Arms": [
+       3,
+       5,
+       2
+      ],
+      "Grizzled Company": [
+       3,
+       7,
+       2
+      ],
+      "Designation Force": [
+       3,
+       2,
+       1
+      ],
+      "Mechanised Assault": [
+       1,
+       2,
+       1
+      ],
+      "Steel Hammer": [
+       3,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 2,
+      "Purge the Foe": 2,
+      "Take and Hold": 2
+     }
+    },
+    "Black Templars": {
+     "cruces": {
+      "Adepta Sororitas": [
+       2,
+       0
+      ],
+      "Adeptus Custodes": [
+       1,
+       4
+      ],
+      "Chaos Daemons": [
+       1,
+       1
+      ],
+      "Chaos Space Marines": [
+       1,
+       0
+      ],
+      "Dark Angels": [
+       1,
+       0
+      ],
+      "Drukhari": [
+       2,
+       1
+      ],
+      "Emperor's Children": [
+       1,
+       1
+      ],
+      "Genestealer Cult": [
+       2,
+       1
+      ],
+      "Leagues of Votann": [
+       1,
+       0
+      ],
+      "Orks": [
+       1,
+       0
+      ],
+      "Space Marines": [
+       2,
+       1
+      ],
+      "Space Wolves": [
+       1,
+       0
+      ],
+      "Thousand Sons": [
+       1,
+       1
+      ],
+      "Tyranids": [
+       4,
+       2
+      ],
+      "World Eaters": [
+       1,
+       1
+      ],
+      "Adeptus Mechanicus": [
+       0,
+       1
+      ],
+      "Imperial Knights": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Assault Brethren": [
+       13,
+       8,
+       6
+      ],
+      "Ironstorm Spearhead": [
+       11,
+       6,
+       6
+      ],
+      "Marshal's Household": [
+       6,
+       5,
+       4
+      ],
+      "Vow-sworn Crusaders": [
+       10,
+       7,
+       4
+      ],
+      "Fist of the God-Emperor": [
+       6,
+       3,
+       3
+      ],
+      "Stormlance Task Force": [
+       5,
+       4,
+       2
+      ],
+      "Tacticus Attack Force": [
+       3,
+       3,
+       2
+      ],
+      "Ironclad Champions": [
+       0,
+       0,
+       1
+      ],
+      "Terminator Storm Force": [
+       2,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 2,
+      "Purge the Foe": 5,
+      "Take and Hold": 4
+     }
+    },
+    "Blood Angels": {
+     "cruces": {
+      "Adepta Sororitas": [
+       1,
+       0
+      ],
+      "Adeptus Custodes": [
+       4,
+       2
+      ],
+      "Aeldari": [
+       2,
+       1
+      ],
+      "Chaos Space Marines": [
+       1,
+       0
+      ],
+      "Dark Angels": [
+       1,
+       0
+      ],
+      "Imperial Knights": [
+       1,
+       1
+      ],
+      "Leagues of Votann": [
+       1,
+       0
+      ],
+      "Orks": [
+       4,
+       2
+      ],
+      "Space Marines": [
+       2,
+       2
+      ],
+      "Space Wolves": [
+       2,
+       2
+      ],
+      "Tyranids": [
+       3,
+       1
+      ],
+      "World Eaters": [
+       1,
+       1
+      ],
+      "Grey Knights": [
+       0,
+       1
+      ],
+      "Necrons": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Assault Brethren": [
+       7,
+       8,
+       5
+      ],
+      "Ironclad Champions": [
+       11,
+       9,
+       5
+      ],
+      "Encarmine Speartip": [
+       10,
+       5,
+       4
+      ],
+      "Tacticus Attack Force": [
+       7,
+       8,
+       4
+      ],
+      "Angelic Inheritors": [
+       6,
+       2,
+       2
+      ],
+      "Ironstorm Spearhead": [
+       6,
+       4,
+       2
+      ],
+      "Tactical Brethren": [
+       6,
+       4,
+       2
+      ],
+      "Wrath of the Doomed": [
+       4,
+       1,
+       2
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 5,
+      "Purge the Foe": 4,
+      "Take and Hold": 1
+     }
+    },
+    "Chaos Daemons": {
+     "cruces": {
+      "Adeptus Custodes": [
+       1,
+       1
+      ],
+      "Astra Militarum": [
+       2,
+       0
+      ],
+      "Black Templars": [
+       1,
+       1
+      ],
+      "Dark Angels": [
+       2,
+       1
+      ],
+      "Drukhari": [
+       1,
+       0
+      ],
+      "Grey Knights": [
+       1,
+       0
+      ],
+      "Necrons": [
+       1,
+       0
+      ],
+      "Orks": [
+       2,
+       1
+      ],
+      "Space Marines": [
+       2,
+       1
+      ],
+      "T'au Empire": [
+       1,
+       0
+      ],
+      "Adepta Sororitas": [
+       0,
+       1
+      ],
+      "Adeptus Mechanicus": [
+       0,
+       2
+      ],
+      "Thousand Sons": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Warptide": [
+       6,
+       4,
+       4
+      ],
+      "Blood Legion": [
+       6,
+       2,
+       3
+      ],
+      "Cavalcade of Chaos": [
+       6,
+       2,
+       2
+      ],
+      "Scintillating Legion": [
+       5,
+       5,
+       2
+      ],
+      "Legion of Excess": [
+       3,
+       2,
+       1
+      ],
+      "Lords of the Warp": [
+       2,
+       3,
+       1
+      ],
+      "Plague Legion": [
+       0,
+       0,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 1,
+      "Purge the Foe": 3,
+      "Reconnaissance": 1,
+      "Take and Hold": 2
+     }
+    },
+    "Chaos Knights": {
+     "cruces": {
+      "Adeptus Mechanicus": [
+       2,
+       1
+      ],
+      "Aeldari": [
+       3,
+       2
+      ],
+      "Chaos Space Marines": [
+       1,
+       0
+      ],
+      "Dark Angels": [
+       5,
+       1
+      ],
+      "Deathwatch": [
+       1,
+       0
+      ],
+      "Leagues of Votann": [
+       1,
+       0
+      ],
+      "Necrons": [
+       1,
+       3
+      ],
+      "Orks": [
+       5,
+       3
+      ],
+      "Space Marines": [
+       7,
+       4
+      ],
+      "T'au Empire": [
+       1,
+       0
+      ],
+      "Tyranids": [
+       1,
+       1
+      ],
+      "Adepta Sororitas": [
+       0,
+       1
+      ],
+      "Adeptus Custodes": [
+       0,
+       1
+      ],
+      "Death Guard": [
+       0,
+       2
+      ],
+      "Emperor's Children": [
+       0,
+       1
+      ],
+      "Imperial Knights": [
+       0,
+       1
+      ],
+      "Space Wolves": [
+       0,
+       1
+      ],
+      "Thousand Sons": [
+       0,
+       1
+      ],
+      "World Eaters": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Hunting Warpack": [
+       15,
+       10,
+       6
+      ],
+      "Infernal Lance": [
+       7,
+       8,
+       5
+      ],
+      "Traitoris Lance": [
+       7,
+       6,
+       4
+      ],
+      "Houndpack Lance": [
+       7,
+       5,
+       3
+      ],
+      "Bastions of Tyranny": [
+       3,
+       5,
+       2
+      ],
+      "Iconoclast Fiefdom": [
+       3,
+       2,
+       2
+      ],
+      "Lords of Dread": [
+       4,
+       4,
+       2
+      ],
+      "Helhunt Lance": [
+       3,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 1,
+      "Purge the Foe": 9,
+      "Reconnaissance": 3,
+      "Take and Hold": 2
+     }
+    },
+    "Chaos Space Marines": {
+     "cruces": {
+      "Adepta Sororitas": [
+       2,
+       0
+      ],
+      "Adeptus Custodes": [
+       3,
+       3
+      ],
+      "Astra Militarum": [
+       1,
+       1
+      ],
+      "Dark Angels": [
+       3,
+       2
+      ],
+      "Death Guard": [
+       2,
+       2
+      ],
+      "Deathwatch": [
+       1,
+       0
+      ],
+      "Emperor's Children": [
+       4,
+       3
+      ],
+      "Genestealer Cult": [
+       1,
+       2
+      ],
+      "Imperial Knights": [
+       1,
+       2
+      ],
+      "Necrons": [
+       1,
+       0
+      ],
+      "Orks": [
+       3,
+       1
+      ],
+      "Space Marines": [
+       5,
+       4
+      ],
+      "Thousand Sons": [
+       1,
+       2
+      ],
+      "Tyranids": [
+       2,
+       3
+      ],
+      "World Eaters": [
+       2,
+       1
+      ],
+      "Adeptus Mechanicus": [
+       0,
+       3
+      ],
+      "Aeldari": [
+       0,
+       1
+      ],
+      "Black Templars": [
+       0,
+       1
+      ],
+      "Blood Angels": [
+       0,
+       1
+      ],
+      "Chaos Knights": [
+       0,
+       1
+      ],
+      "Drukhari": [
+       0,
+       5
+      ],
+      "T'au Empire": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Cabal of Chaos": [
+       22,
+       28,
+       11
+      ],
+      "Veterans of the Long War": [
+       4,
+       12,
+       4
+      ],
+      "Creations of Bile": [
+       7,
+       7,
+       3
+      ],
+      "Devotees of Destruction": [
+       6,
+       6,
+       3
+      ],
+      "Huron's Marauders": [
+       3,
+       5,
+       3
+      ],
+      "Murdertalon Raiders": [
+       4,
+       6,
+       3
+      ],
+      "Soulforged Warpack": [
+       8,
+       5,
+       3
+      ],
+      "Renegade Raiders": [
+       6,
+       5,
+       2
+      ],
+      "Warpstrike Champions": [
+       4,
+       6,
+       2
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 1,
+      "Priority Assets": 2,
+      "Purge the Foe": 8,
+      "Reconnaissance": 1,
+      "Take and Hold": 5
+     }
+    },
+    "Dark Angels": {
+     "cruces": {
+      "Adepta Sororitas": [
+       2,
+       0
+      ],
+      "Adeptus Custodes": [
+       4,
+       4
+      ],
+      "Adeptus Mechanicus": [
+       2,
+       0
+      ],
+      "Aeldari": [
+       1,
+       1
+      ],
+      "Astra Militarum": [
+       1,
+       1
+      ],
+      "Chaos Daemons": [
+       1,
+       2
+      ],
+      "Chaos Knights": [
+       1,
+       5
+      ],
+      "Chaos Space Marines": [
+       2,
+       3
+      ],
+      "Death Guard": [
+       2,
+       1
+      ],
+      "Deathwatch": [
+       1,
+       1
+      ],
+      "Emperor's Children": [
+       1,
+       3
+      ],
+      "Leagues of Votann": [
+       1,
+       3
+      ],
+      "Necrons": [
+       2,
+       0
+      ],
+      "Orks": [
+       2,
+       3
+      ],
+      "Space Marines": [
+       5,
+       2
+      ],
+      "Tyranids": [
+       1,
+       2
+      ],
+      "Black Templars": [
+       0,
+       1
+      ],
+      "Blood Angels": [
+       0,
+       1
+      ],
+      "Drukhari": [
+       0,
+       1
+      ],
+      "Genestealer Cult": [
+       0,
+       2
+      ],
+      "Imperial Knights": [
+       0,
+       4
+      ],
+      "Space Wolves": [
+       0,
+       2
+      ],
+      "Thousand Sons": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Assault Brethren": [
+       19,
+       36,
+       14
+      ],
+      "Wrath of the Rock": [
+       18,
+       20,
+       11
+      ],
+      "Stormlance Task Force": [
+       9,
+       15,
+       5
+      ],
+      "Inner Circle Task Force": [
+       8,
+       9,
+       4
+      ],
+      "Darkflight Pursuit": [
+       5,
+       9,
+       3
+      ],
+      "Tacticus Firestorm Force": [
+       4,
+       6,
+       2
+      ],
+      "Gravis Siege Force": [
+       1,
+       4,
+       1
+      ],
+      "Ironstorm Spearhead": [
+       1,
+       4,
+       1
+      ],
+      "Tactical Brethren": [
+       3,
+       2,
+       1
+      ],
+      "Terminator Storm Force": [
+       1,
+       4,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 1,
+      "Take and Hold": 17
+     }
+    },
+    "Death Guard": {
+     "cruces": {
+      "Adepta Sororitas": [
+       1,
+       0
+      ],
+      "Adeptus Custodes": [
+       1,
+       4
+      ],
+      "Adeptus Mechanicus": [
+       2,
+       0
+      ],
+      "Chaos Knights": [
+       2,
+       0
+      ],
+      "Chaos Space Marines": [
+       2,
+       2
+      ],
+      "Dark Angels": [
+       1,
+       2
+      ],
+      "Drukhari": [
+       1,
+       1
+      ],
+      "Genestealer Cult": [
+       2,
+       0
+      ],
+      "Orks": [
+       1,
+       1
+      ],
+      "Space Marines": [
+       2,
+       1
+      ],
+      "T'au Empire": [
+       1,
+       0
+      ],
+      "Thousand Sons": [
+       1,
+       1
+      ],
+      "Tyranids": [
+       1,
+       0
+      ],
+      "World Eaters": [
+       1,
+       0
+      ],
+      "Necrons": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Paragons of Putrescence": [
+       7,
+       8,
+       3
+      ],
+      "Virulent Vectorium": [
+       8,
+       4,
+       3
+      ],
+      "Shamblerot Vectorium": [
+       6,
+       4,
+       2
+      ],
+      "Champions of Contagion": [
+       2,
+       3,
+       1
+      ],
+      "Contagion Engines": [
+       4,
+       1,
+       1
+      ],
+      "Tallyband Summoners": [
+       3,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 3,
+      "Purge the Foe": 1,
+      "Reconnaissance": 1,
+      "Take and Hold": 2
+     }
+    },
+    "Deathwatch": {
+     "cruces": {
+      "Adeptus Custodes": [
+       2,
+       1
+      ],
+      "Dark Angels": [
+       1,
+       1
+      ],
+      "Imperial Knights": [
+       1,
+       0
+      ],
+      "Space Wolves": [
+       1,
+       0
+      ],
+      "T'au Empire": [
+       1,
+       0
+      ],
+      "Tyranids": [
+       1,
+       1
+      ],
+      "World Eaters": [
+       2,
+       0
+      ],
+      "Adeptus Mechanicus": [
+       0,
+       1
+      ],
+      "Chaos Knights": [
+       0,
+       1
+      ],
+      "Chaos Space Marines": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Assault Brethren": [
+       2,
+       3,
+       1
+      ],
+      "Black Spear Task Force": [
+       0,
+       3,
+       1
+      ],
+      "Devastator Brethren": [
+       7,
+       0,
+       1
+      ],
+      "Gravis Siege Force": [
+       2,
+       3,
+       1
+      ],
+      "Tacticus Firestorm Force": [
+       2,
+       3,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Purge the Foe": 1,
+      "Take and Hold": 2
+     }
+    },
+    "Drukhari": {
+     "cruces": {
+      "Adeptus Custodes": [
+       2,
+       1
+      ],
+      "Black Templars": [
+       1,
+       2
+      ],
+      "Chaos Space Marines": [
+       5,
+       0
+      ],
+      "Dark Angels": [
+       1,
+       0
+      ],
+      "Death Guard": [
+       1,
+       1
+      ],
+      "Emperor's Children": [
+       1,
+       0
+      ],
+      "Necrons": [
+       2,
+       0
+      ],
+      "Orks": [
+       1,
+       2
+      ],
+      "Space Marines": [
+       5,
+       1
+      ],
+      "Space Wolves": [
+       1,
+       0
+      ],
+      "T'au Empire": [
+       2,
+       0
+      ],
+      "Tyranids": [
+       2,
+       3
+      ],
+      "World Eaters": [
+       3,
+       0
+      ],
+      "Aeldari": [
+       0,
+       1
+      ],
+      "Chaos Daemons": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Kabalite Agonysts": [
+       22,
+       9,
+       8
+      ],
+      "Reaper's Wager": [
+       11,
+       6,
+       5
+      ],
+      "Skysplinter Assault": [
+       16,
+       6,
+       5
+      ],
+      "Exhibition of Slaughter": [
+       5,
+       3,
+       2
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 2,
+      "Priority Assets": 3,
+      "Reconnaissance": 5
+     }
+    },
+    "Emperor's Children": {
+     "cruces": {
+      "Adeptus Custodes": [
+       3,
+       0
+      ],
+      "Black Templars": [
+       1,
+       1
+      ],
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Chaos Space Marines": [
+       3,
+       4
+      ],
+      "Dark Angels": [
+       3,
+       1
+      ],
+      "Genestealer Cult": [
+       2,
+       2
+      ],
+      "Imperial Knights": [
+       1,
+       1
+      ],
+      "Leagues of Votann": [
+       1,
+       1
+      ],
+      "Necrons": [
+       1,
+       0
+      ],
+      "Space Marines": [
+       3,
+       4
+      ],
+      "Tyranids": [
+       2,
+       0
+      ],
+      "World Eaters": [
+       2,
+       1
+      ],
+      "Aeldari": [
+       0,
+       2
+      ],
+      "Drukhari": [
+       0,
+       1
+      ],
+      "Orks": [
+       0,
+       2
+      ],
+      "T'au Empire": [
+       0,
+       1
+      ],
+      "Thousand Sons": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Court of the Phoenician": [
+       6,
+       6,
+       4
+      ],
+      "Slaanesh's Chosen": [
+       10,
+       9,
+       4
+      ],
+      "Peerless Bladesmen": [
+       8,
+       6,
+       3
+      ],
+      "Spectacle of Slaughter": [
+       5,
+       4,
+       3
+      ],
+      "Coterie of the Conceited": [
+       7,
+       2,
+       2
+      ],
+      "Elegant Brutes": [
+       1,
+       4,
+       1
+      ],
+      "Frenzied Host": [
+       0,
+       3,
+       1
+      ],
+      "Mercurial Host": [
+       1,
+       4,
+       1
+      ],
+      "Rapid Evisceration": [
+       1,
+       4,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 2,
+      "Priority Assets": 1,
+      "Purge the Foe": 8
+     }
+    },
+    "Genestealer Cult": {
+     "cruces": {
+      "Adepta Sororitas": [
+       1,
+       0
+      ],
+      "Adeptus Custodes": [
+       3,
+       0
+      ],
+      "Aeldari": [
+       2,
+       1
+      ],
+      "Astra Militarum": [
+       1,
+       0
+      ],
+      "Black Templars": [
+       1,
+       2
+      ],
+      "Chaos Space Marines": [
+       2,
+       1
+      ],
+      "Dark Angels": [
+       2,
+       0
+      ],
+      "Emperor's Children": [
+       2,
+       2
+      ],
+      "Grey Knights": [
+       1,
+       0
+      ],
+      "Imperial Knights": [
+       1,
+       0
+      ],
+      "Leagues of Votann": [
+       1,
+       1
+      ],
+      "Necrons": [
+       1,
+       0
+      ],
+      "Orks": [
+       1,
+       2
+      ],
+      "Space Marines": [
+       5,
+       1
+      ],
+      "Space Wolves": [
+       1,
+       0
+      ],
+      "T'au Empire": [
+       1,
+       0
+      ],
+      "Tyranids": [
+       2,
+       2
+      ],
+      "World Eaters": [
+       1,
+       0
+      ],
+      "Death Guard": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Biosanctic Broodsurge": [
+       18,
+       7,
+       5
+      ],
+      "Purestrain Broodswarm": [
+       18,
+       6,
+       5
+      ],
+      "Final Day": [
+       4,
+       3,
+       2
+      ],
+      "Heroes of the Uprising": [
+       1,
+       2,
+       2
+      ],
+      "Host of Ascension": [
+       7,
+       4,
+       2
+      ],
+      "Outlander Claw": [
+       0,
+       0,
+       1
+      ],
+      "Xenocult Masses": [
+       3,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 1,
+      "Priority Assets": 4,
+      "Reconnaissance": 3,
+      "Take and Hold": 2
+     }
+    },
+    "Grey Knights": {
+     "cruces": {
+      "Adeptus Mechanicus": [
+       1,
+       0
+      ],
+      "Blood Angels": [
+       1,
+       0
+      ],
+      "Space Wolves": [
+       1,
+       0
+      ],
+      "Adeptus Custodes": [
+       0,
+       2
+      ],
+      "Chaos Daemons": [
+       0,
+       1
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ],
+      "Orks": [
+       0,
+       1
+      ],
+      "T'au Empire": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Warpbane Task Force": [
+       3,
+       2,
+       2
+      ],
+      "Argent Assault": [
+       0,
+       4,
+       1
+      ],
+      "Banishers": [
+       0,
+       4,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 1,
+      "Purge the Foe": 1,
+      "Take and Hold": 1
+     }
+    },
+    "Imperial Agents": {
+     "cruces": {
+      "Space Wolves": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Imperialis Fleet": [
+       0,
+       1,
+       1
+      ],
+      "Veiled Blade Elimination Force": [
+       0,
+       1,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Reconnaissance": 1
+     }
+    },
+    "Imperial Knights": {
+     "cruces": {
+      "Adeptus Custodes": [
+       3,
+       4
+      ],
+      "Astra Militarum": [
+       1,
+       1
+      ],
+      "Black Templars": [
+       1,
+       0
+      ],
+      "Blood Angels": [
+       1,
+       1
+      ],
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Chaos Space Marines": [
+       2,
+       1
+      ],
+      "Dark Angels": [
+       4,
+       0
+      ],
+      "Emperor's Children": [
+       1,
+       1
+      ],
+      "Orks": [
+       1,
+       0
+      ],
+      "Space Marines": [
+       4,
+       5
+      ],
+      "Tyranids": [
+       1,
+       0
+      ],
+      "Aeldari": [
+       0,
+       1
+      ],
+      "Deathwatch": [
+       0,
+       1
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ],
+      "Necrons": [
+       0,
+       3
+      ]
+     },
+     "destacamentos": {
+      "Dominus Foebreakers": [
+       11,
+       14,
+       8
+      ],
+      "Questoris Companions": [
+       8,
+       9,
+       6
+      ],
+      "Freeblade Company": [
+       6,
+       4,
+       2
+      ],
+      "Valourstrike Lance": [
+       3,
+       3,
+       2
+      ],
+      "Gate Warden Lance": [
+       3,
+       3,
+       1
+      ],
+      "Throne-bonded Outriders": [
+       3,
+       1,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 2,
+      "Purge the Foe": 3,
+      "Take and Hold": 6
+     }
+    },
+    "Leagues of Votann": {
+     "cruces": {
+      "Adeptus Custodes": [
+       2,
+       1
+      ],
+      "Adeptus Mechanicus": [
+       1,
+       1
+      ],
+      "Aeldari": [
+       1,
+       1
+      ],
+      "Astra Militarum": [
+       1,
+       1
+      ],
+      "Dark Angels": [
+       3,
+       1
+      ],
+      "Emperor's Children": [
+       1,
+       1
+      ],
+      "Genestealer Cult": [
+       1,
+       1
+      ],
+      "Necrons": [
+       1,
+       3
+      ],
+      "Space Marines": [
+       2,
+       4
+      ],
+      "Adepta Sororitas": [
+       0,
+       1
+      ],
+      "Black Templars": [
+       0,
+       1
+      ],
+      "Blood Angels": [
+       0,
+       1
+      ],
+      "Chaos Knights": [
+       0,
+       1
+      ],
+      "Space Wolves": [
+       0,
+       2
+      ],
+      "T'au Empire": [
+       0,
+       1
+      ],
+      "Tyranids": [
+       0,
+       1
+      ],
+      "World Eaters": [
+       0,
+       3
+      ]
+     },
+     "destacamentos": {
+      "Hearthguard Covenant": [
+       7,
+       17,
+       10
+      ],
+      "Needgaârd Oathband": [
+       7,
+       12,
+       7
+      ],
+      "Farseekers": [
+       6,
+       8,
+       3
+      ],
+      "Dêlve Assault Shift": [
+       3,
+       2,
+       2
+      ],
+      "Hearthfyre Arsenal": [
+       1,
+       8,
+       2
+      ],
+      "Mercenary Oathband": [
+       0,
+       0,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 11,
+      "Reconnaissance": 2
+     }
+    },
+    "Necrons": {
+     "cruces": {
+      "Adeptus Custodes": [
+       3,
+       2
+      ],
+      "Blood Angels": [
+       2,
+       0
+      ],
+      "Chaos Knights": [
+       3,
+       1
+      ],
+      "Death Guard": [
+       1,
+       0
+      ],
+      "Imperial Knights": [
+       3,
+       0
+      ],
+      "Leagues of Votann": [
+       3,
+       1
+      ],
+      "Orks": [
+       2,
+       2
+      ],
+      "Space Marines": [
+       5,
+       3
+      ],
+      "Space Wolves": [
+       1,
+       0
+      ],
+      "T'au Empire": [
+       3,
+       0
+      ],
+      "Thousand Sons": [
+       2,
+       0
+      ],
+      "Tyranids": [
+       1,
+       1
+      ],
+      "Adeptus Mechanicus": [
+       0,
+       1
+      ],
+      "Aeldari": [
+       0,
+       1
+      ],
+      "Chaos Daemons": [
+       0,
+       1
+      ],
+      "Chaos Space Marines": [
+       0,
+       1
+      ],
+      "Dark Angels": [
+       0,
+       2
+      ],
+      "Drukhari": [
+       0,
+       2
+      ],
+      "Emperor's Children": [
+       0,
+       1
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ],
+      "World Eaters": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Cursed Legion": [
+       18,
+       15,
+       9
+      ],
+      "Skyshroud Spearhead": [
+       16,
+       14,
+       8
+      ],
+      "Hand of the Dynasty": [
+       4,
+       4,
+       4
+      ],
+      "Awakened Dynasty": [
+       9,
+       4,
+       3
+      ],
+      "Hypercrypt Legion": [
+       2,
+       3,
+       2
+      ],
+      "Pantheon of Woe": [
+       0,
+       0,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Purge the Foe": 7,
+      "Reconnaissance": 2,
+      "Take and Hold": 6
+     }
+    },
+    "Orks": {
+     "cruces": {
+      "Adeptus Custodes": [
+       3,
+       1
+      ],
+      "Adeptus Mechanicus": [
+       1,
+       2
+      ],
+      "Aeldari": [
+       3,
+       2
+      ],
+      "Astra Militarum": [
+       1,
+       0
+      ],
+      "Blood Angels": [
+       2,
+       4
+      ],
+      "Chaos Daemons": [
+       1,
+       2
+      ],
+      "Chaos Knights": [
+       3,
+       5
+      ],
+      "Chaos Space Marines": [
+       1,
+       3
+      ],
+      "Dark Angels": [
+       3,
+       2
+      ],
+      "Death Guard": [
+       1,
+       1
+      ],
+      "Drukhari": [
+       2,
+       1
+      ],
+      "Emperor's Children": [
+       2,
+       0
+      ],
+      "Genestealer Cult": [
+       2,
+       1
+      ],
+      "Grey Knights": [
+       1,
+       0
+      ],
+      "Necrons": [
+       2,
+       2
+      ],
+      "Space Marines": [
+       5,
+       4
+      ],
+      "T'au Empire": [
+       2,
+       1
+      ],
+      "Thousand Sons": [
+       1,
+       1
+      ],
+      "Tyranids": [
+       5,
+       2
+      ],
+      "World Eaters": [
+       1,
+       1
+      ],
+      "Black Templars": [
+       0,
+       1
+      ],
+      "Imperial Knights": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Bully Boyz": [
+       17,
+       16,
+       10
+      ],
+      "Brute Bosses": [
+       16,
+       11,
+       7
+      ],
+      "Green Tide": [
+       16,
+       10,
+       7
+      ],
+      "Runt Swarm": [
+       16,
+       8,
+       7
+      ],
+      "Blitz Brigade": [
+       11,
+       7,
+       6
+      ],
+      "Da Big Hunt": [
+       8,
+       11,
+       5
+      ],
+      "War Horde": [
+       5,
+       10,
+       5
+      ],
+      "Flyboyz": [
+       10,
+       8,
+       4
+      ],
+      "Dread Mob": [
+       3,
+       4,
+       3
+      ],
+      "Kult of Speed": [
+       4,
+       4,
+       2
+      ],
+      "Wreckas": [
+       5,
+       2,
+       2
+      ],
+      "Taktikal Brigade": [
+       5,
+       0,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 2,
+      "Purge the Foe": 8,
+      "Reconnaissance": 2,
+      "Take and Hold": 11
+     }
+    },
+    "Space Marines": {
+     "cruces": {
+      "Adepta Sororitas": [
+       1,
+       1
+      ],
+      "Adeptus Custodes": [
+       9,
+       14
+      ],
+      "Adeptus Mechanicus": [
+       2,
+       1
+      ],
+      "Aeldari": [
+       2,
+       3
+      ],
+      "Astra Militarum": [
+       3,
+       1
+      ],
+      "Black Templars": [
+       1,
+       2
+      ],
+      "Blood Angels": [
+       2,
+       2
+      ],
+      "Chaos Daemons": [
+       1,
+       2
+      ],
+      "Chaos Knights": [
+       4,
+       7
+      ],
+      "Chaos Space Marines": [
+       4,
+       5
+      ],
+      "Dark Angels": [
+       2,
+       5
+      ],
+      "Death Guard": [
+       1,
+       2
+      ],
+      "Drukhari": [
+       1,
+       5
+      ],
+      "Emperor's Children": [
+       4,
+       3
+      ],
+      "Genestealer Cult": [
+       1,
+       5
+      ],
+      "Imperial Knights": [
+       5,
+       4
+      ],
+      "Leagues of Votann": [
+       4,
+       2
+      ],
+      "Necrons": [
+       3,
+       5
+      ],
+      "Orks": [
+       4,
+       5
+      ],
+      "Space Wolves": [
+       4,
+       3
+      ],
+      "T'au Empire": [
+       7,
+       6
+      ],
+      "Thousand Sons": [
+       2,
+       1
+      ],
+      "Tyranids": [
+       7,
+       3
+      ],
+      "World Eaters": [
+       2,
+       3
+      ]
+     },
+     "destacamentos": {
+      "Assault Brethren": [
+       26,
+       35,
+       17
+      ],
+      "Medusa's Wrath": [
+       23,
+       19,
+       12
+      ],
+      "Ironclad Champions": [
+       19,
+       19,
+       11
+      ],
+      "Terminator Storm Force": [
+       15,
+       25,
+       11
+      ],
+      "Ironstorm Spearhead": [
+       18,
+       16,
+       9
+      ],
+      "Ceramite Sentinels": [
+       15,
+       14,
+       6
+      ],
+      "Phobos Shadow Force": [
+       9,
+       7,
+       5
+      ],
+      "Forgefather's Seekers": [
+       9,
+       5,
+       4
+      ],
+      "Tacticus Attack Force": [
+       5,
+       12,
+       4
+      ],
+      "Tacticus Firestorm Force": [
+       5,
+       9,
+       4
+      ],
+      "Deathwatch Support": [
+       4,
+       6,
+       3
+      ],
+      "Devastator Brethren": [
+       3,
+       7,
+       3
+      ],
+      "Gravis Linebreaker Force": [
+       3,
+       9,
+       3
+      ],
+      "Gravis Siege Force": [
+       7,
+       6,
+       3
+      ],
+      "Spearpoint Task Force": [
+       4,
+       5,
+       3
+      ],
+      "Tactical Brethren": [
+       4,
+       5,
+       3
+      ],
+      "Shadowmark Talon": [
+       3,
+       6,
+       2
+      ],
+      "Stormlance Task Force": [
+       2,
+       4,
+       2
+      ],
+      "Blade of Ultramar": [
+       0,
+       4,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 2,
+      "Priority Assets": 11,
+      "Purge the Foe": 12,
+      "Reconnaissance": 3,
+      "Take and Hold": 17
+     }
+    },
+    "Space Wolves": {
+     "cruces": {
+      "Adeptus Custodes": [
+       1,
+       0
+      ],
+      "Aeldari": [
+       1,
+       0
+      ],
+      "Astra Militarum": [
+       1,
+       0
+      ],
+      "Blood Angels": [
+       2,
+       2
+      ],
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Dark Angels": [
+       2,
+       0
+      ],
+      "Imperial Agents": [
+       1,
+       0
+      ],
+      "Leagues of Votann": [
+       2,
+       0
+      ],
+      "Space Marines": [
+       3,
+       4
+      ],
+      "T'au Empire": [
+       1,
+       1
+      ],
+      "Tyranids": [
+       1,
+       1
+      ],
+      "Adeptus Mechanicus": [
+       0,
+       3
+      ],
+      "Black Templars": [
+       0,
+       1
+      ],
+      "Deathwatch": [
+       0,
+       1
+      ],
+      "Drukhari": [
+       0,
+       1
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ],
+      "Grey Knights": [
+       0,
+       1
+      ],
+      "Necrons": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Saga of the Beastslayer": [
+       13,
+       12,
+       6
+      ],
+      "Assault Brethren": [
+       9,
+       10,
+       5
+      ],
+      "Saga of the Great Wolf": [
+       7,
+       7,
+       3
+      ],
+      "Stormlance Task Force": [
+       5,
+       8,
+       3
+      ],
+      "Terminator Storm Force": [
+       4,
+       5,
+       3
+      ],
+      "Champions of Fenris": [
+       3,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 1,
+      "Purge the Foe": 2,
+      "Take and Hold": 5
+     }
+    },
+    "T'au Empire": {
+     "cruces": {
+      "Adeptus Custodes": [
+       3,
+       2
+      ],
+      "Astra Militarum": [
+       3,
+       1
+      ],
+      "Chaos Space Marines": [
+       2,
+       0
+      ],
+      "Emperor's Children": [
+       1,
+       0
+      ],
+      "Grey Knights": [
+       1,
+       0
+      ],
+      "Leagues of Votann": [
+       1,
+       0
+      ],
+      "Orks": [
+       1,
+       2
+      ],
+      "Space Marines": [
+       6,
+       7
+      ],
+      "Space Wolves": [
+       1,
+       1
+      ],
+      "Thousand Sons": [
+       1,
+       0
+      ],
+      "Tyranids": [
+       2,
+       2
+      ],
+      "Adeptus Mechanicus": [
+       0,
+       1
+      ],
+      "Chaos Daemons": [
+       0,
+       1
+      ],
+      "Chaos Knights": [
+       0,
+       1
+      ],
+      "Death Guard": [
+       0,
+       1
+      ],
+      "Deathwatch": [
+       0,
+       1
+      ],
+      "Drukhari": [
+       0,
+       2
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ],
+      "Necrons": [
+       0,
+       3
+      ],
+      "World Eaters": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Retaliation Cadre": [
+       5,
+       14,
+       5
+      ],
+      "Experimental Prototype Cadre": [
+       7,
+       9,
+       4
+      ],
+      "Kauyon": [
+       7,
+       6,
+       3
+      ],
+      "Mont'ka": [
+       10,
+       5,
+       3
+      ],
+      "Kroot Hunting Pack": [
+       0,
+       3,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 7,
+      "Purge the Foe": 2,
+      "Reconnaissance": 3
+     }
+    },
+    "Thousand Sons": {
+     "cruces": {
+      "Adeptus Custodes": [
+       1,
+       1
+      ],
+      "Aeldari": [
+       1,
+       0
+      ],
+      "Black Templars": [
+       1,
+       1
+      ],
+      "Chaos Daemons": [
+       1,
+       0
+      ],
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Chaos Space Marines": [
+       2,
+       1
+      ],
+      "Dark Angels": [
+       1,
+       0
+      ],
+      "Death Guard": [
+       1,
+       1
+      ],
+      "Emperor's Children": [
+       1,
+       0
+      ],
+      "Orks": [
+       1,
+       1
+      ],
+      "Space Marines": [
+       1,
+       2
+      ],
+      "Necrons": [
+       0,
+       2
+      ],
+      "T'au Empire": [
+       0,
+       1
+      ],
+      "Tyranids": [
+       0,
+       2
+      ],
+      "World Eaters": [
+       0,
+       4
+      ]
+     },
+     "destacamentos": {
+      "Grand Coven": [
+       3,
+       7,
+       4
+      ],
+      "Ritual of Regeneration": [
+       4,
+       6,
+       3
+      ],
+      "Sekhetar Cohort": [
+       5,
+       3,
+       3
+      ],
+      "Changehost of Deceit": [
+       4,
+       6,
+       2
+      ],
+      "Hexwarp Thrallband": [
+       0,
+       0,
+       2
+      ],
+      "Warpforged Cabal": [
+       5,
+       3,
+       2
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 1,
+      "Priority Assets": 6,
+      "Purge the Foe": 1,
+      "Reconnaissance": 1,
+      "Take and Hold": 1
+     }
+    },
+    "Tyranids": {
+     "cruces": {
+      "Adeptus Custodes": [
+       6,
+       6
+      ],
+      "Adeptus Mechanicus": [
+       3,
+       1
+      ],
+      "Aeldari": [
+       1,
+       2
+      ],
+      "Black Templars": [
+       2,
+       4
+      ],
+      "Blood Angels": [
+       1,
+       3
+      ],
+      "Chaos Knights": [
+       1,
+       1
+      ],
+      "Chaos Space Marines": [
+       3,
+       2
+      ],
+      "Dark Angels": [
+       2,
+       1
+      ],
+      "Deathwatch": [
+       1,
+       1
+      ],
+      "Drukhari": [
+       3,
+       2
+      ],
+      "Genestealer Cult": [
+       2,
+       2
+      ],
+      "Leagues of Votann": [
+       1,
+       0
+      ],
+      "Necrons": [
+       1,
+       1
+      ],
+      "Orks": [
+       2,
+       5
+      ],
+      "Space Marines": [
+       3,
+       7
+      ],
+      "Space Wolves": [
+       1,
+       1
+      ],
+      "T'au Empire": [
+       2,
+       2
+      ],
+      "Thousand Sons": [
+       2,
+       0
+      ],
+      "World Eaters": [
+       2,
+       2
+      ],
+      "Astra Militarum": [
+       0,
+       2
+      ],
+      "Death Guard": [
+       0,
+       1
+      ],
+      "Emperor's Children": [
+       0,
+       2
+      ],
+      "Imperial Knights": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Invasion Fleet": [
+       10,
+       19,
+       7
+      ],
+      "Subterranean Assault": [
+       16,
+       13,
+       6
+      ],
+      "Talons of the Norn Queen": [
+       8,
+       13,
+       6
+      ],
+      "Crusher Stampede": [
+       12,
+       9,
+       4
+      ],
+      "Vanguard Onslaught": [
+       1,
+       4,
+       3
+      ],
+      "Ambush Predators": [
+       5,
+       4,
+       2
+      ],
+      "Assimilation Swarm": [
+       0,
+       4,
+       2
+      ],
+      "Unending Swarm": [
+       0,
+       0,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 1,
+      "Priority Assets": 3,
+      "Purge the Foe": 1,
+      "Reconnaissance": 8,
+      "Take and Hold": 11
+     }
+    },
+    "World Eaters": {
+     "cruces": {
+      "Adeptus Custodes": [
+       5,
+       5
+      ],
+      "Aeldari": [
+       1,
+       1
+      ],
+      "Black Templars": [
+       1,
+       1
+      ],
+      "Blood Angels": [
+       1,
+       1
+      ],
+      "Chaos Knights": [
+       2,
+       0
+      ],
+      "Chaos Space Marines": [
+       1,
+       2
+      ],
+      "Emperor's Children": [
+       1,
+       2
+      ],
+      "Leagues of Votann": [
+       3,
+       0
+      ],
+      "Necrons": [
+       2,
+       0
+      ],
+      "Orks": [
+       1,
+       1
+      ],
+      "Space Marines": [
+       3,
+       2
+      ],
+      "T'au Empire": [
+       2,
+       0
+      ],
+      "Thousand Sons": [
+       4,
+       0
+      ],
+      "Tyranids": [
+       2,
+       2
+      ],
+      "Astra Militarum": [
+       0,
+       1
+      ],
+      "Death Guard": [
+       0,
+       1
+      ],
+      "Deathwatch": [
+       0,
+       2
+      ],
+      "Drukhari": [
+       0,
+       3
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Berzerker Warband": [
+       26,
+       23,
+       13
+      ],
+      "Brazen Engines": [
+       11,
+       13,
+       7
+      ],
+      "Vessels of Wrath": [
+       14,
+       8,
+       5
+      ],
+      "Butchers of Khorne": [
+       4,
+       4,
+       3
+      ],
+      "Possessed Slaughterband": [
+       3,
+       2,
+       2
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 1,
+      "Purge the Foe": 13,
+      "Take and Hold": 1
+     }
+    }
+   }
+  }
+ },
+ "listas": [
+  {
+   "jugador": "#9568b554eb",
+   "faccion": "Deathwatch",
+   "destacamento": "Devastator Brethren",
+   "torneo": "AZ 40K League Fall '26 Champs",
+   "uid": "a7ed08176ce69032fb",
+   "v": 7,
+   "e": 0,
+   "d": 0,
+   "asistentes": 72,
+   "fecha": "2026-12-19",
+   "disposicion": "Take and Hold"
+  },
+  {
+   "jugador": "#6624cdd4bd",
+   "faccion": "World Eaters",
+   "destacamento": "Berzerker Warband / Vessels of Wrath",
+   "torneo": "AZ 40K League Fall '26 Champs",
+   "uid": "a7ed08176ce69032fb",
+   "v": 6,
+   "e": 0,
+   "d": 1,
+   "asistentes": 72,
+   "fecha": "2026-12-19",
+   "disposicion": "Purge the Foe"
+  },
+  {
+   "jugador": "#3524c2254e",
+   "faccion": "Blood Angels",
+   "destacamento": "Ironclad Champions / Tacticus Attack Force / Wrath of the Doomed",
+   "torneo": "AZ 40K League Fall '26 Champs",
+   "uid": "a7ed08176ce69032fb",
+   "v": 4,
+   "e": 0,
+   "d": 1,
+   "asistentes": 72,
+   "fecha": "2026-12-19",
+   "disposicion": "Purge the Foe"
+  },
+  {
+   "jugador": "#b1a669f10b",
+   "faccion": "Orks",
+   "destacamento": "Taktikal Brigade / Runt Swarm / Green Tide",
+   "torneo": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+   "uid": "f0294c7edfdb2ae887",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 50,
+   "fecha": "2026-12-19",
+   "disposicion": "Take and Hold"
+  },
+  {
+   "jugador": "#b75a8069c0",
+   "faccion": "Tyranids",
+   "destacamento": "Subterranean Assault",
+   "torneo": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+   "uid": "f0294c7edfdb2ae887",
+   "v": 4,
+   "e": 1,
+   "d": 0,
+   "asistentes": 50,
+   "fecha": "2026-12-19",
+   "disposicion": "Reconnaissance"
+  },
+  {
+   "jugador": "#4c4d7ac33d",
+   "faccion": "Adeptus Mechanicus",
+   "destacamento": "Lords of the Forge / Cohort Cybernetica",
+   "torneo": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+   "uid": "f0294c7edfdb2ae887",
+   "v": 4,
+   "e": 0,
+   "d": 1,
+   "asistentes": 50,
+   "fecha": "2026-12-19",
+   "disposicion": "Priority Assets"
+  },
+  {
+   "jugador": "#b7671eb288",
+   "faccion": "Blood Angels",
+   "destacamento": "Tactical Brethren / Ironstorm Spearhead / Encarmine Speartip",
+   "torneo": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+   "uid": "f0294c7edfdb2ae887",
+   "v": 4,
+   "e": 0,
+   "d": 1,
+   "asistentes": 50,
+   "fecha": "2026-12-19",
+   "disposicion": "Purge the Foe"
+  },
+  {
+   "jugador": "#1af4207159",
+   "faccion": "Chaos Space Marines",
+   "destacamento": "Soulforged Warpack / Cabal of Chaos",
+   "torneo": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+   "uid": "f0294c7edfdb2ae887",
+   "v": 4,
+   "e": 0,
+   "d": 1,
+   "asistentes": 50,
+   "fecha": "2026-12-19",
+   "disposicion": "Disruption"
+  },
+  {
+   "jugador": "#7350f2553f",
+   "faccion": "Drukhari",
+   "destacamento": "Kabalite Agonysts / Reaper's Wager",
+   "torneo": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+   "uid": "f0294c7edfdb2ae887",
+   "v": 4,
+   "e": 0,
+   "d": 1,
+   "asistentes": 50,
+   "fecha": "2026-12-19",
+   "disposicion": "Priority Assets"
+  },
+  {
+   "jugador": "#953c4fd308",
+   "faccion": "Space Marines",
+   "destacamento": "Tacticus Firestorm Force / Assault Brethren / Ironstorm Spearhead",
+   "torneo": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+   "uid": "f0294c7edfdb2ae887",
+   "v": 4,
+   "e": 0,
+   "d": 1,
+   "asistentes": 50,
+   "fecha": "2026-12-19",
+   "disposicion": "Priority Assets"
+  },
+  {
+   "jugador": "#f05eb9efde",
+   "faccion": "Adeptus Custodes",
+   "destacamento": "Grav‑Assault Force / Emperor's Chosen / Might of the Moritoi",
+   "torneo": "19 & 20 December 2026 - OWN's Breaking Point GT at DZ Comics",
+   "uid": "f0294c7edfdb2ae887",
+   "v": 4,
+   "e": 0,
+   "d": 1,
+   "asistentes": 50,
+   "fecha": "2026-12-19",
+   "disposicion": "Take and Hold"
+  },
+  {
+   "jugador": "#a13254b2a1",
+   "faccion": "Orks",
+   "destacamento": "Wreckas / Runt Swarm / Green Tide",
+   "torneo": "The Fight Before Christmas 2026",
+   "uid": "d1b607d3d7f026c08f",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 47,
+   "fecha": "2026-12-19",
+   "disposicion": "Take and Hold"
+  },
+  {
+   "jugador": "#548cbc2adc",
+   "faccion": "Drukhari",
+   "destacamento": "Kabalite Agonysts / Skysplinter Assault",
+   "torneo": "The Fight Before Christmas 2026",
+   "uid": "d1b607d3d7f026c08f",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 47,
+   "fecha": "2026-12-19",
+   "disposicion": "Reconnaissance"
+  },
+  {
+   "jugador": "#cac541484a",
+   "faccion": "Necrons",
+   "destacamento": "Awakened Dynasty",
+   "torneo": "Warhammer 40k Gálaverseny 2026",
+   "uid": "990fc18490222444e1",
+   "v": 6,
+   "e": 0,
+   "d": 0,
+   "asistentes": 36,
+   "fecha": "2026-12-19",
+   "disposicion": "Take and Hold"
+  },
+  {
+   "jugador": "#b4772c69b0",
+   "faccion": "Orks",
+   "destacamento": "Blitz Brigade / Brute Bosses / Bully Boyz",
+   "torneo": "Warhammer 40k Gálaverseny 2026",
+   "uid": "990fc18490222444e1",
+   "v": 5,
+   "e": 0,
+   "d": 1,
+   "asistentes": 36,
+   "fecha": "2026-12-19",
+   "disposicion": "Take and Hold"
+  },
+  {
+   "jugador": "#7d504e31e4",
+   "faccion": "Emperor's Children",
+   "destacamento": "Spectacle of Slaughter / Peerless Bladesmen",
+   "torneo": "Warhammer 40k Gálaverseny 2026",
+   "uid": "990fc18490222444e1",
+   "v": 5,
+   "e": 0,
+   "d": 1,
+   "asistentes": 36,
+   "fecha": "2026-12-19",
+   "disposicion": "Priority Assets"
+  },
+  {
+   "jugador": "#0bc085f56f",
+   "faccion": "T'au Empire",
+   "destacamento": "Mont'ka",
+   "torneo": "Warhammer 40k Gálaverseny 2026",
+   "uid": "990fc18490222444e1",
+   "v": 5,
+   "e": 0,
+   "d": 1,
+   "asistentes": 36,
+   "fecha": "2026-12-19",
+   "disposicion": "Priority Assets"
+  },
+  {
+   "jugador": "#01e2c97e61",
+   "faccion": "Adeptus Mechanicus",
+   "destacamento": "Cohort Cybernetica / Eradication Cohort",
+   "torneo": "Warhammer 40k Gálaverseny 2026",
+   "uid": "990fc18490222444e1",
+   "v": 5,
+   "e": 0,
+   "d": 1,
+   "asistentes": 36,
+   "fecha": "2026-12-19",
+   "disposicion": "Purge the Foe"
+  },
+  {
+   "jugador": "#3f4a7e9d89",
+   "faccion": "Tyranids",
+   "destacamento": "Unending Swarm / Vanguard Onslaught",
+   "torneo": "GT Les Dés Salés de Noël",
+   "uid": "94809cb08cf93e1d03",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 34,
+   "fecha": "2026-12-19",
+   "disposicion": "Take and Hold"
+  },
+  {
+   "jugador": "#8e987cf2ae",
+   "faccion": "Adeptus Custodes",
+   "destacamento": "Emperor's Chosen / Lions of the Emperor / Auric Champions",
+   "torneo": "Larisa City War",
+   "uid": "e399feff3c5c6cd485",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 22,
+   "fecha": "2026-12-19",
+   "disposicion": "Purge the Foe"
+  },
+  {
+   "jugador": "#d8c64f3d2e",
+   "faccion": "Blood Angels",
+   "destacamento": "Angelic Inheritors",
+   "torneo": "VT December GT (SAT & SUN)",
+   "uid": "23013242ebcdd02fba",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 21,
+   "fecha": "2026-12-19",
+   "disposicion": "Priority Assets"
+  },
+  {
+   "jugador": "#4925e54375",
+   "faccion": "Genestealer Cult",
+   "destacamento": "Purestrain Broodswarm / Biosanctic Broodsurge",
+   "torneo": "GRAND TOURNAMENT LIMA",
+   "uid": "21fc2836a385ea0ed6",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 18,
+   "fecha": "2026-12-19",
+   "disposicion": "Priority Assets"
+  },
+  {
+   "jugador": "#45edb0154e",
+   "faccion": "Aeldari",
+   "destacamento": "Aspect Host",
+   "torneo": "WH40k event - Boltgun Tactics GT December 2026, hosted by Battleground UK",
+   "uid": "dbc14472e313707f0a",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 18,
+   "fecha": "2026-12-19",
+   "disposicion": "Priority Assets"
+  },
+  {
+   "jugador": "#d1ed84688f",
+   "faccion": "Death Guard",
+   "destacamento": "Virulent Vectorium",
+   "torneo": "WahaGray`s Dec26",
+   "uid": "56b538b9289abba340",
+   "v": 4,
+   "e": 1,
+   "d": 0,
+   "asistentes": 18,
+   "fecha": "2026-12-19",
+   "disposicion": "Take and Hold"
+  },
+  {
+   "jugador": "#49d183d3e7",
+   "faccion": "Adeptus Custodes",
+   "destacamento": "Guardians of the Throne",
+   "torneo": "2026 Grim Series GT",
+   "uid": "a853537679de2a7c3c",
+   "v": 5,
+   "e": 0,
+   "d": 0,
+   "asistentes": 35,
+   "fecha": "2026-12-18",
+   "disposicion": "Priority Assets"
+  }
+ ]
+}
