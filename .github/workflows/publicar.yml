@@ -1,0 +1,45 @@
+name: Publicar
+
+on:
+  schedule:
+    - cron: "23 9 */2 * *" # cada dos días, a las 9:23 UTC
+  workflow_dispatch: # botón "Run workflow": descarga datos nuevos
+  push: # al cambiar el código se publica sin volver a descargar
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Descargar resultados
+        if: github.event_name != 'push'
+        run: python3 web.py
+      - name: Generar sin descargar
+        if: github.event_name == 'push'
+        run: python3 web.py --solo-panel
+      - name: Guardar el historial
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos
+          git diff --cached --quiet || git commit -m "Resultados nuevos"
+          git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: sitio
+      - id: pagina
+        uses: actions/deploy-pages@v5
