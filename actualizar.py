@@ -37,7 +37,7 @@ PLANTILLA = AQUI / "plantilla.html"
 PANEL = BASE / "panel.html"
 WEB = "https://listhammer.info"
 AGENTE = "40k-chaser/1.0 (uso personal)"
-PERIODOS = (1, 4, 8, 12, 26)  # semanas; los mismos que ofrece el panel
+PERIODOS = (1, 2, 3, 4, 9, 13)  # semanas; 9 y 13 son 2 y 3 meses
 MEJORES = 5  # listas por facción
 PAUSA = 3  # segundos entre páginas, para no cargar la web
 
@@ -188,12 +188,17 @@ def leer_stats(html):
 
 
 def leer_disposiciones(html):
-    """Uso de cada disposición (el «color» de la lista) y cruces entre ellas."""
+    """Uso de cada disposición (el «color» de la lista) y cruces entre ellas.
+
+    Cada cruce: victorias, derrotas, diferencia media de puntos y partidas con ese
+    dato; después, lo mismo contando solo las partidas en que se empezó primero.
+    """
     b = bloque(leer_nuxt(html), "overall", "matchups")
     cruces = {}
     for m in b["matchups"] or []:
         cruces.setdefault(m["disposition"], {})[m["opponentDisposition"]] = [
-            num(m["wins"]), num(m["losses"])]
+            num(x.get(c)) for x in (m, m.get("goingFirst") or {})
+            for c in ("wins", "losses", "avgDifferential", "differentialGames")]
     return {"uso": {x["disposition"]: [num(x["wins"]), num(x["losses"]),
                                        num(x["players"])]
                     for x in b["overall"] or []}, "cruces": cruces}
@@ -231,6 +236,40 @@ def clave(lista):
     return lista["uid"], lista["jugador"]
 
 
+UNIDAD = re.compile(r"(?!.*(?:strike force|incursion|onslaught|enhancement)).*"
+                    r"[(\[]\s*([0-9]{2,3})\s*(?:points|pts)\s*[)\]]", re.I)
+
+
+def perfilar(listas):
+    """Cómo son las listas guardadas (invictas o con una derrota) de cada disposición.
+
+    Las unidades solo se cuentan si sus puntos suman unos 2000: así se descartan
+    las listas escritas en un formato que no se entiende bien.
+    """
+    mediana = lambda xs: sorted(xs)[(len(xs) - 1) // 2] if xs else None
+    grupos = {}
+    for faccion, xs in listas.items():
+        for x in xs:
+            if not x["disposicion"]:
+                continue
+            g = grupos.setdefault(x["disposicion"], {"n": 0, "uds": [], "ej": {}, "des": {}})
+            g["n"] += 1
+            g["ej"][faccion] = g["ej"].get(faccion, 0) + 1
+            if x["destacamento"] not in ("", "Unknown"):
+                d = f'{x["destacamento"]} ({faccion})'
+                g["des"][d] = g["des"].get(d, 0) + 1
+            puntos = [int(m[1]) for m in map(UNIDAD.match, (x["texto"] or "").split("\n")) if m]
+            if 1900 <= sum(puntos) <= 2010:
+                g["uds"].append((len(puntos), max(puntos), sum(p <= 100 for p in puntos)))
+    top = lambda o: [[k, n] for k, n in sorted(o.items(), key=lambda y: (-y[1], y[0]))[:5]]
+    return {d: {"n": g["n"], "leidas": len(g["uds"]), "unidades": mediana([u[0] for u in g["uds"]]),
+                "cara": mediana([u[1] for u in g["uds"]]),
+                "baratas": mediana([u[2] for u in g["uds"]]),
+                "ejercitos": [[f, n, len(listas[f])] for f, n in top(g["ej"])],
+                "destacamentos": top(g["des"])}
+            for d, g in grupos.items()}
+
+
 def elegir_mejores(listas, semanas):
     """Las mejores listas de cada facción en cada periodo.
 
@@ -257,7 +296,7 @@ def elegir_mejores(listas, semanas):
                     elegidas.append(x)
                 sal.append(posicion[id_])
     desde = {f: min(x["fecha"] for x in y) for f, y in listas.items() if y}
-    return {"listas": elegidas, "periodos": tabla, "desde": desde}
+    return {"listas": elegidas, "periodos": tabla, "desde": desde, "perfiles": perfilar(listas)}
 
 
 # ----------------------------------------------------------- almacenamiento

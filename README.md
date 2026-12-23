@@ -1,6 +1,6 @@
 # 40k Chaser
 
-Estadísticas de torneos de Warhammer 40k y calculador de tiradas, como app web.
+Estadísticas de torneos de Warhammer 40k, calculador de tiradas y guía de disposiciones, como app web.
 
 **En iPhone:** abre la página en Safari, pulsa Compartir y luego Añadir a pantalla de inicio.
 

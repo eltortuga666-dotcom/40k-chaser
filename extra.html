@@ -1,7 +1,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Estadísticas de torneos y calculador de tiradas de Warhammer 40k. Web no oficial.">
+<meta name="description" content="Estadísticas de torneos, calculador de tiradas y guía de disposiciones de Warhammer 40k. Web no oficial.">
 <meta name="theme-color" content="#0b0b0b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -15,7 +15,7 @@ html{-webkit-text-size-adjust:100%}
 body{-webkit-tap-highlight-color:transparent;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
 select{font-size:16px}#tend svg{touch-action:pan-y}
 #instalar{max-width:1180px;margin:12px auto 0;padding:0 20px}#instalar div{display:flex;align-items:center;gap:12px;background:var(--sel);border-radius:8px;padding:10px 12px;font-size:14px}#instalar span{flex:1}#instalar[hidden]{display:none}
-footer,#pcalc{padding-bottom:env(safe-area-inset-bottom)}
+footer,#pcalc,#pdisp{padding-bottom:env(safe-area-inset-bottom)}
 @media(max-width:860px){main{padding:18px 12px 40px}#pcalc{padding-bottom:0}#resumen{padding-bottom:calc(10px + env(safe-area-inset-bottom))}#pestanas,#instalar{padding-left:12px;padding-right:12px}.panel{padding:14px 12px}td,th{padding-left:6px;padding-right:6px}}
 </style>
 <!--PIE-->
@@ -32,9 +32,9 @@ footer,#pcalc{padding-bottom:env(safe-area-inset-bottom)}
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
 
   // El iPhone deja la app abierta en segundo plano durante días: al volver, mira si hay
-  // datos nuevos. No recarga mientras se usa el calculador.
+  // datos nuevos. Solo recarga desde las estadísticas, para no interrumpir lo demás.
   let nuevos = false;
-  const recargar = () => { if (nuevos && $('pcalc').hidden) location.reload(); };
+  const recargar = () => { if (nuevos && !$('pdatos').hidden) location.reload(); };
   async function mirar() {
     if (document.hidden || !navigator.onLine) return;
     try {
