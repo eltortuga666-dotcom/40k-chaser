@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T10:06:49+00:00",
+ "actualizado": "2026-12-27T09:59:10+00:00",
  "avisos": [],
  "semanas": {
   "2026-06-28": {
@@ -2936,6 +2936,52 @@
    "World Eaters": [
     29,
     25
+   ]
+  },
+  "2026-12-27": {
+   "Adeptus Custodes": [
+    3,
+    4
+   ],
+   "Astra Militarum": [
+    2,
+    1
+   ],
+   "Chaos Daemons": [
+    3,
+    0
+   ],
+   "Chaos Knights": [
+    0,
+    3
+   ],
+   "Chaos Space Marines": [
+    6,
+    4
+   ],
+   "Death Guard": [
+    3,
+    2
+   ],
+   "Genestealer Cult": [
+    1,
+    2
+   ],
+   "Imperial Knights": [
+    0,
+    3
+   ],
+   "Leagues of Votann": [
+    2,
+    1
+   ],
+   "Orks": [
+    1,
+    2
+   ],
+   "Space Marines": [
+    2,
+    1
    ]
   }
  },
@@ -6780,6 +6826,767 @@
       "Purge the Foe": 13,
       "Take and Hold": 1
      }
+    }
+   }
+  },
+  "2026-12-27": {
+   "inicio": "2026-12-24",
+   "fin": "2026-12-29",
+   "facciones": {
+    "Adeptus Custodes": {
+     "v": 3,
+     "d": 4,
+     "jugadores": 3,
+     "x0": 0,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 1.13
+    },
+    "Astra Militarum": {
+     "v": 2,
+     "d": 1,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 3.4
+    },
+    "Chaos Daemons": {
+     "v": 3,
+     "d": 0,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 3.4
+    },
+    "Chaos Space Marines": {
+     "v": 6,
+     "d": 4,
+     "jugadores": 4,
+     "x0": 0,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 0.85
+    },
+    "Death Guard": {
+     "v": 3,
+     "d": 2,
+     "jugadores": 2,
+     "x0": 0,
+     "x1": 0,
+     "top4": 1,
+     "torneos": 0,
+     "sobrerrep": 1.7
+    },
+    "Genestealer Cult": {
+     "v": 1,
+     "d": 2,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Leagues of Votann": {
+     "v": 2,
+     "d": 1,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Orks": {
+     "v": 1,
+     "d": 2,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Space Marines": {
+     "v": 2,
+     "d": 1,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Chaos Knights": {
+     "v": 0,
+     "d": 3,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    },
+    "Imperial Knights": {
+     "v": 0,
+     "d": 3,
+     "jugadores": 1,
+     "x0": 0,
+     "x1": 0,
+     "top4": 0,
+     "torneos": 0,
+     "sobrerrep": 0
+    }
+   },
+   "torneos": [
+    {
+     "nombre": "Second City Games GT December 26th - 27th 2026",
+     "pais": "United States",
+     "jugadores": 18,
+     "uid": "fd846a7a75f281a570"
+    }
+   ],
+   "disposiciones": {
+    "uso": {
+     "Disruption": [
+      3,
+      3,
+      2
+     ],
+     "Priority Assets": [
+      5,
+      4,
+      4
+     ],
+     "Purge the Foe": [
+      2,
+      8,
+      6
+     ],
+     "Take and Hold": [
+      7,
+      2,
+      5
+     ]
+    },
+    "cruces": {
+     "Disruption": {
+      "Purge the Foe": [
+       2,
+       1,
+       -0.6666666666666666,
+       3,
+       0,
+       1,
+       -64,
+       1
+      ],
+      "Take and Hold": [
+       1,
+       1,
+       33.5,
+       2,
+       1,
+       0,
+       70,
+       1
+      ],
+      "Priority Assets": [
+       0,
+       1,
+       -31,
+       1,
+       0,
+       1,
+       -31,
+       1
+      ]
+     },
+     "Priority Assets": {
+      "Disruption": [
+       1,
+       0,
+       31,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "Purge the Foe": [
+       3,
+       1,
+       16,
+       4,
+       1,
+       0,
+       21,
+       1
+      ],
+      "Take and Hold": [
+       1,
+       3,
+       -24.25,
+       4,
+       0,
+       3,
+       -37.666666666666664,
+       3
+      ]
+     },
+     "Purge the Foe": {
+      "Disruption": [
+       1,
+       2,
+       0.6666666666666666,
+       3,
+       0,
+       2,
+       -31,
+       2
+      ],
+      "Priority Assets": [
+       1,
+       3,
+       -16,
+       4,
+       1,
+       2,
+       -14.333333333333334,
+       3
+      ],
+      "Take and Hold": [
+       0,
+       3,
+       -38.666666666666664,
+       3,
+       0,
+       1,
+       -76,
+       1
+      ]
+     },
+     "Take and Hold": {
+      "Disruption": [
+       1,
+       1,
+       -33.5,
+       2,
+       1,
+       0,
+       3,
+       1
+      ],
+      "Priority Assets": [
+       3,
+       1,
+       24.25,
+       4,
+       0,
+       1,
+       -16,
+       1
+      ],
+      "Purge the Foe": [
+       3,
+       0,
+       38.666666666666664,
+       3,
+       2,
+       0,
+       20,
+       2
+      ]
+     }
+    }
+   },
+   "detalle": {
+    "Adepta Sororitas": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Adeptus Custodes": {
+     "cruces": {
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Chaos Space Marines": [
+       1,
+       1
+      ],
+      "Leagues of Votann": [
+       1,
+       0
+      ],
+      "Death Guard": [
+       0,
+       1
+      ],
+      "Space Marines": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Auric Champions": [
+       3,
+       4,
+       3
+      ],
+      "Aquilan Shield": [
+       2,
+       1,
+       1
+      ],
+      "Dread Host": [
+       1,
+       2,
+       1
+      ],
+      "Emperor's Chosen": [
+       0,
+       1,
+       1
+      ],
+      "Honoured Companions": [
+       2,
+       1,
+       1
+      ],
+      "Lions of the Emperor": [
+       1,
+       2,
+       1
+      ],
+      "Might of the Moritoi": [
+       0,
+       1,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 1,
+      "Purge the Foe": 1,
+      "Take and Hold": 1
+     }
+    },
+    "Adeptus Mechanicus": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Aeldari": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Astra Militarum": {
+     "cruces": {
+      "Chaos Space Marines": [
+       1,
+       0
+      ],
+      "Death Guard": [
+       1,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Combined Arms": [
+       2,
+       1,
+       1
+      ],
+      "Designation Force": [
+       2,
+       1,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Take and Hold": 1
+     }
+    },
+    "Black Templars": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Blood Angels": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Chaos Daemons": {
+     "cruces": {
+      "Chaos Space Marines": [
+       2,
+       0
+      ],
+      "Genestealer Cult": [
+       1,
+       0
+      ]
+     },
+     "destacamentos": {
+      "Cavalcade of Chaos": [
+       3,
+       0,
+       1
+      ],
+      "Plague Legion": [
+       3,
+       0,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Take and Hold": 1
+     }
+    },
+    "Chaos Knights": {
+     "cruces": {
+      "Adeptus Custodes": [
+       0,
+       1
+      ],
+      "Chaos Space Marines": [
+       0,
+       1
+      ],
+      "Leagues of Votann": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Infernal Lance": [
+       0,
+       3,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Purge the Foe": 1
+     }
+    },
+    "Chaos Space Marines": {
+     "cruces": {
+      "Adeptus Custodes": [
+       1,
+       1
+      ],
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Genestealer Cult": [
+       1,
+       0
+      ],
+      "Orks": [
+       2,
+       0
+      ],
+      "Space Marines": [
+       1,
+       0
+      ],
+      "Astra Militarum": [
+       0,
+       1
+      ],
+      "Chaos Daemons": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Cabal of Chaos": [
+       6,
+       4,
+       4
+      ],
+      "Warpstrike Champions": [
+       4,
+       2,
+       2
+      ],
+      "Fellhammer Siege-host": [
+       1,
+       1,
+       1
+      ],
+      "Veterans of the Long War": [
+       1,
+       1,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Purge the Foe": 2,
+      "Take and Hold": 2
+     }
+    },
+    "Dark Angels": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Death Guard": {
+     "cruces": {
+      "Adeptus Custodes": [
+       1,
+       0
+      ],
+      "Astra Militarum": [
+       1,
+       1
+      ],
+      "Imperial Knights": [
+       1,
+       0
+      ],
+      "Leagues of Votann": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Death Lord's Chosen": [
+       3,
+       2,
+       2
+      ],
+      "Contagion Engines": [
+       0,
+       2,
+       1
+      ],
+      "Paragons of Putrescence": [
+       3,
+       0,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 2
+     }
+    },
+    "Deathwatch": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Drukhari": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Emperor's Children": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Genestealer Cult": {
+     "cruces": {
+      "Imperial Knights": [
+       1,
+       0
+      ],
+      "Chaos Daemons": [
+       0,
+       1
+      ],
+      "Chaos Space Marines": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Final Day": [
+       1,
+       2,
+       1
+      ],
+      "Purestrain Broodswarm": [
+       1,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 1
+     }
+    },
+    "Grey Knights": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Imperial Agents": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Imperial Knights": {
+     "cruces": {
+      "Death Guard": [
+       0,
+       1
+      ],
+      "Genestealer Cult": [
+       0,
+       1
+      ],
+      "Orks": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Dominus Foebreakers": [
+       0,
+       3,
+       1
+      ],
+      "Valourstrike Lance": [
+       0,
+       3,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Purge the Foe": 1
+     }
+    },
+    "Leagues of Votann": {
+     "cruces": {
+      "Chaos Knights": [
+       1,
+       0
+      ],
+      "Death Guard": [
+       1,
+       0
+      ],
+      "Adeptus Custodes": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Hearthfyre Arsenal": [
+       2,
+       1,
+       1
+      ],
+      "Hearthguard Covenant": [
+       2,
+       1,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Priority Assets": 1
+     }
+    },
+    "Necrons": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Orks": {
+     "cruces": {
+      "Imperial Knights": [
+       1,
+       0
+      ],
+      "Chaos Space Marines": [
+       0,
+       2
+      ]
+     },
+     "destacamentos": {
+      "Brute Bosses": [
+       1,
+       2,
+       1
+      ],
+      "Bully Boyz": [
+       1,
+       2,
+       1
+      ],
+      "Runt Swarm": [
+       1,
+       2,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Purge the Foe": 1
+     }
+    },
+    "Space Marines": {
+     "cruces": {
+      "Adeptus Custodes": [
+       2,
+       0
+      ],
+      "Chaos Space Marines": [
+       0,
+       1
+      ]
+     },
+     "destacamentos": {
+      "Assault Brethren": [
+       2,
+       1,
+       1
+      ],
+      "Shadowmark Talon": [
+       2,
+       1,
+       1
+      ]
+     },
+     "disposiciones": {
+      "Disruption": 1
+     }
+    },
+    "Space Wolves": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "T'au Empire": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Thousand Sons": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "Tyranids": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
+    },
+    "World Eaters": {
+     "cruces": {},
+     "destacamentos": {},
+     "disposiciones": {}
     }
    }
   }
